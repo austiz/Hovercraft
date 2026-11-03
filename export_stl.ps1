@@ -24,9 +24,10 @@ $parts = "fan_cage", "fan_cage_hs390", "nozzle",
          "plates", "plate_zero", "plate_test", "plate_rack", "rack_aux", "chart_plate",
          "nickel_tray", "tray_bar", "coin_bin", "bin_lid",
          "stick_stand", "switch_bracket", "templates", "wear_pad", "deck_fit_test",
-         "aa4_mount", "aa2_tray", "aa2_fences", "wire_clips",
+         "pack_mount", "wire_clips",
          "deck_fl", "deck_fr", "deck_bl", "deck_br",
-         "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_box"
+         "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_cradle",
+         "tfan_cradle", "tfan_cards", "tfan_zero", "tfan_rack"
 
 # Windows PowerShell mangles quotes inside native arguments, so instead of
 # -D PART="..." each part gets a one-line wrapper (the last assignment wins).

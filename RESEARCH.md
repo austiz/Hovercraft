@@ -151,7 +151,7 @@ Race-day robustness, learned from past failures:
 
 - **Full-load lift margin is the gating number** (§5.3, §8.1): it alone
   decides the 20 Mass points and whether the run completes.  Motor B (40k)
-  if its holders pass the heat test, else A; run the §8.2 test-day protocol
+  if its pack passes the heat test, else A; run the §8.2 test-day protocol
   before committing.
 - **Repeatability (spread, not average) is the Time Score budget** — the
   v1-vs-v2 nozzle spread test (§3.1) decides the orifice system; the average

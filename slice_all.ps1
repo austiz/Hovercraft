@@ -56,15 +56,13 @@ $parts = [ordered]@{
     coin_bin       = @{ stl = "coin_bin.stl";        copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%" } }
     bin_lid        = @{ stl = "bin_lid.stl";         copies = 2; o = @{ wall_loops = "3"; sparse_infill_density = "15%" } }   # one + a spare
     stick_stand    = @{ stl = "stick_stand.stl";     copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "20%" } }
-    switch_bracket = @{ stl = "switch_bracket.stl";  copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%" } }
+    switch_bracket = @{ stl = "switch_bracket.stl";  copies = 2; o = @{ wall_loops = "3"; sparse_infill_density = "15%" } }
     templates      = @{ stl = "templates.stl";       copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
     # four: pads abrade on plywood tracks, spares go in the impound box
     wear_pad       = @{ stl = "wear_pad.stl";        copies = 4; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }   # 2 layers: all skin anyway
-    # battery mounts: elephant-foot comp matters, the snap-arm walls are
-    # only three extrusion lines thick and start at the bed
-    aa4_mount      = @{ stl = "aa4_mount.stl";       copies = 2; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; elefant_foot_compensation = "0.15" } }
-    aa2_tray       = @{ stl = "aa2_tray.stl";        copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; elefant_foot_compensation = "0.15" } }
-    aa2_fences     = @{ stl = "aa2_fences.stl";      copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%" } }
+    # battery pack frames, one per 12 V pack: elephant-foot comp matters, the
+    # snap-arm walls are only three extrusion lines thick and start at the bed
+    pack_mount     = @{ stl = "pack_mount.stl";      copies = 2; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; elefant_foot_compensation = "0.15" } }
     wire_clips     = @{ stl = "wire_clips.stl";      copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
     # printed deck quarters (optional, replaces the foam board).  Print the
     # fit test first and press the real parts into it.
@@ -74,13 +72,21 @@ $parts = [ordered]@{
     deck_bl        = @{ stl = "deck_bl.stl";      copies = 1; o = $deck }
     deck_br        = @{ stl = "deck_br.stl";      copies = 1; o = $deck }
     # the blower deck (Delta BFB1212GH instead of the propeller): same
-    # settings, its port guard bars are on the bed too.  blower_box prints
-    # roof down, the roof grid on the bed: no brim, no supports
+    # settings, its port's guard plates are on the bed too.  blower_cradle
+    # prints base down (as installed): no brim, no supports
     bdeck_fl       = @{ stl = "bdeck_fl.stl";     copies = 1; o = $deck }
     bdeck_fr       = @{ stl = "bdeck_fr.stl";     copies = 1; o = $deck }
     bdeck_bl       = @{ stl = "bdeck_bl.stl";     copies = 1; o = $deck }
     bdeck_br       = @{ stl = "bdeck_br.stl";     copies = 1; o = $deck }
-    blower_box     = @{ stl = "blower_box.stl";   copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; brim_type = "no_brim"; enable_support = "0" } }
+    blower_cradle  = @{ stl = "blower_cradle.stl"; copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; brim_type = "no_brim"; enable_support = "0" } }
+    # the thrust fan instead of the nozzle (Wathai 92 x 38 case fan in a
+    # cradle on the nozzle's pocket).  Cradle base down, no brim, no
+    # supports; the shutter cards like the speed cards: solid, same
+    # settings for every card
+    tfan_cradle    = @{ stl = "tfan_cradle.stl";  copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; brim_type = "no_brim"; enable_support = "0" } }
+    tfan_cards     = @{ stl = "tfan_cards.stl";   copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
+    tfan_zero      = @{ stl = "tfan_zero.stl";    copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
+    tfan_rack      = @{ stl = "tfan_rack.stl";    copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
     # the press-fit v1 nozzle set, for the comparison (needs supports everywhere)
     v1_nozzle      = @{ stl = "v1\nozzle.stl";       copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; enable_support = "1"; support_type = "normal(auto)"; support_on_build_plate_only = "0"; support_threshold_angle = "40" } }
     v1_plates      = @{ stl = "v1\plates.stl";       copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }

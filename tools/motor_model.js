@@ -1,4 +1,6 @@
-// Lift-fan motor model: brushed DC motor + 5030 propeller + 10 x AA NiMH.
+// Lift-fan motor model: brushed DC motor + 5030 propeller + a 12 V 2000 mAh
+// NiMH pack (10 x AA, welded; ENGINEERING_CHECK 8.5).  The thrust fan runs
+// on its own pack, so it does not load this one.
 //
 // Two ways to use it:
 //
@@ -17,10 +19,11 @@
 // to roughly +/-30 %; the float test and the extra-weight test are the truth.
 
 const rho = 1.225, D = 0.127, Ct = 0.10, Cp = 0.045;
-const RACE_KG = 2.06;                 // loaded craft, ENGINEERING_CHECK 5.1
-const NEED = [136, 190];              // Pa: cushion pressure over bag .. deck area
+const RACE_KG = 2.63;                 // loaded craft: printed deck, thrust fan, two
+                                      // packs, all the nickels (ENGINEERING_CHECK 5.1)
+const NEED = [174, 243];              // Pa at RACE_KG: cushion pressure over bag .. deck area
 const P_REF = 243, RPM_REF = 17000;   // bag pressure anchor
-const CAP_AH = 1.9;                   // usable Eneloop capacity at high current
+const CAP_AH = 1.8;                   // usable capacity of a 2000 mAh pack at ~3C
 
 // kv = no-load rpm per volt, R = winding resistance (ohm), I0 = no-load amps,
 // kg = loaded craft mass with this motor, if it is not RACE_KG
@@ -32,10 +35,14 @@ const MOTORS = {
   // guesses.  The 101 g motor replaces the 220 g RS-550.
   "D  HS390 22k 12 V (fan_cage_hs390)":  { kv: 22000 / 12, R: 1.20, I0: 0.4, kg: RACE_KG - 0.220 + 0.101 },
 };
+// open-circuit volts and pack resistance with its leads (guesses for a welded
+// 10 x AA pack: 20-35 mohm a cell plus tabs and 18 AWG leads; measure yours,
+// RECOVERY_PLAN step 2).  The packs are sold as 2 A (1C) continuous and motor A
+// pulls ~3C: expect the middle row, the last one once the pack is warm or half flat
 const PACKS = [
-  ["fresh, good contacts", 13.0, 0.25],
-  ["nominal",              12.0, 0.35],
-  ["tired / warm springs", 11.0, 0.50],
+  ["fresh pack",         13.5, 0.25],
+  ["nominal",            12.5, 0.30],
+  ["tired / warm pack",  11.5, 0.40],
 ];
 
 const bag = rpm => P_REF * Math.pow(rpm / RPM_REF, 2);

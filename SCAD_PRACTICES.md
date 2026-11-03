@@ -30,7 +30,7 @@ flag, because that flag is missing for some parts (`tray_bar`).
 | Overhangs ≤ 45°, chamfer downward faces | Design so no supports are needed | ✅ modeled breakaway supports on the deck, 45° roofs, chamfered wear pad |
 | Round inside corners | Sharp inside corners are stress risers; do it with `offset()` in 2D | ⚠️ partly: `offset()` is used 25×. Worth a look at the snap-arm roots (`aa4_mount`, `tray_bar`, `bin_lid` legs) before the next reprint |
 | Elephant's foot | Chamfer the first-layer edges, or use slicer compensation | ✅ slicer compensation (0.15) on the parts that need it |
-| Layer direction under load | Orient so flexing parts bend in-plane | ✅ `tray_bar`, `aa2_fences` print on their side for exactly this |
+| Layer direction under load | Orient so flexing parts bend in-plane | ✅ `tray_bar` prints on its side and the `pack_mount` arms flex in-plane for exactly this |
 | Minimum wall | ≥ 1.2 mm (3 lines) for a 0.4 nozzle | ✅ 2.4 mm duct wall, 3 walls everywhere |
 
 ## 2. Code structure

@@ -16,6 +16,7 @@ Units mm, Z up, every part is drawn **in its print orientation**.
 | `RESEARCH.md` | background research |
 | `TEAM_AEOLUS.md` | team spirit, not engineering: the craft's name (Aeolus), dance, song + guitar chords, uniforms |
 | `tools/motor_model.js` | `node tools/motor_model.js [--rpm N]`: fan motor / lift model |
+| `tools/tfan_model.js` | `node tools/tfan_model.js [--v 10.4] [--pmax 250]`: thrust-fan throttle model, shutter card height → run time |
 | `tools/verify.ps1` | one-command verify: part lists, `assembly` rules, every part's asserts; `-Stl a,b` / `-Stl all` adds mesh checks (calls `check_parts.js`, `mesh_check.js`) |
 | `SCAD_PRACTICES.md` | researched OpenSCAD / FDM / AI-CAD practices and how this repo compares |
 | `*.pdf`, `Hover Racer Workshop.html` | the rules and the source workshop. Big: search them, don't load them whole |
@@ -54,16 +55,21 @@ The nightly's `Fontconfig error` line is harmless.
 `fan_cage` `fan_cage_hs390` · `nozzle` (= v1 or v2 by `NOZZLE_V`) `nozzle_v1` `nozzle_v2` ·
 `plate` (`PLATE_TIME`) `plates` (`PLATE_BATCH`) `plate_zero` `plate_test` `plate_rack`
 `rack_aux` `chart_plate` · `nickel_tray` `tray_bar` `coin_bin` `bin_lid` · `stick_stand`
-`switch_bracket` · `aa4_mount` `aa2_tray` `aa2_fences` `wire_clips` · `deck_fl` `deck_fr`
+`switch_bracket` (×2, `SWITCHES`) · `pack_mount` (×2, one per 12 V pack) `wire_clips` · `deck_fl` `deck_fr`
 `deck_bl` `deck_br` `deck` (preview of all four) `deck_fit_test` · `bdeck_fl` `bdeck_fr`
-`bdeck_bl` `bdeck_br` `bdeck` `blower_box` (blower variant: Delta BFB1212GH instead of the
-propeller; these PART names set `BLOWER`, and `FAN_TYPE = "blower"` sets it for `assembly`/`deck`) ·
+`bdeck_bl` `bdeck_br` `bdeck` `blower_cradle` (blower variant: a Delta BFB1212GH standing on its
+outlet edge in a printed cradle, blowing straight down through a port in the deck; these PART
+names set `BLOWER`, and `FAN_TYPE = "blower"` sets it for `assembly`/`deck`) ·
+`tfan_cradle` `tfan_card` (`TF_CARD_H`) `tfan_cards` (`TF_CARD_SET`) `tfan_zero` `tfan_rack`
+(thrust fan **instead of the nozzle**: a Wathai 92 × 38 mm 12 V case fan on edge in a cradle that
+drops into the nozzle's own pocket, throttled by inlet shutter cards; `THRUST = "fan"` (default)
+shows it in `assembly`, `"nozzle"` shows the old nozzle) ·
 `templates` `wear_pad` ·
 `fan_tube` `fan_guard` (**foam-board deck only**: the printed quarters have the duct and
 guard built in, and these two are not exported any more)
 
 Fit knobs, all per side: `SOCK_FIT` (deck pockets), `DT_CLR` (deck dovetail keys; the
-quarters have no screws), `DECK_TAB_CLR` (jigsaw tabs), `PLATE_FIT`. Tune them by printing
+quarters have no screws and no jigsaw tabs), `PLATE_FIT`. Tune them by printing
 `deck_fit_test` first.
 
 ## Verify after every geometry change
@@ -98,7 +104,11 @@ module in the .scad → dispatch line at the bottom → PART list in the .scad h
   half-ribs and a band ring carry the bridged skin (worst span ~24 mm). Nothing to snap
   out. Only nozzle v1 needs supports.
 - STLs are pre-oriented: never tell anyone to rotate them in the slicer (moving them around on the bed is fine).
-- Print `nickel_tray`, `tray_bar`, `aa4_mount` and `chart_plate` ×2.
+- Print `nickel_tray`, `tray_bar`, `pack_mount`, `switch_bracket` and `chart_plate` ×2.
+- **Batteries**: two 12 V 2000 mAh NiMH packs (10 × AA bricks, `PACK_SIZE`/`PACK_H`/`PACK_POS`),
+  one per motor through its own switch. **Never in series** (rule 3f-ii: 12.0 V max between any two
+  points, by label; lithium is banned), labels face up, packs lift out at impound. The packs are rated
+  2 A continuous; the RS-550 pulls 5–6 A from its pack. Details: `ENGINEERING_CHECK.md` §8.5.
 - The skirt is a **cap** (shock cord in a taped hem, 48 × 47 cm sheet) that stretches over
   the deck's lip; no tape, no threading. Details: `ENGINEERING_CHECK.md` §9.1b.
 
