@@ -586,28 +586,44 @@ BLW_INLET_D = 90;     // the round inlet opening (assembly preview only)
 BLW_OUT_W   = 74;     // mouth outside width, along the face from the corner
 BLW_OUT_T   = 2;      // mouth wall: inside is 70 x 28
 BLW_OUT_OFF = 0;      // corner to the mouth's outside edge (flush)
-BLW_STEP    = 0.5;    // the port is this much bigger than the mouth's inside
-                      // each way: a slightly off-centre fit makes a small
-                      // step down, not a lip the jet hits
+BLW_STEP    = 0.5;    // the DECK's port is this much bigger than the mouth's
+                      // inside each way: a step down below the cradle, not
+                      // a lip the jet hits
+BLW_CR_STEP = -1;     // the CRADLE's port, the same way: 1 mm INSIDE the
+                      // mouth each way (68 x 26).  At +0.5 the port showed
+                      // round the real mouth on the first print ("exhaust
+                      // hole too large"); the blower is now located by the
+                      // box to 0.3 mm, so a 1 mm lip is all it needs.  The
+                      // deck's port stays bigger: no deck reprint
 BLW_Y       = 0;      // blower centre (its thickness) on the deck's centre
                       // line: its mass over the cushion, the port and the
                       // cradle's pocket straddling both seams
-BLW_GAP     = GRID_OPEN; // inlet face to the front cheek.  Open at the top
-                      // all along, so it is a guard opening too.  Never above 7
 BLW_WALL    = 1.6;    // cradle walls, and the port's wall in the deck (4 lines)
-BLW_CLR     = 0.3;    // cradle inside to the blower's ends and back
+BLW_CLR     = 0.3;    // cradle inside to the blower, all round: its ends,
+                      // its back AND its inlet face (the tfan_cradle's
+                      // TF_CLR, which fits).  The first cradle left a 6.5 mm
+                      // gap at the inlet and filled it with screw pads at
+                      // the holes, flush with the face: the blower jammed on
+                      // the pads going in, and was loose everywhere else
+BLW_IN_T    = 7.8;    // the front cheek (the window plate), thick like the
+                      // tfan's 6 mm inlet plate.  7.8 = the old gap + wall
+                      // less BLW_CLR, so the base, its ears and the deck's
+                      // pocket are exactly where they were (printed bdeck
+                      // quarters still take this cradle) and the M4 x 50s
+                      // still come 4 mm past their nuts
 BLW_GASKET  = 1.5;    // blower bottom to the base's top: 3 mm foam tape
                       // round the port, squeezed to half
 BLW_BAR     = 1.2;    // guard plates across the port, on the bed: thin and
 BLW_BAR_H   = 6;      // deep, edge on to the flow (~16 % blocked, ~7 Pa).
                       // GRID_OPEN apart
-BLW_BOSS    = 12;     // screw pads (inside the front cheek) and nut bosses
-                      // (outside the back one): this wide, flat topped,
+BLW_BOSS    = 12;     // nut bosses (outside the back cheek): this wide, flat topped,
                       // pointed underneath at 45 degrees, so they print on
                       // the vertical cheeks without support
 BLW_COL_D   = 10;     // deck columns under the base screws, bed to skin
 BLW_SCREW_L = 50;     // M4 x 50, the three through the blower
-BLW_GUARD_ZONE = 110; // the slotted window over the inlet (front cheek)
+BLW_GUARD_ZONE = BLW_INLET_D + 2; // the slotted window over the inlet (front
+                      // cheek): 1 mm round the inlet, as the tfan's window.
+                      // It was 110, wider than the inlet behind it
 CR_BASE     = 3;      // the cradle's base: SOCK_D of it in its pocket, the
                       // rest proud of the deck
 CR_EAR      = 10;     // base screw ears, out from its front and back edges
@@ -620,8 +636,8 @@ CR_SCREW_L  = 10;     // M4 x 10 base screws, self-tapped into the deck
 CR_NUT_BOSS = 4;      // nut bosses on the back cheek: the nut sits in a hex
                       // pocket sunk M4_NUT_T from the boss's face
 CR_WIN      = 10;     // end walls: the frame left round their lightening
-                      // windows.  At least BLW_GAP + BLW_WALL + 1, so a
-                      // window stops short of the inlet gap (asserted)
+                      // windows.  At least BLW_CLR + BLW_IN_T + 1, so a
+                      // window stops behind the inlet face (asserted)
 
 // ---------------------------------------------------------------- the nozzle
 NZ_WALL     = 2;
@@ -2370,18 +2386,19 @@ function blw_b()      = BLW_SIZE / 2;
 function blw_zb()     = CR_BASE - SOCK_D + BLW_GASKET;   // blower bottom
 function blw_zc()     = blw_zb() + blw_b();              // its centre height
 function blw_zt()     = blw_zb() + BLW_SIZE;             // its top = cradle top
-// the port across x: the mouth's inside, BLW_STEP wider each side
-function blw_xs() = let(a = blw_b() - BLW_OUT_OFF - BLW_OUT_T + BLW_STEP,
-                        c = blw_b() - BLW_OUT_OFF - BLW_OUT_W + BLW_OUT_T - BLW_STEP)
-                    BLW_HAND > 0 ? [c, a] : [-a, -c];
-function blw_pw()     = blw_xs()[1] - blw_xs()[0];       // port width (x)
-function blw_pd()     = BLW_H - 2 * BLW_OUT_T + 2 * BLW_STEP; // port depth (y)
+// the port across x: the mouth's inside, s wider each side (BLW_STEP in
+// the deck, BLW_CR_STEP in the cradle)
+function blw_xs(s = BLW_STEP) = let(a = blw_b() - BLW_OUT_OFF - BLW_OUT_T + s,
+                                    c = blw_b() - BLW_OUT_OFF - BLW_OUT_W + BLW_OUT_T - s)
+                                BLW_HAND > 0 ? [c, a] : [-a, -c];
+function blw_pw(s = BLW_STEP) = blw_xs(s)[1] - blw_xs(s)[0];    // port width (x)
+function blw_pd(s = BLW_STEP) = BLW_H - 2 * BLW_OUT_T + 2 * s;  // port depth (y)
 function blw_y_lab()  = BLW_Y - BLW_H / 2 - BLW_CLR;     // back cheek, inside
-function blw_y_in()   = BLW_Y + BLW_H / 2 + BLW_GAP;     // front cheek, inside
+function blw_y_in()   = BLW_Y + BLW_H / 2 + BLW_CLR;     // front cheek, inside
 function blw_x_in()   = blw_b() + BLW_CLR;               // end walls, inside
 function blw_x_out()  = blw_x_in() + BLW_WALL;
 function blw_y0()     = blw_y_lab() - BLW_WALL;          // base, back edge
-function blw_y1()     = blw_y_in() + BLW_WALL;           // base, front edge
+function blw_y1()     = blw_y_in() + BLW_IN_T;           // base, front edge
 // the blower's three holes, (x, z): none at the mouth's corner (bottom
 // +x when BLW_HAND = 1)
 function blw_holes() = [for (p = [[-1, -1], [-1, 1], [1, 1]])
@@ -2399,14 +2416,14 @@ function blw_plate_gap() = let(pitch = GRID_OPEN + BLW_BAR,
 
 // plan views: the port, and the base (ears included), which is what
 // stands in the deck's pocket
-module blw_port_2d() {
-    translate([blw_xs()[0], BLW_Y - blw_pd() / 2]) square([blw_pw(), blw_pd()]);
+module blw_port_2d(s = BLW_STEP) {
+    translate([blw_xs(s)[0], BLW_Y - blw_pd(s) / 2]) square([blw_pw(s), blw_pd(s)]);
 }
 module blw_foot_2d() {
     translate([-blw_x_out(), blw_y0()]) square([2 * blw_x_out(), blw_y1() - blw_y0()]);
     for (p = blw_ears()) translate(p) square([CR_EAR_W, CR_EAR], center = true);
 }
-// a screw pad or nut boss on a vertical cheek, in its (x, z) plane, the
+// a nut boss on a vertical cheek, in its (x, z) plane, the
 // hole at the origin: flat top, vertical sides, 45 degree point underneath
 module blw_boss_2d(boss = BLW_BOSS) {
     w = boss / 2;
@@ -2430,28 +2447,24 @@ module blower_cradle_installed() {
                         translate([-blw_x_out(), blw_y0()]) square([2 * blw_x_out(), blw_y1() - blw_y0()]);
                         translate([-blw_x_in(), blw_y_lab()]) square([2 * blw_x_in(), blw_y_in() - blw_y_lab()]);
                     }
-            for (p = blw_holes()) {
-                // screw pads inside the front cheek, filling the inlet gap
-                // so the screws clamp cheek to blower, not cheek to air
-                translate([p[0], blw_y_in() + EPS, p[1]]) rotate([90, 0, 0])
-                    linear_extrude(BLW_GAP + EPS) blw_boss_2d();
-                // nut bosses outside the back cheek
+            // nut bosses outside the back cheek.  Nothing inside the box:
+            // the blower slides straight down between flat cheeks
+            for (p = blw_holes())
                 translate([p[0], blw_y0() + EPS, p[1]]) rotate([90, 0, 0])
                     linear_extrude(CR_NUT_BOSS + EPS) blw_boss_2d();
-            }
         }
         // the port through the base, and the base screws
-        translate([0, 0, zb - 1]) linear_extrude(CR_BASE + 2, convexity = 4) blw_port_2d();
+        translate([0, 0, zb - 1]) linear_extrude(CR_BASE + 2, convexity = 4) blw_port_2d(BLW_CR_STEP);
         for (p = blw_ears()) translate([p[0], p[1], 0]) bore(M4_CLEAR, CR_BASE + 2, zb - 1);
         // the guard window
-        translate([0, blw_y_in() + BLW_WALL / 2, blw_zc()]) rotate([90, 0, 0])
-            linear_extrude(BLW_WALL + 2 * EPS, center = true, convexity = 8) blw_window_2d();
+        translate([0, blw_y_in() + BLW_IN_T / 2, blw_zc()]) rotate([90, 0, 0])
+            linear_extrude(BLW_IN_T + 2 * EPS, center = true, convexity = 8) blw_window_2d();
         // the end walls' lightening windows: a CR_WIN frame stays
         for (s = [-1, 1])
             translate([s * (blw_x_in() + BLW_WALL / 2) - BLW_WALL, blw_y0() + CR_WIN, zb + CR_BASE + CR_WIN])
                 cube([2 * BLW_WALL, blw_y1() - blw_y0() - 2 * CR_WIN, zt - zb - CR_BASE - 2 * CR_WIN]);
-        // the blower's three screws: through the nut bosses, both cheeks
-        // and the pads, horizontal holes; the nut pockets sunk from the
+        // the blower's three screws: through the nut bosses and both
+        // cheeks, horizontal holes; the nut pockets sunk from the
         // bosses' faces, a flat up (a 4 mm bridge, not a 30 degree roof)
         for (p = blw_holes()) {
             translate([p[0], blw_y0() - CR_NUT_BOSS - 1, p[1]]) rotate([-90, 0, 0])
@@ -2463,7 +2476,7 @@ module blower_cradle_installed() {
 }
 
 // print orientation: as installed, base on the bed.  Cheeks and end walls
-// rise straight off it; the pads, bosses and slots are all 45 degrees or
+// rise straight off it; the bosses and slots are all 45 degrees or
 // short bridges: no supports.
 module blower_cradle() {
     translate([0, -BLW_Y, SOCK_D]) blower_cradle_installed();
@@ -2794,21 +2807,22 @@ module assembly(skirt = true) {
     bin_gap  = (BIN_POS[1] - bin_size()[1] / 2 - SOCK_FIT) - pk[1];
     tray_gap = (TRAY_X - tray_size()[0] / 2 - SOCK_FIT) - pkx;
     nut_past = BLW_SCREW_L - (blw_y1() - blw_y0() + CR_NUT_BOSS);   // screw tip past the boss face
-    assert(BLW_GAP <= 7, "blower inlet gap over 7 mm (3/8\" dowel rule)");
+    assert(abs(BLW_CLR + BLW_IN_T - (GRID_OPEN + BLW_WALL)) < 0.01,
+           "the cradle's base moved: printed bdeck pockets no longer take it");
     assert(blw_plate_gap() <= 7, "port guard: an edge opening is over 7 mm");
     assert(nz_gap >= SOCK_RIM && bin_gap >= SOCK_RIM && tray_gap >= SOCK_RIM,
            "the cradle's pocket runs into another pocket");
     assert(CR_SCREW_L - CR_BASE >= 6, "base screws reach under 6 mm into the deck");
     assert(CR_SCREW_L - CR_BASE < -deck_bed_z() - SOCK_D - 1, "base screws poke out under the deck");
     assert(nut_past >= 1, "blower screws too short to reach their nuts");
-    assert(CR_WIN >= BLW_GAP + BLW_WALL + 1, "an end-wall window opens into the inlet gap");
+    assert(CR_WIN >= BLW_CLR + BLW_IN_T + 1, "an end-wall window runs past the inlet face");
     assert((BLW_SIZE - BLW_GUARD_ZONE) / 2 >= 3 && blw_zc() - BLW_GUARD_ZONE / 2 - (CR_BASE - SOCK_D) >= 3,
            "the inlet window runs off the front cheek");
     for (p = blw_holes()) {
         assert(norm([p[0], p[1] - blw_zc()]) - BLW_BOSS / sqrt(2) > BLW_GUARD_ZONE / 2 + 1,
-               "a screw pad sits in the inlet window");
+               "a blower screw sits in the inlet window");
         assert(abs(p[0]) + BLW_BOSS / 2 <= blw_x_in() && p[1] + BLW_BOSS / 2 <= blw_zt()
-               && p[1] - BLW_BOSS / 2 >= CR_BASE - SOCK_D, "a screw pad runs off its cheek");
+               && p[1] - BLW_BOSS / 2 >= CR_BASE - SOCK_D, "a nut boss runs off its cheek");
         // a driver has to reach every ear screw past the nut bosses
         assert(abs(abs(p[0]) - CR_EAR_X) >= (BLW_BOSS + CR_EAR_W) / 2 + 2,
                "a nut boss is over a base screw ear");
@@ -2822,7 +2836,9 @@ module assembly(skirt = true) {
     for (k = DT_KEYS_H)
         assert(pk[0] > DT_BLOCK[1] / 2 || pk[1] < -DT_BLOCK[1] / 2 || abs(k[0]) - DT_BLOCK[0] / 2 > pkx,
                "a dovetail key lands in the blower cradle's pocket");
-    echo(str("BLOWER   port ", blw_pw(), " x ", blw_pd(), " straight down, guard plates ", BLW_BAR,
+    echo(str("BLOWER   port ", blw_pw(), " x ", blw_pd(), " in the deck, ", blw_pw(BLW_CR_STEP), " x ",
+             blw_pd(BLW_CR_STEP), " in the cradle, straight down; cradle inside ", 2 * blw_x_in(), " x ",
+             blw_y_in() - blw_y_lab(), ", window ", BLW_GUARD_ZONE, ";  guard plates ", BLW_BAR,
              " x ", BLW_BAR_H, " (edge opening ", blw_plate_gap(), ");  cradle ", 2 * blw_x_out(), " x ",
              blw_y1() - blw_y0(), ", ", blw_zt(), " mm above the deck;  pocket to nozzle / bin / tray pockets ",
              nz_gap, " / ", bin_gap, " / ", tray_gap, " mm;  base screws into the deck ",

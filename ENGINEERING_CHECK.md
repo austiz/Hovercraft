@@ -640,22 +640,21 @@ inlet facing the front, label facing the back.  Its 70 × 28 outlet mouth
 is then on its bottom edge, pointing straight down, and the jet goes
 through a 71 × 29 port in the cradle's base and the deck without turning.
 `blower_cradle` is a 3 mm base with 1.6 mm cheeks and end walls round the
-blower, 123 mm tall: the front cheek is 6.5 mm off the inlet (`BLW_GAP`:
-the gap is open at the top, so it is a guard opening, ≤ 7 mm) and carries
-a Ø110 window of vertical 6.5 mm slots over the inlet; the back cheek sits
-0.3 mm off the label; the end walls have lightening windows with a 10 mm
+blower, 123 mm tall, 0.3 mm clear of it on every face (`BLW_CLR`, the
+thrust fan cradle's fit): the front cheek is a 7.8 mm plate (`BLW_IN_T`)
+carrying a Ø92 window of vertical 6.5 mm slots over the Ø90 inlet; the
+back cheek sits 0.3 mm off the label; the end walls have lightening windows with a 10 mm
 frame.  The base stands in a 1.5 mm deck pocket like the other parts and
 is held by **four M4 × 10** through ears on its front and back edges into
 Ø10 columns in the deck (7 mm of thread).  The blower is held by **three
-M4 × 50 with nuts**: in from the front through the window cheek, screw
-pads inside it that fill the inlet gap (so the screw clamps cheek to
-blower, not cheek to air), the blower's own three Ø4.3 holes, the back
+M4 × 50 with nuts**: in from the front through the window plate, the
+blower's own three Ø4.3 holes, the back
 cheek, and nut bosses on the outside of the back cheek with hex pockets
 the nuts drop into.  The wires leave through the open top.  The
 `assembly` BLOWER line checks all of this: the port and its guard, the
 cradle's pocket to the nozzle, bin and tray pockets (57.7 / 56.1 /
 29.1 mm), the screw lengths (base screws 7 mm into the deck, blower screws
-4 mm past their nuts), the window's clearance from the pads, and that no
+4 mm past their nuts), the window's clearance from the screws, and that no
 dovetail key lands in the pocket.
 
 **The air path.**  The outlet is not the whole face: it is a rectangular
@@ -666,9 +665,10 @@ version laid the blower flat with a hood, then an elbow, on the outlet: a
 90° turn in the jet, worth ~45 Pa (hood) or ~10 Pa (elbow) at the 2-hole
 operating point, where the jet moves at 8.5 m/s through 70 × 28 and one
 dynamic head is q = ½ρv² ≈ 43 Pa.  Standing the blower up removes the turn
-altogether.  The port is drawn round the mouth's inside, 0.5 mm bigger
-each way (`BLW_STEP`) so a slightly off-centre fit makes a small step
-down, not a lip the jet hits, and a 3 mm foam ring (`BLW_GASKET`, squeezed
+altogether.  The deck's port is drawn round the mouth's inside, 0.5 mm
+bigger each way (`BLW_STEP`, 71 × 29); the cradle's is 1 mm smaller
+each way (`BLW_CR_STEP`, 68 × 26), a small lip, now that the box locates
+the blower to 0.3 mm, and a 3 mm foam ring (`BLW_GASKET`, squeezed
 to 1.5) between the mouth and the cradle's base seals it.
 
 The port's guard is 1.2 mm plates, 6 mm deep, running across the craft
@@ -678,7 +678,7 @@ whole loss in the air path, against ~20 for the elbow and ~75 for the
 hood.  The port's dynamic head is dumped into the bag either way.
 
 Prints: the cradle prints as installed, base on the bed.  The cheeks and
-end walls rise straight off it; the screw pads and nut bosses have flat
+end walls rise straight off it; the nut bosses have flat
 tops and 45° points underneath; the window's slots stand up so each
 one's top is a 6.5 mm bridge (the cage's ring grid stood on edge would be
 ~40 mm bridges); the hex pockets have a flat up (a 4 mm bridge).  Nothing
@@ -726,6 +726,15 @@ corner (`BLW_OUT_OFF`, 0).  The port is drawn round these numbers, so a
 mouth that is off by more than ~0.5 mm puts a step in the jet's path.  If
 the blower is thicker or thinner than 32 mm, set `BLW_H`: the cheeks
 follow it.
+
+**First print (2026-11-03):** the blower would not go in.  The first
+cradle left a 6.5 mm gap at the inlet and filled it with screw pads at the
+three holes, flush with the inlet face (zero clearance): the blower jammed
+on the pads, was loose front to back everywhere else, and the 71 × 29 port
+showed round the real mouth.  Now: flat plates 0.3 mm off both faces, no
+pads, the port 68 × 26, the window Ø92.  The base, ears and deck pocket
+did not move, so printed bdeck quarters still take it, and the M4 × 50s
+still come 4 mm past their nuts.
 
 Sources: DigiKey BFB1212GH-A listing; Delta BFB1212H manual (ManualsLib);
 the BFB1212GH-6A21R reseller listings (IndiaMART, Amazon); delta-fan.com.
