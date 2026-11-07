@@ -81,9 +81,12 @@ Final Score = **best of two runs**; Run Score = DS + TS + MS, max **40 + 40 + 20
 4. **Time — up to 40.**  Within 10 % of TT ≈ 36 pts.  After that it is a
    repeatability game: 0.3 s of spread at TT 12 ≈ 1 pt (see §3.1 of the
    engineering check).
-5. **Tactics — run 2 recalibration.**  d × t is a constant of the craft, so
-   run 1 doubles as a calibration run on the real track:
-   **d₂ = d₁ × t₁ / TT**.  Pick the nearest card and run 2 lands on target.
+5. **Tactics — run 2 recalibration.**  Run 1 doubles as a calibration run
+   on the real track.  With the thrust fan there is no magic number
+   (thrust does not scale with weight): if run 1 on the chart's card for
+   TT took t₁, run 2 takes the card whose *chart* time is TT × (TT ÷ t₁).
+   (The nozzle's rule was d₂ = d₁ × t₁ / TT.)  Same start position both
+   runs.
 
 ## 4. Bulletproof checklist
 
@@ -99,34 +102,40 @@ Rule gates — verify with calipers and a mock inspection (cross-ref
   ~15 cm, because photogate beams sit at 17 ± 2 cm and the dowel must break
   them first.
 - [ ] 40.0 cm cube measured **levitated, skirt inflated**.
-- [ ] Dowel crosses the start line within 3 s of launch (tight at TT 18;
-  this design's 18 mm setback crosses in ~1.8 s).
+- [ ] Dowel crosses the start line within 3 s of launch (this design's
+  dowel is 19.6 mm behind the skirt front; with the skirt front 5 mm
+  behind the line, as rule 4l requires, it crosses in ~2.1 s at TT 18;
+  the craft may start further back, and that run-in is free speed up to
+  the 3 s: §5.5 of the engineering check).
+- [ ] Same start position every run, calibration and race: a ruler from
+  the start line to the dowel, 2.5 cm unless the chart was made further
+  back.  Never with the skirt on the line (4l: fully behind it).
 - [ ] No tape or adhesive on nickels (rule 4g); walls plus the printed
   snap-on retainers (`tray_bar` ×2, `bin_lid`) instead — rigid retainers
   are legal, tape is not.  A dropped nickel is a double hit: ×0.8 on the
   whole run *and* its mass stops counting.
 - [ ] **Calibration charts and notes must be impounded to be used** (rule
-  2a — nothing brought in after impound).  This build prints the chart:
-  two engraved `chart_plate` tablets, one column per surface — after
-  measuring each surface's magic, update `CHART_MAGICS` in the SCAD and
-  reprint both tablets before impound (the cells are engraved; pencil on
-  PLA does not survive handling).  Calculators and tools are exempt.
+  2a — nothing brought in after impound).  The chart is a laminated
+  card, one column per surface, that lives in the impound box with the
+  craft.  Calculators and tools are exempt.
 
 Race-day robustness, learned from past failures:
 
 - [ ] Calibrate on more than one surface, **including plywood or something
   rough** — keep a magic number per surface on the chart.  Measure the track
   and dry-sweep it before running (both allowed).
-- [ ] Fresh cells per run; ~2 % of battery sag ≈ 0.2 s at TT 12.  Log drift
+- [ ] One full charge on race morning, ending just before impound;
+  open-circuit ≥ 13.3 V races, < 13.0 V takes the spare pack.  ~2 % of
+  battery sag ≈ 0.2 s at TT 12.  Log drift
   across a session (§8.2 test 7).
 - [ ] Drift test with the "0" card before runs — no creep means level and no
   leaks.
 - [ ] Spares in impound (spare parts are allowed) — the impound box packs,
-  in one zip bag: propeller + adapter, full card set in `plate_rack`, zero
-  and test cards in `rack_aux`, both `chart_plate` tablets, second charged
+  in one zip bag: propeller + adapter, the card set and zero card under a
+  rubber band, the laminated chart, second charged
   battery set (cells stored separately per rule 2a), a complete spare
-  skirt cap (hem cord, wear pad and six holes done: it swaps in ten
-  seconds), 3 spare `wear_pad`s, spare `tray_bar` and `bin_lid`,
+  skirt (wear pad and skirt holes done, ready to tape on), a roll of
+  the skirt tape, 3 spare `wear_pad`s, spare `tray_bar` and `bin_lid`,
   M3 × 8 screws + nuts, glue, tape.
 - [ ] Category B eye protection, plus spares — no glasses, no run.
 
@@ -137,8 +146,9 @@ Race-day robustness, learned from past failures:
 2. Drift test with the "0" card.
 3. **Run 1 — the banker**: full nickels, the chart's card for the announced
    TT.  Worst case it still banks DS 40 + MS 20.
-4. Compute **d₂ = d₁ × t₁ / TT** from run 1's actual time; drop in the
-   nearest card (2 s swap with the v2 nozzle).
+4. From run 1's actual time t₁ take the card whose chart time is
+   **TT × (TT ÷ t₁)** (the fan; the nozzle's rule was d₂ = d₁ × t₁ / TT)
+   and drop it in.  Same start position as run 1.
 5. **Run 2 — the timed one.**  Still full nickels, still seriously timed
    (tie-breaker #1 is best TS over all runs).
 
@@ -160,8 +170,8 @@ Race-day robustness, learned from past failures:
   list; the MI/PA story is the strongest field evidence found.
 - Already aligned with what wins: single motor, bag-pressure thrust through
   calibrated drop-in cards (no field tuning, nothing to fiddle under time
-  pressure), trapped-nut cage for fast prop swaps, skirt lip + shock cord
-  for a one-minute skirt swap, 0.5 mm card steps for States/Nationals.
+  pressure), trapped-nut cage for fast prop swaps, a skirt lip the tape wraps
+  (the shock-cord cap is the alternative) for a quick skirt swap, 0.5 mm card steps for States/Nationals.
 
 ## 7. Sources
 

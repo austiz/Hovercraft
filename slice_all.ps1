@@ -44,11 +44,8 @@ $parts = [ordered]@{
     plates         = @{ stl = "plates.stl";          copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     plate_test     = @{ stl = "plate_test.stl";      copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     plate_zero     = @{ stl = "plate_zero.stl";      copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
-    plate_rack     = @{ stl = "plate_rack.stl";      copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
-    rack_aux       = @{ stl = "rack_aux.stl";        copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
     # two chart plates: rule 2a, the calibration chart must be in impound - one
     # rides the box, one is the backup.  Solid, so a drop can't crack a corner.
-    chart_plate    = @{ stl = "chart_plate.stl";     copies = 2; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     nickel_tray    = @{ stl = "nickel_tray.stl";     copies = 2; o = @{ wall_loops = "3"; sparse_infill_density = "15%" } }
     # bars print on their side: layers run through the snap legs, so the
     # flex loads the plastic in-plane.  Two trays + one spare.
@@ -60,10 +57,6 @@ $parts = [ordered]@{
     templates      = @{ stl = "templates.stl";       copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
     # four: pads abrade on plywood tracks, spares go in the impound box
     wear_pad       = @{ stl = "wear_pad.stl";        copies = 4; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }   # 2 layers: all skin anyway
-    # battery pack frames, one per 12 V pack: elephant-foot comp matters, the
-    # snap-arm walls are only three extrusion lines thick and start at the bed
-    pack_mount     = @{ stl = "pack_mount.stl";      copies = 2; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; elefant_foot_compensation = "0.15" } }
-    wire_clips     = @{ stl = "wire_clips.stl";      copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
     # printed deck quarters (optional, replaces the foam board).  Print the
     # fit test first and press the real parts into it.
     deck_fit_test  = @{ stl = "deck_fit_test.stl"; copies = 1; o = $deck }
@@ -86,14 +79,11 @@ $parts = [ordered]@{
     tfan_cradle    = @{ stl = "tfan_cradle.stl";  copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; brim_type = "no_brim"; enable_support = "0" } }
     tfan_cards     = @{ stl = "tfan_cards.stl";   copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     tfan_zero      = @{ stl = "tfan_zero.stl";    copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
-    tfan_rack      = @{ stl = "tfan_rack.stl";    copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
     # the press-fit v1 nozzle set, for the comparison (needs supports everywhere)
     v1_nozzle      = @{ stl = "v1\nozzle.stl";       copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; enable_support = "1"; support_type = "normal(auto)"; support_on_build_plate_only = "0"; support_threshold_angle = "40" } }
     v1_plates      = @{ stl = "v1\plates.stl";       copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     v1_plate_test  = @{ stl = "v1\plate_test.stl";   copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     v1_plate_zero  = @{ stl = "v1\plate_zero.stl";   copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
-    v1_plate_rack  = @{ stl = "v1\plate_rack.stl";   copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
-    v1_rack_aux    = @{ stl = "v1\rack_aux.stl";     copies = 1; o = @{ wall_loops = "2"; sparse_infill_density = "15%" } }
 }
 
 # ---- flatten the machine and filament presets once

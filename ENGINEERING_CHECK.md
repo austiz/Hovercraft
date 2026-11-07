@@ -9,6 +9,12 @@ Everything here was checked against the rules PDF and the component specs
 on 2026-10-02.  Numbers marked **measure** depend on the exact parts that
 arrive and must be confirmed with calipers before printing.
 
+**The race build lifts with the Delta BFB1212GH blower** (§8.7: `bdeck_*`
+quarters + `blower_cradle`) and pushes with the Wathai thrust fan (§8.8),
+one 12 V NiMH pack each (§8.5).  The RS-550 + propeller stack in §1–2 and
+the motor comparison in §8.1–8.4 and §8.6 are the **backup** lift fan, kept
+buildable in case the blower will not float the craft.
+
 ---
 
 ## 1. How it goes together
@@ -16,6 +22,9 @@ arrive and must be confirmed with calipers before printing.
 Deck top is z = 0.  +Y is the front.
 
 ### 1.1 The fan stack (centre of the deck)
+
+This is the **backup** propeller stack; the race build's blower stands in
+a cradle instead (§8.7).
 
 Printed deck (the default): the duct and the bottom guard are **part of the
 deck quarters** — fan, straight 136 mm duct, guard grid, bag, one monolithic
@@ -73,7 +82,7 @@ reach the adapter):
 | stick stand | glue the 46 × 36 base (32 wide neck at the edge); the arm hangs 20 mm past the deck edge | 10 g dowel. Cantilever moment ≈ 0 |
 | dowel | 6.85 mm bore (prints ~6.6), 36 mm deep + M3 × 8 set screw from the back | any 1/4" dowel (6.0–6.35) drops in; the set screw pins it. A snug bore was a mistake: printed holes shrink and a true 6.35 dowel would not have fitted |
 | switch | through the 12.8 mm hole in the bracket's 3 mm panel with its own M12 nut; bracket glued | – |
-| battery packs (two 12 V 2000 mAh NiMH bricks) | snap into glued-on `pack_mount` frames: rear right (lift motor), front left (thrust fan), labels up | lift out for impound; one pack per motor, never in series (§8.5) |
+| battery packs (two 12 V 2000 mAh NiMH bricks) | taped flat on their engraved boxes, two duct or gaffer straps over each, clear of the label: rear right (lift fan), front left (thrust fan), labels up | straps peel off for impound; one pack per motor, never in series (§8.5) |
 
 **Fasteners to buy: 2 × M3×6, 6 × M3×10, 6 × M3 nuts, 1 × M3×8, 8 × 6.3 mm
 spade crimps (two switches).**  The printed deck needs none: its quarters lock with
@@ -193,7 +202,7 @@ batch, a cold gym), so tie goes to v2.
 | 3f-i: 3/8" (9.525 mm) dowel must not touch the prop | every opening is a 6.5 mm wide ring slot; hub vent windows 6.5 mm radial, under the motor can | a 9.5 mm rod cannot enter a 6.5 mm slot of any length |
 | cage sits on the tube rim | no gap (both at z = 50) | – |
 | underneath | guard covers the hole with 10 mm overlap; nozzle socket and skirt holes all lead to the guard, not the prop | – |
-| 3a: 40 cm box, levitated | deck 330 × 320; skirt puffs ~30 mm per side, and the printed deck's lip ridge adds 1.6 mm a side → **393 × 383**; height 253 (dowel) | 7 / 17 mm. `SKIRT_OVER` is a guess: **measure** the floating craft |
+| 3a: 40 cm box, levitated | deck 330 × 320; the 48 × 47 sheet bounds the puff at ~17–20 mm a side, so expect ~370 × 360 floating (§9.1b); `SKIRT_OVER` = 30 is the safe-side bound the file checks, with the lip ridge's 1.6 mm a side → **393 × 383**; height 253 (dowel) | ~28 mm expected, 7 / 17 mm at the bound. **Measure** the floating craft (§6 step 4) |
 | 3e: dowel within 3 cm of the front edge | the *skirt* is the front edge. Dowel axis 12 mm past the deck edge, skirt front 31.6 mm out (overhang + ridge) → **19.6 mm** behind the skirt front | ~10 mm |
 | 3e: dowel top ≥ 20 cm above track; beams at 17 ± 2 | top at 24 cm above the deck, ~28 cm above the track; nothing else on the craft reaches 15 cm | ok |
 | 3f-ii: ≤ 12.0 V by label | 10 × 1.2 V NiMH = 12.0 | zero. Never mix in a 1.5 V cell |
@@ -208,40 +217,64 @@ batch, a cold gym), so tie goes to v2.
 
 | Item | g | Basis |
 |---|---|---|
-| Printed deck: four quarters + dovetail keys | 167 | ~155 g of quarters (§9) + 12 g of keys; a 5 mm foam-board deck is 80 |
-| Skirt (3 mil sheet, hem cord) | 35 | 70 g/m² + cord |
-| RS-550 motor | 220 | listing |
-| Prop + adapter | 15 | |
+The race build (blower deck).  Printed masses are the slicer's
+(PRINT_SETTINGS.md), the rest listings: weigh the parts and correct it.
+
+| Item | g | Basis |
+|---|---|---|
+| Printed deck: four bdeck quarters + dovetail keys | 239 | 227 g sliced + 12 g of keys; the backup prop deck's quarters are 309; a 5 mm foam-board deck is 80 |
+| Skirt (3 mil sheet, taped on) + wear pad | 44 | 70 g/m² + tape; the pad is 9 g sliced |
+| Lift fan: blower + cradle + M4 hardware | 408 | blower ~295 (§8.7), cradle 98 sliced, 3 × M4 × 50 + nuts + 4 × M4 × 10 ~15.  The backup RS-550 + prop + cage is 220 + 15 + 61 = ~300 |
 | Thrust fan, cradle, card, M4 hardware | 310 | fan ~190, cradle 79, card 19, screws + nuts ~20 (§8.8); the nozzle it replaced was 70 |
-| Two 12 V 2000 mAh NiMH packs | 560 | ~280 g each by the listing (Tenergy's equivalent says 255) |
+| Two 12 V 2000 mAh NiMH packs | 564 | 281.8 g each by the listing photo (§8.5) |
 | Two switches, wire, connectors | 50 | |
-| Printed parts on the craft | 265 | STL volumes × 1.24 g/cm³, ~90 % solid: cage, two trays + bars, bin + lid, stand, two brackets, two pack frames (10.5 each), clips |
+| Other printed parts on the craft | 103 | sliced: two trays 44 + bars 6, bin + lid 23, stand 12, two brackets 18 |
+| Tape on the packs | 5 | four straps of duct or gaffer tape |
 | Dowel | 10 | |
-| **Craft, empty** | **~1 630** | |
+| **Craft, empty** | **~1 733** | |
 | Nickels, all of them | 1 000 | rule 5d |
-| **Craft, loaded** | **~2 630 g = 25.8 N** | |
+| **Craft, loaded** | **~2 733 g = 26.8 N** | |
 
 The first build (foam deck, nozzle, 10 loose AA cells in spring holders)
-was 1 050 / 2 050 g.  The printed deck added ~90 g, the thrust fan ~240 g
-net and the two welded packs ~230 g net of the holders they replace, so
-`tools/motor_model.js` now uses `RACE_KG = 2.63` and the bag has to make
-174–243 Pa instead of 136–190.  That is 28 % more pressure than the first
-build needed, which is why §8.1 now shows motor A marginal on a tired
-pack: do the extra-weight test (§8.2, test 4) with everything aboard.
+was 1 050 / 2 050 g.  The printed deck added ~160 g, the blower and its
+cradle ~110 g over the RS-550 stack, the thrust fan ~240 g net and the
+two welded packs ~230 g net of the holders they replace: a third more
+weight, so a third more pressure (§5.2).  The backup prop build comes to
+about the same, ~2.71 kg (heavier deck, lighter fan).  `tools/motor_model.js`
+still uses `RACE_KG = 2.63`, ~4 % light: read its §8.1 margins as ~4 %
+optimistic, and do the extra-weight test (§8.2, test 4) with everything
+aboard.  (An earlier version of this table counted the cage in "printed
+parts" and left the blower out, which is where the old 2.63 kg came
+from.)
 
-The printed parts are a third of the empty craft.  The fan tube (~85 g) and
-nozzle (~70 g) are the heavy ones; both are already at 2–2.4 mm walls.
+The printed parts are about a third of the empty craft (~540 of ~1 730 g);
+the bdeck quarters (227 g) and the two cradles (98 + 79 g) are the heavy
+ones, all at 3 walls and 15 % infill already.
 
 ### 5.2 What pressure the bag needs
 
-The cushion carries the weight: p = W / A.
+The cushion carries the weight, p = W / A, and the question is which A.
+For the 2.73 kg loaded craft (§5.1):
 
-- Over the inflated bag footprint (0.39 × 0.38 m): **136 Pa**
-- Over the deck only (0.33 × 0.32 m): **190 Pa**
+- Over the deck only (0.33 × 0.32 m, 1056 cm²): **254 Pa**
+- Over the deck plus the skirt's flat bottom round it, ~8 mm a side once
+  the 5 mm crown is taken out (~1124 cm²): **~240 Pa**
+- Over the whole puffed footprint (0.39 × 0.38 m): 181 Pa.  Optimistic:
+  the bag's curved sides carry almost nothing.  `tools/motor_model.js`
+  still prints 174–243 as its bounds (at its 2.63 kg); read its margins
+  against the 243 column and take ~4 % off.
 
-The truth is between them.  The bag itself must run somewhat above cushion
-pressure to stay inflated, so the fan has to deliver roughly **200–250 Pa**
-while pushing the leakage flow.
+Call the threshold **~240–255 Pa**.  That is the **cushion**, the air
+between the sheet's bottom and the floor, and it settles there whatever
+the fan could hold.  The **bag** above it, between the sheet and the
+deck, feeds the cushion through the two skirt holes and sits above it by
+the drop across them: ~170–320 Pa at the ~9–13 L/s the blower then pushes
+(two Ø24, Cd 0.62), so the bag runs at about **400–550 Pa** tired to
+fresh (§8.7).  The fan's surplus does not become more lift, it becomes
+**ride height**: the leak under the skirt grows until the pressure the
+fan holds at that flow is back at the weight, so more fan margin, or more
+skirt hole area (§8.7), buys a taller gap and fewer floor touches, not a
+bigger payload.
 
 ### 5.3 What the fan can deliver
 
@@ -264,9 +297,12 @@ Cd 0.62; fan curve taken as a straight line from free flow to stall):
 |---|---|---|
 | Flow | 0.038 m³/s | 0.034 m³/s |
 | **Bag pressure** | **243 Pa** | **189 Pa** |
-| Needed | 136–190 Pa | 136–190 Pa |
+| Needed | ~240–255 Pa | ~240–255 Pa |
 
-So it floats with good cells and is marginal with tired ones.  That is the
+(The need is §5.2's; the backup prop build is ~2.71 kg, §5.1.)  So at
+17 000 rpm it is on the threshold with fresh cells and short of it with
+tired ones, which is why §8.1 shows motor A marginal and the extra-weight
+test (§8.2, test 4) decides it.  That is the
 single most important number in the design and is why:
 
 - the deck hole went to 13 cm (prop tips over foam were wasting ~10–15 %),
@@ -325,23 +361,60 @@ against 0.2 N of thrust.
 
 ### 5.5 The start-line rule (4i) and why the dowel hangs over the edge
 
-At TT = 18 s the acceleration is 0.0114 m/s².  The craft starts with its
-front edge (the skirt) on the start line, so the dowel must travel its own
-setback before timing starts, and rule 4i gives it 3 s.
+What the rules sheet says: the craft may start anywhere behind the start
+line (4l); timing starts when the dowel crosses the start line (4m), and
+it must cross within 3 s of launch or it is not a run (4i); a run is
+incomplete if the craft stops moving for 3 s or does not finish within
+2 × TT (4h); the start line is at least 45 cm from the track's end (6d).
+So **the timed distance is fixed and the run-in is not**: speed gained
+before the dowel crosses the line is free, and the 3 s window caps it.
+From rest at acceleration a the dowel may start up to 4.5·a behind the
+line: ~5 cm at TT 18 (a = 0.0114 m/s²), ~12 cm at TT 12, ~45 cm at TT 6.
+Starting with the dowel on the line spends none of that; too far back and
+the attempt does not count as a run (4i): reset and relaunch inside the
+8 minutes, which costs clock, not one of the two scored runs.
 
-- Dowel 18 mm behind the skirt front (this design): crosses in **1.8 s**. ok
-- Dowel 36 mm back (stand on the deck edge, original): 2.5 s. Marginal, and
-  any skirt bulge beyond 30 mm would fail it.
-- The finish must come within 2 × TT = 36 s: a complete run at 18 s is fine.
+What the craft does, with its dowel 19.6 mm behind the skirt's front face
+(§4) and its skirt front 5 mm behind the line (4l wants the craft fully
+behind it, and the ES holds a block against its front): the dowel starts
+2.5 cm back and reaches the line in **~2.1 s** at TT 18, inside the
+window, and the timed run is then ~0.89× the
+standing-start model because the craft is already moving.  (A dowel
+36 mm back, the original deck-edge stand, would take 2.5 s: marginal.)
+The ratio is the same at every TT, so it is baked into the calibration
+chart as long as the start is repeated.  The placement is worth about
+**1 pt per cm of spread** between calibration and race, so **start every
+calibration run and every race run the same way**: a ruler from the start
+line to the dowel, 2.5 cm by default (skirt front ~5 mm behind the line,
+never on it: 4l).  Move
+further back only if the chart was made that way.  The finish must come
+within 2 × TT (36 s at TT 18): a complete run is fine.
 
 Balance: the craft only floats level if its centre of mass is near the
-centre of the cushion.  The trays are symmetric (±118); the two 280 g packs
-sit diagonally, rear right (110, −109.5) and front left (−70, 118), so
-between them they pull the centre of mass only ~1 mm forward and ~4 mm
-right.  Front-back: motor stack on centre, the fan cradle (~310 g) at the
-back, coin bin and stand (~200 g) at the front.  There is no movable trim
-weight any more: trim by sliding nickels between the trays, and the
-workshop's drift test (step 7) is the real check.
+centre of the cushion.  Nothing on the deck can move to trim it: the rolls
+sit in fixed slots in trays that are symmetric (±118), and the bin, stand,
+switches and both fans are in their pockets.  The two taped 282 g packs
+are the trim weights.  Front-back: the lift fan is on centre, the thrust
+fan (~310 g) at the back, the coin bin (~220 g with its nickels) and the
+stand at the front; left-right: the bin is 62 mm right.  The rear-right
+pack cannot come inboard (the thrust fan's base is 128 wide), so the
+front-left pack goes out to the corner, (−124, 126), which leaves the
+centre of mass ~4 mm right and ~3 mm back.  `assembly` prints it as the
+BAL line from the `G_*` mass knobs (estimates: weigh the parts and
+correct them) and asserts it within `BAL_MAX` (15 mm).  A few mm is
+inside the error of the estimates: the workshop's drift test (step 7) is
+the real check, and the fix for a drift is to slide a pack before
+re-taping it, ~1 mm of centre of mass per 10 mm of pack.
+
+A third pack belongs in the impound box, charged, as the spare: on the
+craft it is +282 g (+10 % cushion pressure) for no lift, which takes the
+tired-pack margin of §8.7 from about +39 % to about +26 % (355 Pa against
+255 × 1.10), and the only places
+left for it are the rear-left corner (which pulls the centre of mass 14 mm
+back) or the front centre, which the stand's pocket blocks.  It earns a
+place on the craft only if the lift pack runs hot (§8.5): then wire it in
+parallel with the lift pack (still 12.0 V between any two points, 3f-ii;
+charge the two together) and move both front packs out to the corners.
 
 ### 5.6 Structural sanity
 
@@ -366,15 +439,18 @@ workshop's drift test (step 7) is the real check.
 3. **Float test** with full nickels: adjust skirt hole size (§5.3).  If it
    will not lift the full load with fresh cells, drop the 20 loose nickels
    first, then the half roll.
-4. **Measure the floating craft** against the 40 cm box — with the full
-   nickel load aboard and fresh cells, which is when the skirt puffs
-   widest — and set `SKIRT_OVER` to the real overhang; re-open `assembly`
-   and read the console.  While it floats, also measure the dowel axis to
+4. **Measure the floating craft** in a 400 mm square taped on the floor,
+   with the full nickel load aboard, once on fresh packs and once on tired
+   ones (the bag is fullest with the most pressure, the craft sits lowest
+   with the least: take the larger), and set `SKIRT_OVER` to the real
+   overhang; re-open `assembly` and read the console.  The 48 × 47 cm
+   sheet bounds the puff at ~17–20 mm beyond the ridge, so expect about
+   365–372 × 355–362 mm floating (§9.1b); the file's 30 mm is the safe
+   side.  While it floats, also measure the dowel axis to
    the skirt's front face: rule 3e allows 30 mm and the design predicts
    ~20 mm (§4), so confirm there is real margin.
 5. **Calibrate** the magic number with the three test plates (step 8).  Then
-   `plates` prints the set in one go.  For States/Nationals set
-   `RACK_STEP = 0.5`.  **With the thrust fan** there is no magic number:
+   `plates` prints the set in one go.  **With the thrust fan** there is no magic number:
    time every shutter card and plot it (§8.8).
 
 ## 7. Where this deviates from the workshop page, and why
@@ -396,6 +472,9 @@ workshop's drift test (step 7) is the real check.
 
 ## 8. Motors: three candidates and how to choose
 
+The race build lifts with the blower (§8.7).  §8.1–8.4 and §8.6 choose a
+motor for the **backup** propeller deck, if it is ever needed.
+
 All three are brushed motors on the same 5030 propeller and 10 × AA NiMH
 pack, so all three are legal.  (Rule 3b allows up to two motors, brushed
 **or brushless**, and permits integrated circuits that come built into a
@@ -416,7 +495,8 @@ A fourth option, the **HS390** (a 390-size motor), has its own cage,
 
 From `node tools/motor_model.js` (motor + propeller + pack resistance
 solved together).  Lift margin is how far the bag pressure exceeds what
-the 2.63 kg loaded craft needs (174–243 Pa; §5.1, thrust fan and two
+the model's 2.63 kg loaded craft needs (174–243 Pa; the race build is
+~2.73 kg and its realistic band is ~240–255, §5.2; thrust fan and two
 packs aboard); "floats up to" is the total craft mass it could still
 lift.  All numbers are ±30 %, and the pack rows are guesses until a pack
 is measured (§8.5).
@@ -543,19 +623,54 @@ lift margin is worth more than battery efficiency.
 The AA spring holders are gone: 1–2.4 Ω through ~20 spring contacts was
 the first test's "hot batteries, no lift" (RECOVERY_PLAN).  The craft now
 carries two **12 V 2000 mAh NiMH packs** (YUTSUJO 2-pack, Amazon
-B0D5MFVSRN: 10 welded AA cells in shrink-wrap, 72.9 × 51.5 × 29.3 mm,
-~280 g, bare leads; the Tenergy 11606 is the same brick and is rated
-**2 A continuous**), each in a glue-on `pack_mount` snap frame
-(`PACK_SIZE`, `PACK_H`, `PACK_POS`).
+B0D5MFVSRN, labelled ELXJAR: 10 welded AA cells in shrink-wrap,
+72.9 × 51.5 × 29.3 mm, 281.8 g, bare leads; the Tenergy 11606 is the same brick and is rated
+**2 A continuous**), each taped flat, label up, on its engraved outline box
+(`PACK_SIZE`, `PACK_H`, `PACK_POS`).  There is no printed holder: two
+straps of duct or gaffer tape over each pack, across its width near each
+end and ~4 cm down onto the deck each side, clear of the label.  Straps
+over the top, not foam tape under it: the first build's foam-taped AA
+holders were the shake-off risk (4j, anything falling off).  Press the
+straps down hard and check them before every run.
+
+The pack, from the B0D5MFVSRN listing's photo (the brick itself is
+labelled **ELXJAR**, sold as YUTSUJO):
+
+| | Listing | Used where |
+|---|---|---|
+| Chemistry, voltage | NiMH, 12 V (10 × 1.2 V AA in series, welded) | rule 3f-ii check in `assembly` |
+| Length × width | 72.90 × 51.50 mm (2.87 × 2.03 in) | `PACK_SIZE`, the engraved boxes |
+| Height | 29.30 mm (1.15 in): two layers of five AA | `PACK_H` |
+| Mass | **281.8 g** (9.94 oz) each | §5.1 mass budget, §5.5 balance |
+| Label | on the 72.9 × 51.5 face, so it reads face up lying flat; it says "12V NICKEL-METAL HYDRIDE BATTERY PACK" | rule 3f-ii, judge reads it at impound |
+| Leads | red + and black −, bare, from one 51.5 mm end, tinned tips | spade crimps to the switch (wiring, below) |
+| Capacity, rating | 2000 mAh by the listing title; 2 A continuous by the Tenergy 11606 equivalent | the rating bullet below |
+
+The label warns the pack ships part-charged: charge both overnight before
+the first bench test, or the first test measures a flat pack.
 
 - **One pack per motor, never in series.**  The rear-right pack feeds the
-  lift motor through the right switch; the front-left pack feeds the
+  lift fan (the blower, or the backup RS-550) through the right switch; the front-left pack feeds the
   thrust fan through the left switch (`SWITCHES = 2`, one manual switch
   per motor, 3f-iii).  Each pack is a labelled 12.0 V unit, so no two
   points on the craft exceed 12.0 V by label (3f-ii).  Twenty cells in
   series would be 24 V and illegal; the two packs in parallel would be
   legal but would hand the fan's pack to the lift motor for nothing.
-- **Rating.**  1C = 2 A continuous.  The fan draws 1.2 A: fine.  The
+- **Charging and the voltage gate.**  NiMH self-discharges fastest in
+  its first day, so the plan is one full charge on race morning, timed to
+  finish just before impound; impound is the rest the packs need.  Gate
+  each pack by open-circuit voltage after an hour's rest: **≥ 13.3 V
+  races it, < 13.0 V takes the spare** (the blower's pressure moves
+  ~1.7 % per 0.1 V).  Bench gate for the lift side, skirt on: **≥ ~11.3 V
+  at the blower's leads** is healthy; below 10.8 V measure the current
+  (2.2–3.4 A, safe on the meter's 10 A range) and probe each element for
+  a drop over 0.2 V (the switch under 0.05 V); a pack at ≤ 0.35 Ω passes
+  (RECOVERY_PLAN, step 2).
+- **Rating.**  1C = 2 A continuous.  The thrust fan draws 1.2 A: fine.
+  The blower draws 2.2–3.4 A against two skirt holes (§8.7; Delta rates
+  it 3.30 A / 39.6 W, and the 3.96 A some listings quote is a reseller
+  figure), 1.1–1.7C: the lift pack runs warm, not hot.  The
+  rest of this bullet is the backup RS-550, which is harder on it.  The
   RS-550 pulls 5–6 A, about 3C: the cells warm at ~10 W and sag more than
   a bench supply would.  `tools/motor_model.js` models it as 13.5 / 12.5 /
   11.5 V open circuit through 0.25 / 0.30 / 0.40 Ω (fresh / nominal /
@@ -563,13 +678,13 @@ B0D5MFVSRN: 10 welded AA cells in shrink-wrap, 72.9 × 51.5 × 29.3 mm,
   keep test sessions to a few minutes, let the lift pack cool between, and
   measure its resistance (RECOVERY_PLAN step 2, ≤ 0.35 Ω is the pass).  If
   it runs hot or sags past the gate, a 12 V pack rated 3 A or more is the
-  upgrade; any 10 × AA brick drops into the same frame.
+  upgrade; any 10 × AA brick tapes down in the same place.
 - **Charging.**  A 12 V NiMH pack charger with bare-lead or JST output
   (0.5–1 A, delta-V cut-off), not a car charger and not the AA tray.
   Charge both the night before; a third pack is cheap insurance, since a
   tired lift pack is the first thing you will want to swap.
-- **Impound (2a).**  The packs lift out of their frames; the frames and
-  leads stay on the craft (3b).  Labels face up so the judge reads "12V"
+- **Impound (2a).**  Peel the straps and the packs come off; the leads
+  and switches stay on the craft.  Bring tape to strap them back down.  Labels face up so the judge reads "12V"
   without touching anything.
 - **Wiring.**  Each pack's red lead → its switch → motor +; black lead →
   motor −.  18 AWG, lift run under 0.5 m, spades crimped *and* soldered
@@ -625,10 +740,11 @@ before racing on it: if it floats the full load after 5 minutes of fan-on
 with margin to spare, it is a fair pick.  Its speed cards need their own
 calibration (holes ~1.2× A's for the same time).
 
-### 8.7 Blower instead of the propeller (`bdeck_*` + `blower_cradle`)
+### 8.7 Blower: the race lift fan (`bdeck_*` + `blower_cradle`)
 
 **The fan:** Delta BFB1212GH (also sold as BFB1212GH-6A21R): a 120 × 120 ×
-32 mm centrifugal blower, 12 V, 3.96 A max, 4 wires (reseller pinout:
+32 mm centrifugal blower, 12 V, 3.30 A / 39.6 W rated (3.96 A is a
+reseller figure), ~295 g with its #22 leads, 4 wires (reseller pinout:
 yellow +12 V, black −, blue PWM, the fourth is the tach, unused).  Delta's
 curve for it is close to a straight line from **1020 Pa shut-off** to
 **60.4 CFM (28.5 L/s) free air**.  A propeller is the opposite kind of fan:
@@ -636,13 +752,15 @@ lots of flow, little pressure.  Its integrated driver IC is part of a
 commercial fan, so rule 3b allows it like the RS-550's brushes.
 
 **Layout:** the blower **stands on its outlet edge** at the deck's centre,
-inlet facing the front, label facing the back.  Its 70 × 28 outlet mouth
+inlet facing the front, label facing the back.  Its 60 × 26.7 outlet
 is then on its bottom edge, pointing straight down, and the jet goes
-through a 71 × 29 port in the cradle's base and the deck without turning.
+through a port in the cradle's base that flares from the opening to the
+deck's 61 × 29 port, without turning.
 `blower_cradle` is a 3 mm base with 1.6 mm cheeks and end walls round the
 blower, 123 mm tall, 0.3 mm clear of it on every face (`BLW_CLR`, the
 thrust fan cradle's fit): the front cheek is a 7.8 mm plate (`BLW_IN_T`)
-carrying a Ø92 window of vertical 6.5 mm slots over the Ø90 inlet; the
+carrying a Ø80 window of vertical 6.5 mm slots over the Ø76 inlet
+(centred on it, 5 mm off the housing's middle); the
 back cheek sits 0.3 mm off the label; the end walls have lightening windows with a 10 mm
 frame.  The base stands in a 1.5 mm deck pocket like the other parts and
 is held by **four M4 × 10** through ears on its front and back edges into
@@ -657,25 +775,44 @@ cradle's pocket to the nozzle, bin and tray pockets (57.7 / 56.1 /
 4 mm past their nuts), the window's clearance from the screws, and that no
 dovetail key lands in the pocket.
 
-**The air path.**  The outlet is not the whole face: it is a rectangular
-mouth, 74 × 32 outside and 70 × 28 inside (2 mm walls), that starts flush
-at the corner with no screw hole.  (The datasheet's dimension chain is
-unlabelled; the photos agree.  Measure yours: `BLW_OUT_*`.)  The first
-version laid the blower flat with a hood, then an elbow, on the outlet: a
-90° turn in the jet, worth ~45 Pa (hood) or ~10 Pa (elbow) at the 2-hole
-operating point, where the jet moves at 8.5 m/s through 70 × 28 and one
-dynamic head is q = ½ρv² ≈ 43 Pa.  Standing the blower up removes the turn
-altogether.  The deck's port is drawn round the mouth's inside, 0.5 mm
-bigger each way (`BLW_STEP`, 71 × 29); the cradle's is 1 mm smaller
-each way (`BLW_CR_STEP`, 68 × 26), a small lip, now that the box locates
-the blower to 0.3 mm, and a 3 mm foam ring (`BLW_GASKET`, squeezed
-to 1.5) between the mouth and the cradle's base seals it.
+**The air path.**  The outlet is not the whole face.  It is an opening
+60.0 ± 0.5 long and 26.7 wide in the bottom edge, starting 2 mm from the
+corner with no screw hole, with a 3.3 mm wall on one side of it and a
+2.0 mm wall on the other across the 32 mm (Delta's BFB1212GH-A drawing;
+the 2 mm start is scaled off it, and the drawing does not say which wall
+faces the inlet).  The first version laid the blower flat with a hood,
+then an elbow, on the outlet: a 90° turn in the jet, worth about one
+dynamic head (hood) or a quarter of one (elbow) at the 2-hole operating
+point, where the jet leaves the opening at 10.4 m/s and q = ½ρv² ≈ 65 Pa.
+Standing the blower up removes the turn altogether.  The deck's port is
+the opening 0.5 mm bigger each way, plus the 0.65 mm the opening may sit
+off centre (`BLW_STEP`, `BLW_OUT_SHIFT`: 61 × 29).  The cradle's port
+is the opening itself (60 × 26.7) at the base's top face and flares to
+the deck's port at its bottom face, so the jet meets no lip, only steps
+down (a flare of at most 1.8 mm over the 3 mm base: under 45°, it prints).
+Which face the 3.3 mm wall is on (`BLW_OUT_THICK`) moves the top of the
+flare 0.65 mm to match; left at 0 it is centred, and the worst lip is the
+0.65 plus 0.3 of play on one side.  An intermediate port, 58.4 × 23.8
+drawn 0.8 mm inside the -A sheet's opening along its length and 1.45 mm
+across it (87 % of the opening), stopped inside it: a flat lip the jet hit
+head on, ~10 Pa with the jump back out into the deck's port.
+The flare is ~1 Pa.  A 3 mm foam ring (`BLW_GASKET`, squeezed to 1.5)
+between the blower and the cradle's base, hard against the port's edge,
+seals it.
 
 The port's guard is 1.2 mm plates, 6 mm deep, running across the craft
 (so only the centre seam crosses them) and 7 mm apart on the bed.  They
-block 17% of the port, for K ≈ 0.15–0.2, about **7 Pa**.  That is the
-whole loss in the air path, against ~20 for the elbow and ~75 for the
-hood.  The port's dynamic head is dumped into the bag either way.
+block 17 % of the port.  Square topped, the jet contracts round each
+plate's flat top: K ≈ 0.2, ~10 Pa at the port's 9.4 m/s.  Their tops are
+chamfered 0.4 mm each side (`GRID_CHAMF`, as the cage's rings), so the
+jet meets a point and only the blockage and friction are left: K ≈ 0.08,
+~4 Pa.  The inlet window (Ø80 of 6.5 mm slots, ~81 % open over the inlet,
+4.5 m/s through it) is ~3 Pa.  The whole guarded air path is then
+**~8 Pa**, against ~25 with the cradle's old lip and square plates, ~25
+with the elbow and ~75 with the hood.  On the blower's line with two
+skirt holes, ~25 Pa of path loss costs the bag ~11 Pa and ~2 % of the
+flow; 8 Pa costs ~4 Pa.  The guards are not what limits the cushion: the
+skirt holes and the pack's voltage are.  The port's dynamic head is dumped into the bag either way.
 
 Prints: the cradle prints as installed, base on the bed.  The cheeks and
 end walls rise straight off it; the nut bosses have flat
@@ -687,7 +824,11 @@ cradle's pocket, a 1.6 mm wall round the port from the bed to the skin,
 the guard plates on the bed, and a Ø10 column under each ear.
 
 **Operating point:** solve the fan line against the skirt holes (Ø24 each)
-plus the 22 mm card, Cd 0.62.  Computed on the old holder pack (13 / 12 /
+plus the nozzle's 22 mm card, Cd 0.62.  **The card is gone in the race
+build**: `tfan_cradle` seals the slot (§8.8), so read this table as the
+floor; with the slot sealed and the welded packs the two-hole column is
+about **510 / 430 / 355 Pa** fresh / nominal / tired.  Computed on the old
+holder pack (13 / 12 /
 11 V open circuit through 0.25 / 0.35 / 0.50 Ω); the welded packs of §8.5
 put ~7–10 % more pressure in every cell of the table.  Pressure ∝ V²,
 flow ∝ V:
@@ -700,11 +841,20 @@ flow ∝ V:
 | flow, nominal (L/s) | 7.5 | 13.6 | **17.4** | 19.9 | 21.6 | 23.5 |
 
 The RS-550 deck gives 169–268 Pa at ~34–38 L/s.  With six holes the blower
-falls below the 136–190 Pa this craft needs (§8.1).  **Cut two holes**
-(three only if it floats on tired cells with three).  The bag pressure is
-then higher than the RS-550's, but the cushion flow is half of it, so the
-hover gap is lower: expect it to need a smooth floor, and run the §8.2
-float test before trusting it.  The battery draw is lower (2–3.4 A).  The
+falls below the ~240–255 Pa the loaded craft needs (§5.2).  Two holes on
+a tired pack is ~231 Pa in this table, ~250 with the welded packs and
+~355 once the nozzle card's leak is gone (the race build): the margin is
+real, so **cut two holes**.  The bag pressure is then higher than the
+RS-550's but the cushion flow is half of it, so the hover gap is lower:
+expect it to want a smooth floor, and run the §8.2 float test before
+trusting it.  If it floats but drags, the surplus pressure is there to be
+spent on gap: **open the two holes toward Ø28** in steps (the workshop's
+hole-size tuning) rather than cut a third, which is the bigger step (three
+Ø24 are the area of two Ø29) and puts a hole nearer the pad.  The table's
+columns are what the fan holds for a given hole count venting to free
+air; on the floor the cushion settles at the weight's ~240 Pa whatever
+the fan could hold, the bag sits above it by the drop across the holes
+(~400–550 Pa, §5.2), and what changes is how high it rides.  The battery draw is lower (2–3.4 A).  The
 cradle stands 123 mm above the deck, a little more than the ~113 mm to the
 top of the RS-550 on its cage, with the blower's ~300 g centred over the
 cushion; rule 3a's box is 400 mm tall, so height is not a concern.
@@ -714,27 +864,37 @@ speed.  **Check it on the bench** before the deck goes on: power it with
 blue open and listen.  If it idles slow, it needs a PWM signal (25 kHz, 5 V
 logic).  Do not tie blue to +12 V: the PWM input is not rated for it.
 
-**Fit risks (from a photo and listings, not a drawing):** the holes are
-Ø4.3 on a 105 mm square at the three corners away from the outlet, and
-are assumed to run through the full 32 mm (the M4 × 50 screws go through
-them).  Stand the blower on its outlet edge with the label towards you:
-the mouth should be at the bottom **right** (`BLW_HAND = 1`).  If it is at
-the bottom left, set `BLW_HAND = -1` and the port, pads and bosses follow
-it.  **Measure the outlet mouth** before printing: its outside width
-(`BLW_OUT_W`, 74), wall (`BLW_OUT_T`, 2) and how far it starts from the
-corner (`BLW_OUT_OFF`, 0).  The port is drawn round these numbers, so a
-mouth that is off by more than ~0.5 mm puts a step in the jet's path.  If
-the blower is thicker or thinner than 32 mm, set `BLW_H`: the cheeks
-follow it.
+**Fit (from Delta's BFB1212GH-A drawing, catalogue p. 138):** 120 ± 1
+square and 32 thick; the holes are Ø4.3 ± 0.2 on a 105 ± 0.3 square at
+the three corners away from the outlet, and are assumed to run through
+the full 32 mm (the M4 × 50 screws go through them).  Stand the blower on
+its outlet edge with the label towards you: the outlet should be at the
+bottom **right** (`BLW_HAND = 1`; the drawing's view from the inlet side
+has it top left).  If yours is at the bottom left, set `BLW_HAND = -1`
+and the ports, bosses and window follow it.  Three numbers are scaled off
+the drawing, not dimensioned on it: the outlet starts 2 mm from the corner
+(`BLW_OUT_END`), the inlet is Ø76 (`BLW_INLET_D`; Delta's older drawing
+says Ø74), and its centre is 5 mm off the housing's middle, away from the
+outlet (`BLW_INLET_OFF`).  The cradle's port is the outlet's own
+60 × 26.7 at the base's top face, so a millimetre out there shows as a
+0.5 mm lip (the 0.3 mm of play already allows that much); the window has
+2 mm round the inlet, so an error there does not show.  If the blower is thicker or thinner than 32 mm, set
+`BLW_H`: the cheeks follow it.
 
 **First print (2026-11-03):** the blower would not go in.  The first
 cradle left a 6.5 mm gap at the inlet and filled it with screw pads at the
 three holes, flush with the inlet face (zero clearance): the blower jammed
 on the pads, was loose front to back everywhere else, and the 71 × 29 port
-showed round the real mouth.  Now: flat plates 0.3 mm off both faces, no
-pads, the port 68 × 26, the window Ø92.  The base, ears and deck pocket
-did not move, so printed bdeck quarters still take it, and the M4 × 50s
-still come 4 mm past their nuts.
+showed round the real mouth.  The second cradle: flat plates 0.3 mm off both faces, no
+pads; but its port (68 × 26) and window (Ø92) were still drawn round
+guesses, a 74 mm mouth flush at the corner (74 is the older drawing's
+inlet diameter) and a Ø90 inlet, so its port ran ~10 mm past the
+outlet's far end.  Now both come from the -A drawing: the port is the
+60 × 26.7 opening itself at the top of the base, flaring to the deck's
+61 × 29 at its bottom, the window Ø80 on the Ø76 inlet.
+The base, ears and deck pocket did not move, so printed bdeck quarters
+still take it (their 71 × 29 port is bigger all round the new 61 × 29
+one), and the M4 × 50s still come 4 mm past their nuts.
 
 Sources: DigiKey BFB1212GH-A listing; Delta BFB1212H manual (ManualsLib);
 the BFB1212GH-6A21R reseller listings (IndiaMART, Amazon); delta-fan.com.
@@ -745,7 +905,9 @@ the BFB1212GH-6A21R reseller listings (IndiaMART, Amazon); delta-fan.com.
 most ~0.2 N through the 30 mm card, ~0.1 N through a 22 mm one, and on
 the track it did not push the craft hard enough.  So the thrust comes
 from its own fan: a **Wathai 92 × 92 × 38 mm 12 V case fan** (4-pin PWM,
-dual ball bearing; listing: 5800 rpm / 118 CFM / 14 W / 1.2 A at 100 %,
+dual ball bearing; listing: 5800 rpm / 118 CFM / 14 W / 1.2 A at 100 %
+(other listings of the same WDA9238B12V say 117 CFM / 12 W / 1.0 A: read
+the hub label; the 1.2 A here is the conservative bound),
 84 CFM at 50 %, 62 CFM at 30 %, 30 CFM at 15 %; eight Ø4.3 holes on an
 82.5 mm square; 300 mm leads).  Its driver IC is inside a commercial fan,
 so rule 3b allows it as it allows the blower's (§8.7); it is the second
@@ -769,13 +931,20 @@ top 95.9 mm above the deck (the cage top is ~113: rule 3a's box is not
 touched), and the card guide clears the cage ring by 10.8 mm.
 
 **How much thrust:** the fan has its own pack (§8.5) and draws 1.2 A
-through ~0.3 Ω, so it sees a full **12 V**: the listing's free air
-**56 L/s**.  The jet leaves the 86 mm opening round a 38 mm hub (≈ 37 cm²
-of blades, call the jet 80 % of it): v ≈ 19 m/s, **F = ρ·Q²/A ≈ 1.0 N**,
-against the ~0.02–0.21 N the 6–18 s targets need (§5.4).  Unthrottled it
-would run the track in ~3.1 s, so **every target time needs it
-throttled**.  (Sharing the lift motor's sagging pack instead, ~10.4 V,
-would give 48 L/s and 0.75 N: flow ∝ V, pressure ∝ V².)
+through ~0.3 Ω, so it sees a full **12 V**: the listing's free air is
+**56 L/s**.  But the cradle's slotted guard window (80 % open) is an
+orifice in front of the inlet even with no card, so the open-window
+operating point is ~32 L/s.  The jet leaves the 86 mm opening round a
+38 mm hub (the blade annulus is ≈ 47 cm²; the jet taken as 80 % of it,
+≈ 37 cm², for the slotted outlet guard): v ≈ 9 m/s,
+**F = ρ·Q²/A ≈ 0.34 N** at a 250 Pa shut-off (0.24 at 150, 0.44 at 400),
+against the ~0.02–0.21 N the 6–18 s targets need (§5.4).  (The model
+also prints the fan's free-air figure, 1.0 N and 3.1 s: that is the fan
+with no window at all, not reachable on the craft.)  Open, it runs the
+track in **~5.5 s** from a standing start, ~4.9 s with the run-in of
+§5.5, so TT 6 is inside its range and **every target needs a card**.
+Sharing the lift motor's sagging pack instead, ~10.4 V, would make every
+run ~15 % slower: flow ∝ V, pressure ∝ V².
 
 **Throttle at the inlet, not the outlet.**  A plate with a hole over the
 *outlet* barely slows the craft: the fan keeps pushing nearly the same
@@ -790,24 +959,28 @@ leaves a window **h** mm high open at the bottom of the inlet.
 **The model** (`node tools/tfan_model.js`): the fan as a straight line
 from its shut-off pressure to free air, the window as a circular-segment
 orifice (Cd 0.62), the operating point where the two meet, F = ρ·Q²/A,
-t = √(2·s·m/F) with m = 2.2 kg (fan and cradle aboard).  The listing
+t = √(2·s·m/F) with m = 2.73 kg (the loaded craft of §5.1, fan aboard),
+from a standing start; the race start of §5.5 makes every row ~0.89× of
+this, which calibration absorbs.  The listing
 gives no shut-off pressure; a 92 × 38 at 5800 rpm is typically 200–400 Pa
 at 12 V, 150–300 at 10.4:
 
 | Card h (mm) | window cm² | t at 150 Pa | **t at 250 Pa** | t at 400 Pa |
 |---|---|---|---|---|
-| 15 | 5.5 | 36 s | **28 s** | 23 s |
-| 20 | 8.3 | 24 | **19** | 16 |
-| 25 | 11.4 | 18 | **14.5** | 12 |
-| 30 | 13.9 | 15 | **12** | 10 |
-| 40 | 18.2 | 12 | **10** | 8 |
-| 50 | 22.2 | 10 | **8.4** | 7 |
-| 60 | 26.6 | 9 | **7.4** | 6.3 |
-| none | 40 | 6.7 | **5.7** | 5.0 |
+| 15 | 5.5 | 34 s | **27 s** | 22 s |
+| 20 | 8.3 | 23 | **18.5** | 15 |
+| 25 | 11.4 | 17.5 | **14** | 11.5 |
+| 30 | 13.9 | 14.7 | **11.8** | 9.7 |
+| 40 | 18.2 | 11.7 | **9.5** | 7.9 |
+| 50 | 22.2 | 9.9 | **8.1** | 6.8 |
+| 60 | 26.6 | 8.6 | **7.1** | 6.1 |
+| none (88) | 39.6 | 6.4 | **5.5** | 4.8 |
 
 Two things fall out of it.  First, the 6–18 s band is covered by windows
-of roughly **18–55 mm** whatever the real curve is, so the default set
-`TF_CARD_SET = [15, 20, 25, 30, 40, 50]` brackets it.  Second, the
+of roughly **20–65 mm** whatever the real curve is, so the default set
+`TF_CARD_SET = [15, 20, 25, 30, 40, 50]` brackets all of it but the
+fastest target: TT 6 wants a ~60–70 mm card or the open window (decide
+after the first track calibration, §10).  Second, the
 sensitivity is about **t ∝ 1/h^1.3** in the useful range, so a 1 mm
 change in h moves a 12 s run by ~0.5 s: the cards need to be made to the
 same accuracy as the nozzle's hole cards, and the calibration below is
@@ -816,7 +989,8 @@ d × t = constant came from thrust ∝ bag pressure ∝ weight (§5.4, point 2),
 and a fan's thrust does not care what the craft weighs.  Loaded or empty,
 a card gives a *different* time (t ∝ √m), and a tired pack gives a
 slower one (Q ∝ V, so t ∝ 1/V: a 10 % sag is 10 % slower).  Calibrate
-with the competition load and fresh cells, and keep the pack topped up.
+with the competition load and fresh cells, from the race start position
+(§5.5), and keep the pack topped up.
 
 **Calibration:**
 
@@ -827,26 +1001,34 @@ with the competition load and fresh cells, and keep the pack topped up.
 2. Drift test with `tfan_zero` in the guide, full load: the craft must
    not creep.  If it does, the base is not seated on the lip or the bag
    leaks under the cradle.
-3. Each card in `TF_CARD_SET`, twice, full load, fresh cells, from a
-   standing start at the line: record t.  Plot t against h (log-log is a
+3. Each card in `TF_CARD_SET`, twice, full load, fresh cells, from the
+   race start position (§5.5: ruler from the start line to the dowel,
+   2.5 cm): record t.  Plot t against h (log-log is a
    straight line).  Fresh and tired cells differ, so note the pack
    voltage too.
 4. Read the h for each target time you want off the plot, set
    `TF_CARD_SET` to those heights (0.5 mm steps are meaningful), reprint
-   `tfan_cards` and `tfan_rack`, and run them again.  Engrave the
-   result on `chart_plate` as before: rule 2a, the chart must be
+   `tfan_cards`, and run them again.  Write the result on a card,
+   laminate it and put it in the impound box: rule 2a, the chart must be
    impounded to be used.  The nozzle's magic-number chart is retired.
+
+**Run 2 from run 1:** the nozzle's d₂ = d₁·t₁/TT does not transfer (it
+assumed thrust ∝ weight).  With the fan, run 1 on the chart's card for TT
+took t₁; for run 2 take the card whose *chart* time is **TT × (TT ÷ t₁)**:
+ran 10 % slow, pick the card the chart says is 10 % faster.  Same start
+position both runs.
 
 **Mass and lift:** the fan is ~190 g (weigh it) and the cradle (79 g) plus a
 card (19 g) ~100 g, against the 65 g nozzle and its 5 g card, plus ~20 g of
 screws and nuts: about **+240 g on
-the craft**.  With the two 12 V packs (§8.5) the loaded craft is ~2.63 kg
+the craft**.  With the two 12 V packs (§8.5) the loaded craft is ~2.73 kg
 (§5.1), and lift pressure is weight over cushion area (§5.2), so the bag
-needs 174–243 Pa.  **On the blower deck (§8.7) that is covered**: with
-two skirt holes the blower makes ~370 / 315 / 250 Pa on a fresh / nominal
-/ tired welded pack, and the fan costs it nothing because it has its own
-pack: +52…113 % margin fresh, +30…81 % nominal, +3…44 % tired.  The
-nozzle slot is closed now too, which helps a little.  The RS-550 +
+needs ~240–255 Pa.  **On the blower deck (§8.7) that is covered**: with
+two skirt holes and the nozzle slot sealed by this cradle the blower makes
+~510 / 430 / 355 Pa on a fresh / nominal / tired welded pack (the §8.7
+table's 370 / 315 / 250 still has the nozzle card's leak in it), and the
+fan costs it nothing because it has its own pack: **+100 % margin fresh,
++69 % nominal, +39 % tired** against 255 Pa.  The RS-550 +
 propeller deck is the one that feels it: motor A is +18…64 % fresh,
 −1…+39 % nominal, −20…+12 % tired (§8.1).  If that build will not lift
 the full nickel load on a fresh pack, drop the 20 loose nickels first,
@@ -859,9 +1041,9 @@ not in the file.  The thrust acts 48 mm above the deck, a pitch moment of
 pack**, its own supply (§8.5): the fan runs at a full 12 V whatever the
 lift motor does to the other pack, and `tools/tfan_model.js` defaults to
 `--v 12` (use `--v 10.4` only if the two are ever put on one pack).  At
-12 V the fan makes ~1.0 N free-air instead of 0.75, so every card runs
-~5 % faster than the 10.4 V numbers: the 25 mm card models 13.8 s, not
-14.5.  `TF_CARD_SET` stays a bracket until timed.  Yellow (tach) and blue
+12 V every card runs ~14 % faster than it would at the lift pack's
+~10.4 V (time ∝ 1/V): the 25 mm card models 14.0 s, not 16.2.
+`TF_CARD_SET` stays a bracket until timed.  Yellow (tach) and blue
 (PWM) stay open: tape their ends.  Check
 the pinout on your fan's label; Wathai's 4-pin header is the PC
 standard (black −, yellow or red +12, green tach, blue PWM) but colours
@@ -946,28 +1128,47 @@ the pocket walls and rims printed upward from it.
 
 ### 9.1b The skirt lip
 
-The skirt is a **cap**: shock cord runs in a taped hem round the edge of
-the plastic, like a shower cap or a bowl cover, and the cap snaps over a
-lip on the deck.  Round the underside of the edge
-runs a 10 mm wall, 1.35 mm (3 lines) thick, with a 1.6 mm ridge along its
-bottom edge pointing outward, like a bucket rim turned down.  The hem cord
-sits above the ridge and clamps the plastic to the wall all the way round,
-which both holds it and seals it.  **Putting a skirt on is: stretch it over
-the lip.  Taking it off: peel one corner over the ridge.**  Ten seconds,
-no tape, no cord to thread.  The wear pad and the six holes live on the
-cap, so a spare skirt is made complete at home and swapped whole.
+**As built (2026-11-07): the skirt is taped on.**  Round the underside of
+the deck's edge runs a 10 mm wall, 1.35 mm (3 lines) thick, with a 1.6 mm
+ridge along its bottom edge pointing outward, like a bucket rim turned
+down.  Deck upside down, lay the 48 × 47 cm sheet over it, wrap each side
+up the wall and over the ridge, and run packing or duct tape round the
+wall over the plastic, lapping onto the deck's top edge; the ridge is a
+hook under the tape, so the bag's pull cannot slide the sheet down the
+wall, and the tape is the seal.  Fold the corners like a parcel and tape
+them.  A spare skirt is a second sheet with its wear pad and holes done
+(two for the blower, six for the propeller), and a swap is: strip the
+tape, tape the new one on.  Carry the tape.
+
+**The cap (designed, the alternative):** shock cord runs in a taped hem
+round the edge of the plastic, like a shower cap or a bowl cover, and the
+cap snaps over the same lip.  The hem cord sits above the ridge and
+clamps the plastic to the wall all the way round, which both holds it and
+seals it: on by stretching it over the lip, off by peeling one corner over
+the ridge, ten seconds, no tape.  The lip geometry (`LIP_*`, `SKIRT_HEM`)
+is sized for it and is unchanged, so the cap can be made later without
+reprinting anything.  The rest of this section is the cap's design.
+
+**How far it puffs.**  The 48 × 47 cm sheet bounds it.  Over the ~333 ×
+323 mm ridge about 73 mm of sheet a side goes down the 10 mm lip wall,
+into the hem and under; the ~47 mm left below the ridge can bulge out at
+most ~17–20 mm with the bag full, so the floating craft should measure
+about **365–372 × 355–362 mm**.  (Taped on there is no hem, so ~2 cm more
+sheet a side is free and the bound is nearer 20 mm; still inside 393.)  The file's `SKIRT_OVER` = 30 (393 ×
+383) is the safe-side bound for the rule 3a check; measure the real puff
+(§6, step 4) and set it.
 
 **Why the deck's sides are bowed (`LIP_CROWN` = 5 mm).**  A tensioned cord
 only presses where it curves: pressure = tension ÷ radius.  On a straight
 side the radius is infinite and the cord presses on **nothing**, so only
 the 1.6 mm ridge would keep it on.  The inflated bag pulls the hem outward
-at about 7 N/m (below), and a hand-tight cord (~20 N) across a 33 cm
+at about 12–17 N/m (below), and a hand-tight cord (~20 N) across a 33 cm
 straight side would bow out about as far as the ridge is tall.  That is
 marginal.  So the printed deck's sides are parabolas: each side's middle is on
 the 330 × 320 line and its ends (the corners) are 5 mm in.  The cord then
 presses 8·T·c/L² ≈ 8 × 20 × 0.005 / 0.33² ≈ **7 N/m** on every side,
-about the bag's whole pull before any friction, and the ridge is the second
-line of defence.  Rule 3a is unchanged (the middles set the size).  The
+about half the bag's pull before any friction; the ridge carries the rest,
+and the strip of tape over the hem (below) is worth putting on.  Rule 3a is unchanged (the middles set the size).  The
 band, rib zone and lip all follow the bowed edge, and every pocket and
 mark still clears it (checked: only the stick stand, which overhangs the
 front middle by design, reaches past the lip).  The deck loses ~4 % of
@@ -1000,12 +1201,13 @@ its area at the corners.
 - **First fit**: cap on with the cord slack, pull the cord lock until the
   hem is hand-tight against the wall, and leave it there.  From then on the
   cap just stretches on and off, and the lock stays put.
-- **Tension**: the bag's pull on the skirt is small (p × depth ≈ 240 Pa ×
-  0.03 m ≈ 7 N per metre of edge), and the bowed sides turn a hand-tight
-  cord into an equal clamp everywhere (above).  A strip of tape over the
-  hem on race day is belt and braces.  (The old engraved
+- **Tension**: the bag's pull on the skirt is small (bag pressure × depth
+  ≈ 400–550 Pa (§5.2) × 0.03 m ≈ 12–17 N per metre of edge); the bowed
+  sides turn a hand-tight cord into an equal ~7 N/m clamp everywhere
+  (above) and the ridge takes the rest.  Put a strip of tape over the hem
+  on race day.  (The old engraved
   tape groove is gone: a 0.28 relief on a bridged underside would print as
-  mush, and the lip + cord is the attachment now.)
+  mush; the tape goes round the lip wall instead, above.)
 - **Stiffness**: the lip turns the 40 mm edge band into an L-section.
   Before it, the band was the floppiest part of the deck.
 - **The lip is cut at each quarter seam** and the cord spans the gaps.
@@ -1142,18 +1344,22 @@ bridges.
    underside is the lid of the air cushion: a leak here is lift lost.
    (The duct and guard need no tape — they are the same plastic as the
    deck.)
-6. **Skirt on**: make the cap once (48 × 47 cm plastic, cord taped into a
-   2 cm hem, §9.1b).  Deck upside down: hook the hem over the ridge along
-   the back edge, FRONT mark forward, then stretch it round the two
-   back corners, down both sides and over the front corners.  First time
-   only: pull the cord lock hand-tight.  Run a finger round the wall; the
-   hem should sit above the ridge everywhere.
+6. **Skirt on** (taped, §9.1b): deck upside down, 48 × 47 cm sheet over
+   it, FRONT mark forward.  Wrap the back edge up the wall and over the
+   ridge and tape it round the wall, lapping onto the deck's top edge;
+   then both sides, then the front, pulling the sheet flat as you go;
+   fold the corners like a parcel and tape them.  Run a finger round the
+   wall: tape over plastic over the ridge everywhere, no loose edge for
+   the bag to lift.  (The shock-cord cap is the alternative: make it once,
+   cord in a 2 cm hem, and it stretches over the same lip.)
 7. **Wear pad and skirt holes — do not skip this.**  Still upside down,
    skirt on: tape the 14 cm wear pad to the centre of the bag's outside
    face (chamfered edge toward the track), packing tape over its face
-   onto the plastic.  Then cut the **six ~Ø25 mm skirt holes** in the bag
-   in a ring just outside the pad — hole centres ~10 cm from the bag's
-   centre, evenly spaced, and never under the pad.  These holes are where
+   onto the plastic.  Then cut the skirt holes in the bag in a ring just
+   outside the pad — hole centres ~10 cm from the bag's centre, evenly
+   spaced, and never under the pad: **two ~Ø24 mm for the blower deck**
+   (§8.7; open them toward Ø28 later if it drags), **six ~Ø25 mm for the
+   propeller deck**.  These holes are where
    the cushion air escapes under the craft: **a bag with no holes inflates
    but lifts nothing** (§5.3), which is exactly what a first build that
    skips this step does.
@@ -1171,6 +1377,87 @@ bridges.
 | Duct seams airtight | after gluing: shine a light inside the bore, look for glow through the four seams | another CA bead inside the bore |
 | Deck joints airtight | float the craft and run a damp finger along the seams; the fan note changes if a joint is open | more tape underneath |
 | Probe rule | a 7 mm dowel must not pass any guard opening, probing the assembled deck from below — worst case is a half-bar pair at a seam (6.7 mm with 0.2 misalignment) | check before gluing: lift the quarter, re-lower it with the cage on; after gluing, a strip of tape across the gap underneath |
-| Startup inflation | craft on the track, fan on: the bag must inflate and the craft lift within ~2 s.  The guard has no nubs (the fan's flow blows the plastic off it), so watch that the plastic does not suck flat onto the grid | check the six skirt holes exist; if the plastic seals on the grid, add four hot-glue dots (~4 mm) on the grid's underside as standoffs |
+| Startup inflation | craft on the track, fan on: the bag must inflate and the craft lift within ~2 s.  The guard has no nubs (the fan's flow blows the plastic off it), so watch that the plastic does not suck flat onto the grid | check the skirt holes exist (two for the blower, six for the propeller); if the plastic seals on the grid, add four hot-glue dots (~4 mm) on the grid's underside as standoffs |
 | Flat | the assembled deck lies flat on a table with no rocking | check during the dry fit; glue with the deck pressed flat on the table |
-| Size | 330 × 320 mm assembled; 393.2 × 383.2 with the skirt ridge | rule 3a margin is there, ±1 mm is irrelevant |
+| Size | 330 × 320 mm assembled; 393.2 × 383.2 with the skirt at `SKIRT_OVER` = 30 (really ~370 × 360, §9.1b) | rule 3a margin is there, ±1 mm is irrelevant |
+
+## 10. Buffer and efficiency review (2026-11-07)
+
+A pass over the race build looking for lift margin, time-score margin and
+a simpler procedure, each idea checked against the rules sheet, the
+datasheets and the models by independent reviewers.  What survived is
+folded into the sections above; this is the list, so nobody re-derives
+the rejected ones.
+
+**Kept (free, procedure only):**
+
+1. **Charge on race morning, gate by voltage** (§8.5).  One full charge
+   timed to end just before impound; ≥ 13.3 V open circuit races,
+   < 13.0 V takes the spare.  About 1.7 % of pressure per 0.1 V.
+2. **The start position is a score lever** (§5.5).  Timing starts at
+   the dowel, the craft may start anywhere behind the line, and the 3 s
+   window of rule 4i allows a run-in of up to 4.5·a.  Worth ~1 pt per cm
+   of spread, so calibrate and race from the same ruler-measured
+   position.
+3. **Run-2 rule for the fan** (§8.8): the card whose chart time is
+   TT × (TT ÷ t₁).  The nozzle's d₂ rule assumed thrust ∝ weight and
+   does not apply.
+4. **Two skirt holes, then open them** (§8.7).  With the slot sealed the
+   blower has ~+39 % pressure margin on a tired pack; that surplus is
+   ride height, and the way to spend it is to open the two holes toward
+   Ø28, not to cut more.
+5. **Measure the puff in a 400 mm square, fresh and tired** (§6 step 4,
+   §9.1b).  The sheet bounds the puff at ~17–20 mm; expect ~370 × 360
+   floating, so rule 3a has ~28 mm in hand and the file's 30 mm is safe.
+6. **Bench voltage gate for the blower** (§8.5; RECOVERY_PLAN step 2):
+   ≥ ~11.3 V at the blower's leads with the skirt on is healthy.
+
+**Corrections made in this pass:** the blower is rated 3.30 A / 39.6 W
+(3.96 A was a reseller figure) and weighs ~295 g (Delta's sheet for the
+VH/SH/EH/GH family; the 230 g some listings quote is the lower-power
+L/M/H/HH family's sheet, a different fan); `G_DECK` is 227 g from the sliced bdeck set
+(the prop deck is 309); the §8.7 table still carries the retired nozzle
+card's leak, so the race build runs ~510 / 430 / 355 Pa, not
+370 / 315 / 250; the thrust fan's 1.0 N / 3.1 s was the fan without its
+window (0.34 N / 5.5 s open) and its table was at 2.2 kg (now 2.73);
+the §5.1 budget counted the cage and left out the blower, so the race
+build is ~2.73 kg, not 2.63, and the pressure threshold is ~240–255 Pa
+(the 174 Pa puffed-footprint bound is optimistic); the start-line
+paragraph assumed the skirt on the line, which 4l does not allow (fully
+behind it: the default is now 2.5 cm line-to-dowel), and ignored the
+run-in.
+
+**Skirt attachment (same day):** the skirt is taped to the lip wall, not
+the shock-cord cap (§9.1b, §9.3 step 6); the lip geometry is unchanged.
+
+**Checked by a second, independent pass (35 agents, same day):** 30
+findings against this review, 27 confirmed and fixed above: rule numbers
+(4g, 4j), the start position (4l), the third-pack margin, the §5.3 need
+row, the §4 puff row, the port history in §8.7, the jet-area wording and
+the 10.4 V leftovers in §8.8, the bag-versus-cushion wording in §5.2 /
+§8.7 / §9.1b (the cushion sits at the weight, the bag ~170–320 Pa above
+it), the Delta 230 g explanation, and the stale comments in the .scad
+header and knobs.  Rejected: the puff-bound rounding, the G_DECK key
+double-count and the six-hole sentence.
+
+**Slicer only, not applied:** both cradles at 2 walls instead of 3 save
+about 16 g and 14 min.  The fan screws clamp through the plates so it is
+safe, but 16 g is 0.6 % of the craft and not worth a reprint.
+
+**Rejected, and why:**
+
+- *A bigger deck* (more cushion area): the last lever, after the puff is
+  measured and the holes opened; both the quarters and the sheet change.
+- *Lighter packs, a third pack aboard, packs in parallel*: the 2 A cells
+  are already at their limit; a third pack is +282 g for no lift and has
+  no legal spot (§5.5); parallel only if the lift pack runs hot.
+- *A thinner 92 × 25 thrust fan*: cannot reach TT 6.  *Lower ribs, cheek
+  window changes, thinner trays, nylon screws*: grams, not margin.
+- *Gaskets, a manometer, a parallel bus, rail trim*: complexity for
+  nothing measurable.
+- *Shedding nickels for lift*: only on the day, and the 20 loose first
+  (§6 step 3); never tape them (rule 4g).
+
+**Open item:** `TF_CARD_SET` tops out at 50 mm, ~8 s standing (~7.3 s
+with the run-in); a TT of 6 s wants a ~60–70 mm card or the open window.
+Decide after the first track calibration.

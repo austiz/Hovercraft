@@ -21,13 +21,12 @@ New-Item -ItemType Directory -Force $out | Out-Null
 # fan_tube / fan_guard are foam-board-deck-only now: the printed deck
 # quarters have the duct and bottom guard built in.
 $parts = "fan_cage", "fan_cage_hs390", "nozzle",
-         "plates", "plate_zero", "plate_test", "plate_rack", "rack_aux", "chart_plate",
+         "plates", "plate_zero", "plate_test",
          "nickel_tray", "tray_bar", "coin_bin", "bin_lid",
          "stick_stand", "switch_bracket", "templates", "wear_pad", "deck_fit_test",
-         "pack_mount", "wire_clips",
          "deck_fl", "deck_fr", "deck_bl", "deck_br",
          "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_cradle",
-         "tfan_cradle", "tfan_cards", "tfan_zero", "tfan_rack"
+         "tfan_cradle", "tfan_cards", "tfan_zero"
 
 # Windows PowerShell mangles quotes inside native arguments, so instead of
 # -D PART="..." each part gets a one-line wrapper (the last assignment wins).
@@ -48,7 +47,7 @@ if ($failed) { Write-Warning ("Problems with: " + ($failed -join ", ")) }
 # the press-fit (v1) nozzle set, for comparison, into stl\v1\
 $v1 = Join-Path $out "v1"
 New-Item -ItemType Directory -Force $v1 | Out-Null
-foreach ($part in "nozzle", "plates", "plate_zero", "plate_test", "plate_rack", "rack_aux") {
+foreach ($part in "nozzle", "plates", "plate_zero", "plate_test") {
     $file = Join-Path $v1 "$part.stl"
     $wrap = Join-Path $PSScriptRoot "_export_v1_$part.scad"
     Write-Host "Rendering v1 $part ..."

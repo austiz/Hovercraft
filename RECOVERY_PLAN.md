@@ -54,6 +54,14 @@ multimeter.  **Never put the meter's 10 A range in series with motor B —
 it pulls ~12.6 A and will blow the meter's fuse.**  Everything below is
 voltage probing only.
 
+**Blower build (the race lift fan) first:** fan on, skirt on, voltage at
+the blower's yellow/black leads.  **≥ ~11.3 V is healthy**: stop here.
+Below 10.8 V, measure the current (the blower draws 2.2–3.4 A, safe on
+the meter's 10 A range) and probe the drop across each element as in
+item 4: over 0.2 V across a joint, or over 0.05 V across the switch, is
+the fault.  Pack resistance ≤ 0.35 Ω passes (item 5).  The rest of this
+step is the RS-550 backup with its AA holders.
+
 1. **Each cell**, off the craft, fresh off the charger: ~1.40 V, rested
    ~1.30 V.  Any cell under 1.25 V: recharge it; still low → replace it.
 2. **Pack open-circuit**: probe across the battery side of the switch,
@@ -83,10 +91,11 @@ voltage probing only.
 
 Flip the craft and check, in this order:
 
-- **Six ~Ø25 mm holes in the bag?**  Ring just outside the wear pad,
-  centres ~10 cm from the bag's centre, evenly spaced.  The first-build
-  instructions never said to cut them (now fixed, ENGINEERING_CHECK §9.3
-  step 6).  **No holes = no lift**, full stop: the bag inflates hard
+- **Skirt holes in the bag?**  Two ~Ø24 mm for the blower deck (open
+  them toward Ø28 if it floats but drags), six ~Ø25 mm for the propeller
+  deck: ring just outside the wear pad, centres ~10 cm from the bag's
+  centre, evenly spaced.  The first-build instructions never said to cut
+  them (now fixed, ENGINEERING_CHECK §9.3 step 7).  **No holes = no lift**, full stop: the bag inflates hard
   and sits there.
 - **Wear pad** taped to the centre of the bag's outside face, chamfer
   toward the track, not covering any hole.
@@ -113,16 +122,20 @@ float; ~15 000 rpm floats the full load.  `node tools/motor_model.js
 ### Step 5 — load it up
 
 Add weight in ~200 g steps (nickel rolls or rice bags) to the full
-race load (~1 kg of nickels, ~2.14 kg total).  It should still rise
+race load (~1 kg of nickels, ~2.73 kg total with the thrust fan and both
+packs).  It should still rise
 when pushed down gently (the rule 3c check).
 
 **"Lift fixed" means**: after 5 minutes of accumulated fan-on time it
-still floats ~2.57 kg (race load + ~430 g, i.e. +20 % margin).  Less
+still floats ~3.28 kg (race load + ~550 g, i.e. +20 % margin).  Less
 margin than that and race-day tired cells will ground it.
 
 ### Step 6 — compliance, floating at full load
 
-- 40 cm box: expect ~393 × 383 mm with the skirt puffed (7/17 mm margin).
+- 40 cm box: expect ~365–372 × 355–362 mm with the skirt puffed (the
+  sheet cannot puff more than ~20 mm; the file's 393 × 383 is the
+  safe-side bound).  Measure in a 400 mm square, on fresh and on tired
+  packs, and take the larger.
 - Dowel top ≥ 20 cm above the track (design: ~28 cm).
 - Dowel ≤ 3 cm behind the skirt's front face (design: ~19.6 mm).
 - Measure, then set `SKIRT_OVER` in the SCAD to the real overhang and

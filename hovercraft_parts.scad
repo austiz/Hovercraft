@@ -8,6 +8,11 @@
    File > Export > Export as STL.  (export_stl.ps1 next to this file does all of
    them in one go.)
 
+   THE RACE BUILD lifts with the Delta BFB1212GH blower: bdeck_* quarters +
+   blower_cradle, thrust from the Wathai fan in tfan_cradle, one 12 V pack
+   each.  The RS-550 + propeller (deck_* quarters + fan_cage) is the
+   BACKUP lift fan, kept buildable in case the blower will not float it.
+
    PART options
    ------------------------------------------------------------------------
      "assembly"     the whole craft, for checking fit.  Not printable.
@@ -17,7 +22,8 @@
                     slicer or any 3D viewer.  Do NOT print it.
      "fan_tube"     FOAM-BOARD DECK ONLY: the shroud that glues over the
                     12 cm hole.  The printed deck has it built in.
-     "fan_cage"     the top guard; the RS-550 bolts straight to its hub.
+     "fan_cage"     BACKUP (prop deck) only: the top guard; the RS-550
+                    bolts straight to its hub.
                     The ring on top is the duct's rounded inlet (bellmouth)
      "fan_cage_hs390"  the same cage with a hub for the HS390 motor instead
      "fan_guard"    FOAM-BOARD DECK ONLY: the guard that glues UNDER the
@@ -32,10 +38,6 @@
      "plates"       a batch of them (set PLATE_BATCH)
      "plate_zero"   the no-hole card for the drift test
      "plate_test"   the three calibration cards: 15, 22 and 30 mm
-     "plate_rack"   numbered rack that carries the cards to the tournament
-     "rack_aux"     4-slot sibling rack: the zero card + the three test cards
-     "chart_plate"  engraved calibration chart, one column per surface.
-                    Print TWO: charts must be IMPOUNDED to be used (rule 2a)
      "nickel_tray"  two roll slots.  Print TWO of these.
      "tray_bar"     snap-on bridge over a tray's rolls.  Print TWO.
      "coin_bin"     half roll + 20 loose nickels
@@ -44,16 +46,14 @@
      "switch_bracket" panel for a toggle switch (it cannot mount through
                     foam: the nut crushes it and the body hangs in the bag).
                     Print TWO: one switch per motor (SWITCHES).
-     "pack_mount"   glue-on snap frame for a 12 V 2000 mAh NiMH pack (a
-                    10 x AA brick).  Print TWO: one pack per motor.
-     "wire_clips"   six saddle clips for the 18 AWG wire runs
      "templates"    marking templates for the fan hole and the nozzle slot
      "wear_pad"     the 14 cm foot that is duct-taped to the outside of the
                     bag under the fan (the workshop uses a milk jug)
      "deck_fl" "deck_fr" "deck_bl" "deck_br"
-                    OPTIONAL printed deck in four quarters (front-left,
-                    front-right, back-left, back-right) that replaces the
-                    foam board — with the fan duct and the bottom guard
+                    BACKUP printed deck for the RS-550 + propeller, in four
+                    quarters (front-left, front-right, back-left,
+                    back-right) that replace the foam board — with the fan
+                    duct and the bottom guard
                     BUILT IN: fan, straight 136 mm duct, guard grid, bag,
                     no glued flange anywhere.  "deck" shows all four put
                     together.  Every part presses into a pocket in it
@@ -64,11 +64,12 @@
                     press the real parts in; adjust SOCK_FIT / DT_CLR, then
                     print the quarters.
      "bdeck_fl" "bdeck_fr" "bdeck_bl" "bdeck_br"
-                    the same printed deck for a BLOWER instead of the
-                    propeller: a Delta BFB1212GH (120 x 120 x 32, 12 V,
-                    ~4 A) standing on its outlet edge in the middle of the
-                    deck, so its 70 x 28 mouth blows straight down through
-                    a guarded 71 x 29 port in the deck: no duct, no elbow,
+                    THE RACE DECK: the same printed deck for the BLOWER
+                    instead of the propeller: a Delta BFB1212GH (120 x 120
+                    x 32, 12 V, 3.30 A rated, 2.2-3.4 A against the skirt)
+                    standing on its outlet edge in the middle of the
+                    deck, so its 60 x 26.7 outlet blows straight down
+                    through a guarded 61 x 29 port in the deck: no duct, no elbow,
                     the quarters are ~11 mm tall.  Only the fan differs;
                     every other pocket is the same.  "bdeck" shows all
                     four.  Setting FAN_TYPE to blower puts the blower in
@@ -92,62 +93,73 @@
                     of the inlet.  Less window = less thrust = slower.
      "tfan_cards"   the set of them (TF_CARD_SET; six fill the bed)
      "tfan_zero"    the card that shuts the inlet: the drift test
-     "tfan_rack"    their rack (the speed-card rack, deeper), one slot
-                    per card in TF_CARD_SET plus the zero card
+                    A rubber band holds the set in the impound box.
 
-   Hardware to buy (none of it comes with the motor)
+   Hardware to buy (none of it comes with the fans)
    ------------------------------------------------------------------------
-     2x M3 x 6 socket head     motor to cage hub.  6 mm, NO LONGER.
-     6x M3 x 10 + 6x M3 nut    cage to tube lugs (nuts drop into the lugs)
+     Lift fan: a Delta BFB1212GH blower (or BFB1212GH-6A21R), 3x M4 x 50
+                               + 3x M4 nut (through the cradle's cheeks
+                               and the blower's own holes), 4x M4 x 10
+                               (the cradle's base into the deck), and
+                               ~25 cm of 3 mm closed-cell foam tape
+                               (window/door seal), 3-5 mm wide, round the
+                               port on the base.
      1x M3 x 8                 dowel set screw in the stick stand
      Printed deck: NO screws — the quarters lock with dovetails.  Thin
-                               CA glue (and gel CA for the bore seams)
-                               and clear packing tape for the joints.
-     5 ft of 1/8" or 3/16" shock cord (bungee by the foot, any hardware
-                               store) + a cord lock   the hem cord of the
-                               skirt cap, which snaps over the deck's lip
-                               (DECK_LIP).  Cut the skirt plastic 48 x 47 cm:
-                               43 x 42 of skirt + a 2 cm hem each side.
-     Blower deck instead of the propeller: 3x M4 x 50 + 3x M4 nut
-                               (through the cradle's cheeks and the
-                               blower's own holes), 4x M4 x 10 (the
-                               cradle's base into the deck), and ~25 cm of
-                               3 mm closed-cell foam tape (window/door
-                               seal), 3-5 mm wide, round the port on the
-                               base.  No cage, motor or prop.
+                               CA glue and clear packing tape for the
+                               joints.
+     Packing or duct tape for the skirt: the sheet wraps up the deck's
+                               10 mm lip wall and over its ridge, and tape
+                               round the wall holds and seals it (DECK_LIP,
+                               ENGINEERING_CHECK 9.1b).  Cut the skirt
+                               plastic 48 x 47 cm.  (The alternative is the
+                               shock-cord cap: 5 ft of 1/8" or 3/16" shock
+                               cord + a cord lock in a 2 cm hem, which snaps
+                               over the same lip.)
      Thrust fan instead of the nozzle: the fan (Wathai 92 x 92 x 38 mm
                                12 V 4-wire, holes 4.3 on 82.5; CHECK the
                                hole spacing on yours, TF_HOLE_P) and
                                4x M4 x 50 + 4x M4 nut (from the front,
                                through the cradle's inlet plate and the
                                fan's corner holes into the nuts).  The
-                               nozzle's own cards and racks are not needed.
+                               nozzle's own cards are not needed.
      Batteries:  2x 12 V 2000 mAh NiMH packs, 10 x AA, bare leads (YUTSUJO
-                               2-pack, Amazon B0D5MFVSRN, or Tenergy 11606),
+                               2-pack, Amazon B0D5MFVSRN, labelled ELXJAR,
+                               or Tenergy 11606),
                                one per motor through its own switch, NEVER
                                in series (rule 3f-ii: 12.0 V max between
                                any two points, by label; lithium packs are
                                banned).  So a second toggle switch, 4 more
                                6.3 mm spade crimps, and a 12 V NiMH charger
                                that takes bare leads.  The packs are rated
-                               2 A continuous: fine for the 1.2 A fan, the
+                               2 A continuous: fine for the 1.2 A thrust
+                               fan and the blower's 2.2-3.4 A.  The backup
                                RS-550's 5-6 A works them hard (ENGINEERING_
-                               CHECK 8.5), so charge fresh and keep them cool.
-     HS390 instead: 2x M2.5 x 5 socket head (M2.6 x 5 if its holes are
-                               M2.6, as on the Mabuchi 385), and a
-                               2.3 mm collet prop adapter
+                               CHECK 8.5).  A third pack is the spare.
+                               No printed holder: duct or gaffer tape
+                               (see PACK_POS).
      4x 6.3 mm female spade crimps   the toggle switch has spade tabs; the
                                lever connectors in the shopping list do
                                not take them
+     BACKUP lift fan (RS-550 + propeller on the deck_* quarters), only if
+     you build it:
+     2x M3 x 6 socket head     motor to cage hub.  6 mm, NO LONGER.
+     6x M3 x 10 + 6x M3 nut    cage to tube lugs (nuts drop into the lugs)
+     Gel CA                    for the duct seams inside the bore
+     HS390 instead: 2x M2.5 x 5 socket head (M2.6 x 5 if its holes are
+                               M2.6, as on the Mabuchi 385), and a
+                               2.3 mm collet prop adapter
      The MECCANIXITY 5030 props have a 6 mm bore and the adapter is 5 mm:
      use the 5 mm ring from the prop's bag, and glue it if it is loose.
 
    Print settings  (per-part table in PRINT_SETTINGS.md next to this file)
    ------------------------------------------------------------------------
-     Material     PLA.  Parts on the craft are about 330 g at these settings
-                  (the deck quarters are the heavy ones, ~65-75 g each,
-                  duct included); the whole set with spares and the rack
-                  is about 500 g.
+     Material     PLA.  Parts on the race craft are about 540 g at these
+                  settings (the bdeck quarters are the heavy ones, ~57 g
+                  each, then the two cradles, 98 and 79 g); the whole race
+                  set with cards, test pieces, spares and templates is
+                  about 745 g (the backup prop deck's quarters are 77-79 g
+                  each, +370 g with the cage).
      Layers       0.2 mm, 0.4 mm nozzle
      Walls        3 everywhere; fan_cage 4 walls / 40% infill (it carries
                   the motor)
@@ -157,14 +169,40 @@
      Orientation  every part is already drawn the way it prints.  Do not
                   rotate anything except to fit the bed.
 
-   Build order (printed deck + fan)
+   Build order (the race build, blower deck: bdeck_* + blower_cradle)
    ------------------------------------------------------------------------
      1. Light-test each quarter's skin; tape any pinholes.
      2. Right side up on a flat table: lower front-right onto front-left
         (the dovetails only go in straight down), the same for the back
         pair, then lower the front half onto the back half.  No screws.
-        Bolt the bare fan_cage across all four duct tops: it holds the
-        duct round while the glue sets.
+     3. Wick thin CA into every dovetail outline and seam line from the
+        top face, and along the seam ribs underneath.  Clear tape over the
+        joints underneath.
+     4. Drop the cradle into its pocket in the middle of the deck (the
+        slotted window faces the FRONT) and drive 4x M4 x 10 through its
+        ears into the deck, snug, not tight (they self-tap PLA).
+     5. Stick 3 mm foam tape on the base round the port: a closed ring
+        hard against the port's edge, clear of the opening.
+     6. Push an M4 nut into each of the three hex pockets on the back
+        cheek's bosses.
+     7. Stand the blower in the cradle, outlet mouth down over the port,
+        round inlet to the front: its outlet sits over the port, at the
+        corner without a hole, and its three holes line up with the
+        cradle's.  3x M4 x 50 from the front, through the window cheek and
+        the blower into the nuts.  Wires out the open top.
+     8. Blue wire (PWM) left open = full speed.  CHECK THIS ON THE BENCH:
+        some 4-wire fans idle with PWM open (ENGINEERING_CHECK 8.7).
+        Do NOT tie blue to the 12 V wire.
+     Cut only TWO ~24 mm holes in the skirt, not six (ENGINEERING_CHECK
+     section 8.7): the blower makes pressure, not flow.  If it floats but
+     drags, open those two toward 28 mm before cutting a third.
+
+   Build order (BACKUP: prop deck, deck_* + fan_cage + RS-550)
+   ------------------------------------------------------------------------
+     1. Light-test each quarter's skin; tape any pinholes.
+     2. Join the quarters as in the blower build.  Bolt the bare fan_cage
+        across all four duct tops: it holds the duct round while the
+        glue sets.
      3. Wick thin CA into every dovetail outline and seam line from the
         top face, and along the seam ribs underneath.  Run a bead of gel
         CA down each duct seam inside the bore.  Clear tape over the
@@ -180,27 +218,7 @@
      above with the cage off.  This order is not optional.
      (Foam-board deck instead: glue fan_tube over the hole and fan_guard
      under it, airtight all the way round both flanges, then 4-6.)
-
-   Build order (blower deck: bdeck_* + blower_cradle)
-   ------------------------------------------------------------------------
-     1-3. As above, with the bdeck quarters (no duct seams, no cage).
-     4. Drop the cradle into its pocket in the middle of the deck (the
-        slotted window faces the FRONT) and drive 4x M4 x 10 through its
-        ears into the deck, snug, not tight (they self-tap PLA).
-     5. Stick 3 mm foam tape on the base round the port: a closed ring
-        hard against the port's edge, clear of the opening.
-     6. Push an M4 nut into each of the three hex pockets on the back
-        cheek's bosses.
-     7. Stand the blower in the cradle, outlet mouth down over the port,
-        round inlet to the front: its mouth sits at the port, flush at the
-        corner without a hole, and its three holes line up with the
-        cradle's.  3x M4 x 50 from the front, through the window cheek and
-        the blower into the nuts.  Wires out the open top.
-     8. Blue wire (PWM) left open = full speed.  CHECK THIS ON THE BENCH:
-        some 4-wire fans idle with PWM open (ENGINEERING_CHECK 8.7).
-        Do NOT tie blue to the 12 V wire.
-     Cut only TWO 24 mm holes in the skirt, not six (ENGINEERING_CHECK
-     section 8.7): the blower makes pressure, not flow.
+     Cut all six skirt holes for the propeller.
 
    Build order (thrust fan: tfan_cradle instead of the nozzle)
    ------------------------------------------------------------------------
@@ -212,10 +230,10 @@
         the heads sink into the inlet plate's counterbores, under the
         card guide, so the card slides over them.
      3. Drop the cradle into the nozzle's pocket on the deck, inlet
-        (card guide) to the FRONT, towards the fan cage.  The recess under
+        (card guide) to the FRONT, towards the lift fan.  The recess under
         its base goes over the slot's lip.  Press it home; no screws.
      4. Wire the fan to its OWN pack (the front-left one) through the
-        left-hand switch, and the lift motor to the rear-right pack through
+        left-hand switch, and the lift fan to the rear-right pack through
         the right-hand switch (rule 3f-iii: a switch per motor).  NEVER
         join the two packs in series: rule 3f-ii caps any two points at
         12.0 V by label.  Red +, black -, blue (PWM) left OPEN = full
@@ -223,8 +241,9 @@
         12 V wire.  Yellow (tach) unused, tape it.
      5. Drop a card into the guide.  "tfan_zero" shuts the inlet for the
         drift test; the others leave 15-50 mm open.  There is no magic
-        number for a fan: time each card on the track and keep the chart
-        (ENGINEERING_CHECK section 8.8).  Change TF_CARD_SET to the
+        number for a fan: time each card on the track and write the chart
+        on a laminated card that goes to impound with the craft (rule 2a;
+        ENGINEERING_CHECK section 8.8).  Change TF_CARD_SET to the
         heights that give the times you want and reprint.
 
    WHY THE MOTOR BOLTS STRAIGHT TO THE CAGE: an RS-550 shaft only sticks out
@@ -361,7 +380,7 @@ SOCK_PEG_D  = 11.2;   // pegs through the trays' 12 mm floor holes (print ~11.7)
 // breaks where a socket pad or a dovetail key is in the way.  LEGACY: only
 // drawn when DECK_LIP is off — on the top-face-up print the band's
 // underside is a bridge and a 0.28 mm relief there comes out as mush; the
-// lip + shock cord is the skirt attachment now.
+// lip wall is where the skirt's tape goes now (or the shock-cord cap).
 DECK_TAPE_IN = 10;
 DECK_TAPE_W  = 1.0;
 DECK_TAPE_D  = 0.28;
@@ -376,11 +395,14 @@ WEAR_PAD_CH = 0.2;    // edge chamfer: the first layer, one step in
 
 // ---------------------------------------------------------------- skirt lip
 // A lip round the underside of the edge, like a bucket rim turned down,
-// with a ridge at its bottom.  The skirt is a CAP: 1/8" or 3/16" shock cord
-// runs in a taped hem round the plastic's edge, like a shower cap or a bowl
-// cover.  Stretch it over the lip and the cord snaps in above the ridge; it
-// holds the skirt and seals it.  On, or off, in ten seconds, nothing taped.
-// The lip also stiffens the edge.
+// with a ridge at its bottom.  As built the skirt is TAPED: the sheet wraps
+// up the wall and over the ridge, and tape round the wall holds and seals
+// it, the ridge a hook under the tape.  Designed as a CAP: 1/8" or 3/16"
+// shock cord in a taped hem round the plastic's edge, like a shower cap or
+// a bowl cover, stretched over the lip so the cord snaps in above the ridge
+// (on or off in ten seconds, nothing taped).  The lip is sized for the cap
+// (LIP_H, LIP_CORD_D, SKIRT_HEM) and works for both, so nothing changes
+// between them.  The lip also stiffens the edge.
 DECK_LIP     = true;
 LIP_CROWN    = 5;      // the printed deck's sides bow out: each side's middle
                        // is on DECK_X / DECK_Y, its ends (the corners) 5 mm
@@ -409,19 +431,58 @@ SW_POS      = [118, -80];                 // switch brackets, panel centre, at (
 SWITCHES    = 2;                          // one per motor (rule 3f-iii), mirrored
                                           // left/right; 1 = the right one only
 // Batteries: two 12 V 2000 mAh NiMH packs, each a shrink-wrapped brick of
-// 10 x AA with bare leads (YUTSUJO 2-pack, Amazon B0D5MFVSRN; Tenergy
+// 10 x AA with bare leads (YUTSUJO 2-pack, Amazon B0D5MFVSRN, labelled
+// ELXJAR: 72.90 x 51.50 x 29.30 mm, 281.8 g by the listing; Tenergy
 // 11606 is the same thing at 73.5 x 53.5 x 30.5 mm).  One pack per motor,
 // NEVER in series: rule 3f-ii caps any two points at 12.0 V by label.
-// They lie flat, label up, in snap frames (pack_mount, PART 12): one in
-// the rear-right corner next to the switch, one front-left where the 2 x AA
-// trim tray was, so the 280 g bricks balance the fan at the back
-// (ENGINEERING_CHECK 5.5).  MEASURE YOURS and print one frame first.
+// They lie flat, label up, TAPED to the deck on their engraved outline
+// boxes (deck_marks_2d): one in the rear-right corner next to the switch,
+// one in the front-left corner.  Nothing else on the deck can move (the
+// rolls sit in fixed slots, everything else in its pocket), so the two
+// 282 g bricks are the trim weights: they are placed to balance the thrust
+// fan at the back and the coin bin at the front right (the balance knobs
+// below; ENGINEERING_CHECK 5.5).  No printed holder:
+// two straps of duct or gaffer tape over each pack, across its 51.5 mm
+// width near each end and 4 cm down onto the deck each side, clear of the
+// label (rule 3f-ii, "easily viewable").  Straps over the top, not foam
+// tape under it: the first build's foam-taped AA holders were a x0.8
+// "fell off" (rule 4j) waiting to happen.  The straps peel off so the packs
+// can be stored separately at impound (rule 2a); bring spare tape.
 PACK_SIZE   = [72.9, 51.5];               // footprint, from the listing
 PACK_H      = 29.3;                       // two layers of AA
-PACK_POS    = [[110, -109.5],             // rear right: the frame's +y face
-               [-70, DECK_Y / 2 - 42]];   // ends 1.9 mm short of the switch
-                                          // bracket's base.  Front left: its
-                                          // flange clears the stand's base
+PACK_POS    = [[110, -109.5],             // rear right: the pack's +y face
+               [-124, 126]];              // ends 3.8 mm short of the switch
+                                          // bracket's base; it cannot come
+                                          // inboard of the thrust fan's base.
+                                          // Front left: in the corner, as
+                                          // far from the bin as it goes
+
+// ---------------------------------------------------------------- balance
+// Grams, for the BAL line that assembly() prints: where the loaded craft's
+// centre of mass sits.  It floats level only if that is near the cushion's
+// centre (ENGINEERING_CHECK 5.5), and the taped packs are the only masses
+// that move, so PACK_POS is chosen to make the BAL line read near [0, 0].
+// Estimates from listings and STL volumes: weigh yours and correct them.
+G_DECK      = 227;        // the four bdeck quarters and their keys, from
+                          // the sliced set (the prop deck's are 309; both
+                          // on centre, so only the total moves)
+G_SKIRT     = 35;
+G_BLOWER    = 300 + 98;   // blower + its cradle, at (0, BLW_Y).  ~295 g is
+                          // Delta's sheet for the VH/SH/EH/GH family; the
+                          // 230 g some listings quote is the lower-power
+                          // L/M/H/HH family's sheet, a different fan
+G_PROP_FAN  = 220 + 15 + 61 + 82;  // backup: RS-550 + propeller + cage, on
+                          // centre, plus the 82 g the prop deck's quarters
+                          // weigh over G_DECK's bdeck figure (309 vs 227)
+G_TFAN      = 310;        // fan, cradle, a card, M4 hardware, on the slot
+G_NOZZLE    = 70;         // nozzle + a card (THRUST = "nozzle")
+G_TRAY      = 25 + 400;   // tray + bar + two rolls, each side (they cancel)
+G_BIN       = 23 + 200;   // bin + lid, the half roll and 20 loose, at BIN_POS
+G_STAND     = 12 + 10;    // stand + dowel
+G_SWITCH    = 9 + 25;     // bracket + switch + its wiring, each side
+G_PACK      = 282;        // each 12 V pack (listing photo)
+BAL_MAX     = 15;         // centre of mass this far off the deck centre is a
+                          // design error (asserted): move PACK_POS
 
 // ---------------------------------------------------------------- the fan
 // Motor: RS-550, 12 V, can 35.8 mm, two M3 holes 25 mm apart on the shaft
@@ -561,7 +622,7 @@ M25_HEAD_H  = 3.5;    // leaves 2.5 mm under the head: M2.5 x 5 goes 2.5 mm in
 
 // ---------------------------------------------------------------- blower
 // Optional fan instead of the propeller: a Delta BFB1212GH centrifugal
-// blower (120 x 120 x 32, 12 V, 3.96 A, 4 wires).  It makes ~4x the
+// blower (120 x 120 x 32, 12 V, 3.30 A rated, 4 wires).  It makes ~4x the
 // RS-550's pressure but half its flow, so the skirt gets 2 holes, not 6
 // (ENGINEERING_CHECK 8.7).  It stands ON ITS OUTLET EDGE in the middle of
 // the deck, inlet (the round face) towards the front, label towards the
@@ -571,30 +632,56 @@ M25_HEAD_H  = 3.5;    // leaves 2.5 mm under the head: M2.5 x 5 goes 2.5 mm in
 // through it, a front cheek that is a slotted guard window over the
 // inlet, a back cheek carrying the three screws' nuts, and windowed end
 // walls.  Three Ø4.3 holes on a 105 mm square, at every corner but the
-// outlet's.  Measured from the photos and the datasheet outline: CHECK YOURS.
-BLW_SIZE    = 120;
+// outlet's.  Numbers from Delta's BFB1212GH-A datasheet drawing ("BFB
+// 120 x 120 x 32 MM SERIES", catalogue p. 138); the ones it does not
+// dimension are scaled off it and say so.
+BLW_SIZE    = 120;    // datasheet 120 ± 1 each way
 BLW_H       = 32;
-BLW_HOLE_P  = 105;    // hole pitch (square)
-BLW_HOLE_D  = 4.3;    // the blower's holes, through its full 32 mm (check)
-BLW_HAND    = 1;      // seen from the inlet side, outlet down: +1 if the
-                      // corner WITHOUT a hole is at the bottom RIGHT (+x),
-                      // -1 if it is at the bottom LEFT
-BLW_INLET_D = 90;     // the round inlet opening (assembly preview only)
-// the outlet is NOT the whole bottom face: a rectangular mouth on it, from
-// the hole-less corner along the face (datasheet chain 2 + 28 + 2 = 32
-// thick, 74 wide; the photos agree).  The port is drawn round its inside.
-BLW_OUT_W   = 74;     // mouth outside width, along the face from the corner
-BLW_OUT_T   = 2;      // mouth wall: inside is 70 x 28
-BLW_OUT_OFF = 0;      // corner to the mouth's outside edge (flush)
-BLW_STEP    = 0.5;    // the DECK's port is this much bigger than the mouth's
-                      // inside each way: a step down below the cradle, not
-                      // a lip the jet hits
-BLW_CR_STEP = -1;     // the CRADLE's port, the same way: 1 mm INSIDE the
-                      // mouth each way (68 x 26).  At +0.5 the port showed
-                      // round the real mouth on the first print ("exhaust
-                      // hole too large"); the blower is now located by the
-                      // box to 0.3 mm, so a 1 mm lip is all it needs.  The
-                      // deck's port stays bigger: no deck reprint
+BLW_HOLE_P  = 105;    // hole pitch (square), datasheet 105.0 ± 0.3
+BLW_HOLE_D  = 4.3;    // the blower's holes, datasheet Ø4.3 ± 0.2, through
+                      // its full 32 mm
+BLW_HAND    = 1;      // stand it on its outlet edge, LABEL towards you: +1
+                      // if the corner WITHOUT a hole (the outlet's) is at
+                      // the bottom right (+x), -1 if at the bottom left.
+                      // The datasheet's view from the inlet side has it
+                      // top left, the outlet on the left face: that is +1
+BLW_INLET_D = 76;     // the round inlet: the drawing's outermost full circle
+                      // round the impeller (scaled; Delta's older BFB
+                      // drawing dimensions the inlet Ø74)
+BLW_INLET_OFF = 5;    // the inlet's centre is this far off the housing's
+                      // middle, along the outlet edge, AWAY from the
+                      // outlet's corner (scaled: the impeller's centre line
+                      // is 5 mm off the 120's middle).  Centred the other
+                      // way (the drawing's 60.0 to it)
+// the outlet is NOT the whole bottom face: an opening in it, starting at
+// the hole-less corner.  Datasheet: 60.0 ± 0.5 long, and across the
+// thickness a 3.3 wall + 26.7 opening + 2.0 wall = 32.  The ports are
+// drawn round the opening.
+BLW_OUT_L   = 60;     // the opening, along the edge
+BLW_OUT_W   = 26.7;   // the opening, across the thickness
+BLW_OUT_SHIFT = 0.65; // ... whose centre is (3.3 - 2.0) / 2 off the
+                      // blower's middle, towards one face.  The drawing
+                      // does not say which (inlet or label), so the ports
+                      // are centred and allow for it either way
+BLW_OUT_END = 2;      // housing end (the hole-less corner) to the opening.
+                      // Not dimensioned: scaled off the side view, where
+                      // 2.0 + 60 + 2.2 + the dimensioned 55.0 = 120
+BLW_STEP    = 0.5;    // the DECK's port is this much bigger than the opening
+                      // each way (and BLW_OUT_SHIFT more across it): a step
+                      // down below the cradle, not a lip the jet hits
+BLW_OUT_THICK = 0;    // which face the 3.3 mm wall is on: +1 the inlet's
+                      // (front), -1 the label's, 0 not looked yet (the
+                      // cradle's port is then centred).  Look at the outlet:
+                      // the walls either side of it are visibly 3.3 and 2.0.
+                      // Only the cradle's port follows it, so the deck's
+                      // port (both ways) never needs a reprint
+// The CRADLE's port is the opening itself at the base's top face, where
+// the blower meets it, and flares to the deck's port at its bottom face:
+// nothing the jet hits head on, only a step down.  The second cradle's port
+// stopped 0.8 mm inside the opening all round (1.45 across): a flat lip
+// across 13 % of the jet, ~10 Pa.  The first two cradles were drawn round a
+// 74 mm mouth flush at the corner (74 is the older drawing's inlet) and
+// their ports ran ~10 mm past the outlet's far end ("exhaust hole too large")
 BLW_Y       = 0;      // blower centre (its thickness) on the deck's centre
                       // line: its mass over the cushion, the port and the
                       // cradle's pocket straddling both seams
@@ -614,16 +701,19 @@ BLW_IN_T    = 7.8;    // the front cheek (the window plate), thick like the
 BLW_GASKET  = 1.5;    // blower bottom to the base's top: 3 mm foam tape
                       // round the port, squeezed to half
 BLW_BAR     = 1.2;    // guard plates across the port, on the bed: thin and
-BLW_BAR_H   = 6;      // deep, edge on to the flow (~16 % blocked, ~7 Pa).
-                      // GRID_OPEN apart
+BLW_BAR_H   = 6;      // deep, edge on to the flow (~16 % blocked), GRID_OPEN
+                      // apart, their top (upstream) edges chamfered
+                      // GRID_CHAMF as the cage's rings, so the jet meets a
+                      // point, not a flat: ~4 Pa, not ~10
 BLW_BOSS    = 12;     // nut bosses (outside the back cheek): this wide, flat topped,
                       // pointed underneath at 45 degrees, so they print on
                       // the vertical cheeks without support
 BLW_COL_D   = 10;     // deck columns under the base screws, bed to skin
 BLW_SCREW_L = 50;     // M4 x 50, the three through the blower
-BLW_GUARD_ZONE = BLW_INLET_D + 2; // the slotted window over the inlet (front
-                      // cheek): 1 mm round the inlet, as the tfan's window.
-                      // It was 110, wider than the inlet behind it
+BLW_GUARD_ZONE = BLW_INLET_D + 4; // the slotted window over the inlet (front
+                      // cheek), centred on it: 2 mm round it, not the
+                      // tfan's 1, as the inlet's size and place are scaled
+                      // off the drawing.  It was 92, round a guessed Ø90
 CR_BASE     = 3;      // the cradle's base: SOCK_D of it in its pocket, the
                       // rest proud of the deck
 CR_EAR      = 10;     // base screw ears, out from its front and back edges
@@ -681,9 +771,10 @@ EXIT_D      = 46;     // hole in the back wall and the outer plate.  The card's
 // craft hard enough on the track.  So a Wathai 92 x 92 x 38 mm 12 V axial
 // case fan (5800 rpm, 118 CFM, 1.2 A, dual ball bearing, 4 wires) stands on
 // its edge over the nozzle slot, axis along Y, inlet to the FRONT, blowing
-// straight back.  In free air it makes ~0.75 N at the ~10.4 V the pack gives
-// under load: ~3 s for the 1.85 m track, so every target time needs it
-// THROTTLED (tools/tfan_model.js).  An orifice at the OUTLET barely slows a
+// straight back.  It runs at a full 12 V from its own pack; through the
+// cradle's guard window it makes ~0.34 N, ~5.5 s for the 1.85 m track from
+// a standing start (~4.9 s from the race start), so every target time needs
+// it THROTTLED (tools/tfan_model.js).  An orifice at the OUTLET barely slows a
 // fan (the jet just speeds up), so the throttle is at the INLET: a card hangs
 // in a guide over the inlet window and leaves a window TF_CARD_H high open at
 // the bottom.  Smaller window = less flow = less thrust (about flow squared)
@@ -734,12 +825,12 @@ TF_SCREW_L  = 50;     // M4 x 50, as the blower's: through both plates
 TF_CARD_W   = 90;     // shutter cards: wider than the window (asserted);
                       // CARD_T thick, same T head as the speed cards
 TF_CARD_H   = 25;     // for PART = "tfan_card": the window it leaves open, mm
-TF_CARD_SET = [15, 20, 25, 30, 40, 50]; // "tfan_cards".  The model says ~28 s
-                      // down to ~8 s at 10.4 V, ~6 s with no card; the fan's
+TF_CARD_SET = [15, 20, 25, 30, 40, 50]; // "tfan_cards".  The model (12 V, own
+                      // pack) says ~27 s down to ~8 s, ~5.5 s with no card
+                      // (~4.9 s timed from the race start); the fan's
                       // real pressure curve is unknown, so CALIBRATE, then
                       // set the heights that give the times you want.  Six
                       // cards fill the bed; print more as a second batch
-TF_RACK_LABELS = concat(["0"], [for (h = TF_CARD_SET) str(h)]); // "tfan_rack"
 
 // ---------------------------------------------------------------- speed plates
 // The boss goes PLATE_BOSS_T - PLATE_FLANGE_T deep into the seat.  Air
@@ -759,42 +850,6 @@ PLATE_TAB_H    = 20;
 PLATE_TAB_Y    = 36;
 PLATE_TEXT_D   = 0.6;   // number is cut INTO the back face, readable from
                         // behind the craft once the plate is in
-
-// ---------------------------------------------------------------- plate rack
-RACK_N       = 13;      // slots.  States and Nationals use 0.5 s steps:
-RACK_STEP    = 1;       // set RACK_STEP = 0.5 and print two racks, one with
-RACK_T0      = 6;       // RACK_T0 = 6 and one with RACK_T0 = 12.5
-RACK_SLOT_W  = (NOZZLE_V == 2) ? CARD_T + 1.2 : 7.2;
-RACK_FIN_T   = (NOZZLE_V == 2) ? 1.6 : 2;
-RACK_PITCH   = (NOZZLE_V == 2) ? CARD_HEAD_D + 2.2      // cards: the 8 mm heads
-                               : RACK_SLOT_W + RACK_FIN_T; // sit side by side
-RACK_FIN_H   = (NOZZLE_V == 2) ? 18 : 24;
-RACK_DEPTH   = 62;      // the plates are 60 mm across the flange
-RACK_LABEL   = 15;
-RACK_BASE_T  = 2.4;
-
-// ---------------------------------------------------------------- calibration chart
-// The chart must be IMPOUNDED to be used on the floor (rule 2a: nothing
-// comes in after impound), so it is a PLA tablet, not paper.  One column
-// per surface: the lesson from plywood state tracks is that a smooth-floor
-// calibration is useless on wood — each surface gets its own magic number.
-// Run 2 needs no chart at all: d2 = d1 x t1 / TT (engraved in the footer).
-CHART_MAGICS = [["SMOOTH", MAGIC], ["WOOD", MAGIC]]; // [name, magic] per
-                       // surface.  Measure the wood number at a practice
-                       // session and update it here; reprint both copies.
-CHART_REV    = "A";    // bump when a magic changes, so stale charts get binned
-CHART_T0     = 6;      // first row's target time (s)
-CHART_T1     = 18;     // last row
-CHART_STEP   = 1;      // 0.5 also fits: 25 rows stays under the bed assert
-CHART_COL0   = 18;     // TT label column width
-CHART_COL    = 28;     // width of one surface column
-CHART_ROW    = 9;      // row pitch
-CHART_MARGIN = 6;
-CHART_TAB_T  = 2.4;    // tablet thickness
-CHART_TEXT_D = 0.6;    // engraved like PLATE_TEXT_D; stroke >= 0.5 at size 5
-CHART_CELL_S = 5;      // cell text size
-RACK_AUX_LABELS = ["0", "15mm", "22mm", "30mm"]; // match the card heads
-                       // exactly ("15" would read as a TT-15 speed card)
 
 // ---------------------------------------------------------------- nickel trays
 // A bank roll of nickels is 21.6 to 22.5 mm across and 80 to 85 mm long
@@ -873,51 +928,13 @@ SW_HOLE_Z   = 22;     // body bottom ends up 14 mm above the deck
 SW_BASE_D   = 30;     // glue flange under the body
 SW_BASE_T   = 3;
 
-// ---------------------------------------------------------------- battery mounts
-// The first build taped AA holders down with foam tape; on a rough track
-// that is a x0.8 "something fell off" waiting to happen.  The packs sit in
-// GLUE-ON snap frames — nothing may pierce the deck skin, it is the air
-// cushion's lid — aligned by eye to the engraved outline boxes
-// (deck_marks_2d).  A frame counts as "wires" (rule 3b: holders and
-// connectors) and stays on the craft at impound: the pack lifts out (rule
-// 2a).  A strip of foam tape INSIDE each frame preloads the pack up into
-// the hooks: located by the fence, damped by the tape, zero rattle.  The
-// fence is low and the hooks are 1.2 mm nibs on the pack's edge, so the
-// label on its top face is never covered (rule 3f-ii, "easily viewable").
-BATT_FIT      = 0.3;   // per side: drop-in; the tape preload takes the slack
-BATT_WALL     = 1.6;
-BATT_FENCE_H  = 10;    // ~20 mm of the pack's wrap shows above it
-BATT_FLANGE   = 5;     // glue flange width.  NONE on the +Y side: at the
-                       // rear-right frame the switch bracket's base is
-                       // 1.9 mm away
-BATT_FLANGE_T = 1.2;
-BATT_LIP      = 2;     // fixed lip tabs over the -Y rim, 45 deg under-chamfer
-BATT_LIP_W    = 12;
-BATT_NOTCH_W  = 12;    // wire notch in the -Y wall (the bare leads exit)
-BATT_FOAM     = 0.8;   // the 1 mm foam strip at ~20% crush.  Hooks and lips
-                       // sit at PACK_H + BATT_FOAM: they can close over the
-                       // rim AND the foam still preloads the pack up
-BATT_ARM_TIP  = 10;    // +Y snap arms: SIDEWAYS cantilevers in the wall
-BATT_ARM_ROOT = 27;    // plane, rooted outboard (|x| = ROOT..wall end),
-BATT_ARM_T    = 1.2;   // free tip toward the middle.  Flex bends the blade
-BATT_ARM_BLADE= 3.3;   // about a vertical axis — in-plane, never across
-                       // layer adhesion (the tray_bar rule).  The blade is
-                       // the wall's top BATT_ARM_BLADE mm, freed by a slit
-                       // under it.  Pressing the pack in spreads the tip
-                       // BATT_HOOK - BATT_FIT = 0.9 mm over the 17 mm from
-                       // the root: strain = 3*d*t/(2*L^2) = 3 x 0.9 x 1.2
-                       // / (2 x 17^2) ~ 0.6% vs 3-5% in-plane PLA break
-BATT_HOOK     = 1.2;   // 1.0 held the 135 g AA holders; the 280 g brick
-                       // gets 1.2.  (Packs lift out from the top; the arms
-                       // only move when the pack itself comes out)
-WCLIP_N       = 6;
-WCLIP_W       = 8;     // channel: two 3.5 mm 18 AWG wires side by side
-WCLIP_H       = 4;
 
 
 /* ==========================================================================
    SHARED HELPERS
    ========================================================================== */
+
+function vsum(v, i = 0) = i >= len(v) ? 0 : v[i] + vsum(v, i + 1);
 
 // Concentric ring openings, GRID_OPEN wide, tied together by spokes.  About
 // 67% open, against 45% for a square mesh, and a 9.5 mm rod still cannot
@@ -1387,9 +1404,6 @@ module tfan_cards(set = TF_CARD_SET) {
         translate([(i % 2) * (hw + 6), tf_row_y(set, floor(i / 2)), 0]) tfan_card(set[i]);
 }
 
-// their rack: the speed-card rack, deep enough for the wider cards
-module tfan_rack() { plate_rack(TF_RACK_LABELS, TF_CARD_W + 2); }
-
 
 /* ==========================================================================
    PART 5a — SPEED CARD  (for nozzle v2)
@@ -1434,10 +1448,6 @@ module card(hole_d = 22, label = "12") {
 // hole, about 1.4 s at 18 s, and 17 s and 17.5 s would print the same.
 function plate_hole(t) = round(10 * MAGIC / t) / 10;
 function plate_label(t) = (t == floor(t)) ? str(floor(t)) : str(t);
-// same rounding, any magic: the chart must print exactly what a card drills
-function chart_hole(m, t) = round(10 * m / t) / 10;
-// "24.2", always one decimal, no float noise ("24.199999")
-function fmt1(x) = str(floor(round(10 * x) / 10), ".", round(10 * x) % 10);
 
 module plate_flange_2d() {
     hull() {
@@ -1493,126 +1503,6 @@ module orifice_test() {
     for (i = [0 : 2])
         translate([(i % cols) * pitch_x, -floor(i / cols) * pitch_y, 0])
             orifice([15, 22, 30][i], str([15, 22, 30][i], "mm"));
-}
-
-
-/* ==========================================================================
-   PART 6 — PLATE RACK
-   Goes into impound with the craft as spare parts, so the plates cannot get
-   mixed up.  Numbers read from above.  Prints flat, no supports.
-   ========================================================================== */
-// labels = undef: the speed-card rack, numbered RACK_T0 upward (unchanged).
-// labels = a list: the same rack with those labels and as many slots —
-// rack_aux below uses it for the zero + test cards, tfan_rack (PART 4b) for
-// the fan's shutter cards, with a deeper slot for their wider cards.
-module plate_rack(labels = undef, depth = RACK_DEPTH) {
-    pair  = (NOZZLE_V == 2);      // cards: a pair of thin fins per slot, spaced
-                                  // so the heads sit side by side above them
-    n     = is_undef(labels) ? RACK_N : len(labels);
-    pitch = RACK_PITCH;
-    span  = RACK_FIN_T + RACK_SLOT_W + (pair ? RACK_FIN_T : 0);
-    off   = pair ? (pitch - span) / 2 : 0;
-    len_x = pair ? n * pitch : n * pitch + RACK_FIN_T;
-    dep_y = depth + RACK_LABEL;
-
-    // base
-    linear_extrude(RACK_BASE_T) rrect([len_x, dep_y], 4);
-    // fins and numbers
-    for (i = [0 : n - 1]) {
-        x     = i * pitch + off;
-        label = is_undef(labels) ? plate_label(RACK_T0 + i * RACK_STEP)
-                                 : labels[i];
-        translate([x, RACK_LABEL, RACK_BASE_T - EPS])
-            cube([RACK_FIN_T, depth, RACK_FIN_H]);
-        if (pair)
-            translate([x + RACK_FIN_T + RACK_SLOT_W, RACK_LABEL, RACK_BASE_T - EPS])
-                cube([RACK_FIN_T, depth, RACK_FIN_H]);
-        translate([x + RACK_FIN_T + RACK_SLOT_W / 2, RACK_LABEL / 2, RACK_BASE_T - EPS])
-            raised_text(label, pair ? ((len(label) > 2) ? 3.5 : 5)
-                                    : ((len(label) > 2) ? 4 : 6), 0.8 + EPS);
-    }
-    if (!pair)                    // plates: one shared fin closes the last slot
-        translate([n * pitch, RACK_LABEL, RACK_BASE_T - EPS])
-            cube([RACK_FIN_T, depth, RACK_FIN_H]);
-}
-
-// the zero card and the three calibration cards get their own rack, so the
-// whole card family goes to impound sorted and nothing rides loose
-module rack_aux() { plate_rack(RACK_AUX_LABELS); }
-
-
-/* ==========================================================================
-   PART 6b — CALIBRATION CHART
-   An engraved PLA tablet of hole size against target time, one column per
-   surface.  Rule 2a: nothing comes into the track area after impound, so
-   the chart goes to impound WITH the craft — paper gets lost or wet, a PLA
-   tablet rides in the box.  PRINT TWO (one is a spare; spares are legal
-   impound items).  Prints flat; the text is engraved into the TOP face and
-   is NOT mirrored, unlike speed_plate, which engraves its bed face.
-   ========================================================================== */
-module chart_plate() {
-    times = [for (t = [CHART_T0 : CHART_STEP : CHART_T1]) t];
-    nr    = len(times);
-    ns    = len(CHART_MAGICS);
-    w     = 2 * CHART_MARGIN + CHART_COL0 + ns * CHART_COL;
-    // rows from the top: title, surface names, magics, nr data rows,
-    // two footer lines
-    h     = 2 * CHART_MARGIN + (nr + 5) * CHART_ROW;
-    assert(w <= 250 && h <= 250,
-           str("chart_plate is ", w, " x ", h,
-               " mm: too big for the bed.  Fewer surfaces or a bigger CHART_STEP."));
-    for (s = CHART_MAGICS)
-        echo(str("CHART    ", s[0], "  magic ", s[1], "  rev ", CHART_REV,
-                 "  (d mm = ", s[1], " / TT)"));
-
-    cx0 = CHART_MARGIN + CHART_COL0 / 2;                        // TT column
-    function cxs(j) = CHART_MARGIN + CHART_COL0 + (j + 0.5) * CHART_COL;
-    function ry(r)  = h - CHART_MARGIN - (r + 0.5) * CHART_ROW; // row r, top down
-
-    difference() {
-        linear_extrude(CHART_TAB_T) rrect([w, h], 3);
-        // all the text, cut into the top face
-        translate([0, 0, CHART_TAB_T - CHART_TEXT_D])
-            linear_extrude(CHART_TEXT_D + EPS) {
-                translate([w / 2, ry(0)])
-                    text(str("HOVERCRAFT B  rev ", CHART_REV), size = 5,
-                         halign = "center", valign = "center");
-                translate([cx0, ry(1)])
-                    text("TT s", size = CHART_CELL_S,
-                         halign = "center", valign = "center");
-                translate([cx0, ry(2)])
-                    text("d mm", size = CHART_CELL_S,
-                         halign = "center", valign = "center");
-                for (j = [0 : ns - 1]) {
-                    translate([cxs(j), ry(1)])
-                        text(CHART_MAGICS[j][0], size = CHART_CELL_S,
-                             halign = "center", valign = "center");
-                    translate([cxs(j), ry(2)])
-                        text(str("M=", CHART_MAGICS[j][1]), size = CHART_CELL_S,
-                             halign = "center", valign = "center");
-                }
-                for (i = [0 : nr - 1]) {
-                    translate([cx0, ry(3 + i)])
-                        text(plate_label(times[i]), size = CHART_CELL_S,
-                             halign = "center", valign = "center");
-                    for (j = [0 : ns - 1])
-                        translate([cxs(j), ry(3 + i)])
-                            text(fmt1(chart_hole(CHART_MAGICS[j][1], times[i])),
-                                 size = CHART_CELL_S,
-                                 halign = "center", valign = "center");
-                }
-                translate([w / 2, ry(3 + nr)])
-                    text("d (mm) = M / TT", size = CHART_CELL_S,
-                         halign = "center", valign = "center");
-                translate([w / 2, ry(4 + nr)])
-                    text("run2: d2 = d1 x t1 / TT", size = CHART_CELL_S,
-                         halign = "center", valign = "center");
-            }
-        // rules under the header block and above the footer
-        for (yy = [ry(2) - CHART_ROW / 2, ry(2 + nr) - CHART_ROW / 2])
-            translate([CHART_MARGIN, yy - 0.4, CHART_TAB_T - CHART_TEXT_D])
-                cube([w - 2 * CHART_MARGIN, 0.8, CHART_TEXT_D + EPS]);
-    }
 }
 
 
@@ -1910,143 +1800,6 @@ module switch_bracket() {
 
 
 /* ==========================================================================
-   PART 12 — BATTERY PACK MOUNTS
-   Two 12 V 2000 mAh NiMH packs (10 x AA bricks, PACK_SIZE x PACK_H), one
-   per motor, lying flat at PACK_POS.  The first build's AA holders were
-   foam-taped to the deck — a shake-off risk (rule 4j, anything falling
-   off = x0.8) — and their spring contacts added 1-2.4 ohm, which is what
-   starved the motor.  A frame glues to the deck over its engraved outline
-   box: nothing pierces the airtight skin, and the frame counts as "wires"
-   under rule 3b, so it stays on the craft at impound while the pack lifts
-   out (rule 2a).  A strip of foam tape goes INSIDE the frame, under the
-   pack, preloading it up into the hooks: zero rattle.  The fence is low
-   and the hooks are nibs, so the label on the pack's top face stays in
-   full view (rule 3f-ii).
-   ========================================================================== */
-
-// one snap frame per pack; print TWO, one STL serves both corners.  Load:
-// hook the pack's -Y top edge under the two lip tabs, press the +Y edge
-// down past the two snap arms.  The leads leave through the notch in the
-// -Y wall, or the gap between the arm tips on +Y.
-module pack_mount() {
-    ix = PACK_SIZE[0] + 2 * BATT_FIT;       // 73.5 cavity
-    iy = PACK_SIZE[1] + 2 * BATT_FIT;       // 52.1
-    ox = ix + 2 * BATT_WALL;
-    oy = iy + 2 * BATT_WALL;
-    hz = PACK_H + BATT_FOAM;                // hook underside: the pack's top
-                                            // edge, riding on the foam
-    ht = hz + 1.5;                          // -Y wall and arm tops
-    az = ht - BATT_ARM_BLADE;               // the slit under each arm blade
-
-    // fence ring + the tall -Y wall, with the wire notch cut out of it
-    difference() {
-        union() {
-            linear_extrude(BATT_FENCE_H, convexity = 4) difference() {
-                rrect([ox, oy], 2, center = true);
-                square([ix, iy], center = true);
-            }
-            translate([-ox / 2, -oy / 2, 0]) cube([ox, BATT_WALL, ht]);
-        }
-        // wire notch, centred: the leads leave over the fence
-        translate([-BATT_NOTCH_W / 2, -oy / 2 - EPS, BATT_FENCE_H])
-            cube([BATT_NOTCH_W, BATT_WALL + 2 * EPS, ht]);
-    }
-    // lip tabs on the -Y wall top: true 45-degree underside from the wall
-    // face at ht - BATT_LIP up to the 2 mm tip, so the pack's top edge
-    // (at ~hz on its foam) wedges under it and the preload self-tightens
-    for (s = [-1, 1])
-        translate([s * 17 - BATT_LIP_W / 2, -iy / 2, 0])
-            rotate([90, 0, 90]) linear_extrude(BATT_LIP_W)
-                polygon([[0, ht - BATT_LIP], [BATT_LIP, ht], [0, ht]]);
-    // +Y snap arms: a tall thin wall segment each side whose top strip is
-    // a SIDEWAYS cantilever — rooted outboard, slit free below, tip toward
-    // the middle with the hook on it.  The blade bends about a vertical
-    // axis, so snap flex loads the plastic in-plane (the tray_bar rule);
-    // the 1.2 mm slit roof is a short bridge the printer handles.  Hook:
-    // 45-degree underside (printable), 0.5 mm hold face at hz, then a cam
-    // ramp the pack's rim rides to spread the arm ~0.9 mm on the way in
-    for (s = [-1, 1]) scale([s, 1, 1]) {
-        difference() {
-            translate([BATT_ARM_TIP, iy / 2, 0])
-                cube([ix / 2 - 1 - BATT_ARM_TIP, BATT_ARM_T, ht]);
-            translate([BATT_ARM_TIP - EPS, iy / 2 - EPS, az - 1.5])
-                cube([BATT_ARM_ROOT - BATT_ARM_TIP + EPS,
-                      BATT_ARM_T + 2 * EPS, 1.5]);
-        }
-        translate([BATT_ARM_TIP, 0, 0]) rotate([90, 0, 90]) linear_extrude(5)
-            polygon([[iy / 2 + 0.4,       hz - BATT_HOOK - 0.4],
-                     [iy / 2 - BATT_HOOK, hz],
-                     [iy / 2 - BATT_HOOK, hz + 0.5],
-                     [iy / 2 + 0.4,       ht]]);
-    }
-    // glue flange: -Y and +/-X only — at the rear-right frame the switch
-    // bracket base sits 1.9 mm off the +Y face.  Open floor, so the
-    // engraved deck mark stays visible for glue-up
-    linear_extrude(BATT_FLANGE_T) difference() {
-        intersection() {
-            rrect([ox + 2 * BATT_FLANGE, oy + 2 * BATT_FLANGE], 3, center = true);
-            translate([0, -BATT_FLANGE])
-                square([ox + 2 * BATT_FLANGE, oy + 2 * BATT_FLANGE], center = true);
-        }
-        square([ix, iy], center = true);
-    }
-}
-// the frame's outer half-size (walls) and the flange's, for the fit checks
-function pack_frame_half()  = [PACK_SIZE[0] / 2 + BATT_FIT + BATT_WALL, PACK_SIZE[1] / 2 + BATT_FIT + BATT_WALL];
-function pack_flange_half() = pack_frame_half() + [BATT_FLANGE, BATT_FLANGE];
-
-// C-saddles for the twin 18 AWG runs: glue 2-3 along each pack-to-
-// switch run.  A flapping wire run is a x0.8 "fell off" waiting to
-// happen, and prop bait.  The 45-degree hooks leave a 3 mm mouth — under
-// the 3.5 mm wire, so each wire clicks past (the hooks flex ~0.25 mm a
-// side) and cannot bounce back out.  Both hook faces print at 45.
-module wire_clips() {
-    for (i = [0 : WCLIP_N - 1])
-        translate([i * 16, 0, 0]) rotate([90, 0, 0])
-            linear_extrude(10, center = true, convexity = 4)
-                for (s = [-1, 1]) scale([s, 1]) {
-                    square([6, 1.2]);                                   // half flange
-                    translate([WCLIP_W / 2, 0])
-                        square([1.2, 1.2 + WCLIP_H]);                   // wall
-                    polygon([[WCLIP_W / 2 + 1.2, 1.2 + WCLIP_H],        // hook
-                             [1.5, 1.2 + WCLIP_H + 3.7],
-                             [1.5, 1.2 + WCLIP_H + 2.5],
-                             [WCLIP_W / 2, 1.2 + WCLIP_H]]);
-                }
-}
-
-
-/* ==========================================================================
-   WEAR PAD
-   Prints flat.  Duct-tape it to the outside centre of the bag, chamfered
-   side towards the track, then cut the six air holes in a ring 3 cm out
-   from its edge, as the workshop says.
-   ========================================================================== */
-module wear_pad() {
-    cylinder(d1 = WEAR_PAD_D - 2 * WEAR_PAD_CH, d2 = WEAR_PAD_D, h = WEAR_PAD_CH + EPS);
-    translate([0, 0, WEAR_PAD_CH]) cylinder(d = WEAR_PAD_D, h = WEAR_PAD_T - WEAR_PAD_CH);
-}
-
-
-/* ==========================================================================
-   BONUS — MARKING TEMPLATES
-   Lay these on the foam board and trace round the inside.  Saves hunting for
-   a bowl exactly 12 cm across.
-   ========================================================================== */
-module templates() {
-    linear_extrude(2, convexity = 4) {
-        difference() { circle(d = DECK_HOLE_D + 14); circle(d = DECK_HOLE_D); }
-        // slot template below the ring, so the pair fits a 220 mm bed
-        translate([0, -(DECK_HOLE_D / 2 + 7 + SLOT_Y / 2 + 7 + 6)])
-            difference() {
-                rrect([SLOT_X + 14, SLOT_Y + 14], 2, center = true);
-                rrect([SLOT_X, SLOT_Y], 2, center = true);
-            }
-    }
-}
-
-
-/* ==========================================================================
    PART 11 — PRINTED DECK  (optional, replaces the foam board)
    Four quarters, each about 167 x 172 mm, so each one fits the P1S bed —
    with the fan duct and the bottom guard BUILT IN.  The airflow is one
@@ -2096,7 +1849,8 @@ function slot_centre() = [0, -DECK_Y / 2 + SLOT_BACK];
 
 // the printed deck's edge: DECK_X x DECK_Y, R10 corners, each side bowed
 // out by LIP_CROWN (a parabola: the middle on the line, the ends in), so
-// the skirt's hem cord presses on the lip all the way round (see LIP_CROWN).
+// a skirt cap's hem cord would press on the lip all the way round (see
+// LIP_CROWN; the taped skirt keeps the same edge).
 // Everything that follows the edge — skin, band, rib zone, lip — uses this.
 module deck_edge_2d() {
     c = DECK_LIP ? LIP_CROWN : 0;
@@ -2378,7 +2132,7 @@ module duct_guard_full() {
 // ---- the blower (bdeck_* and blower_cradle).  Installed coordinates, deck
 // top at z = 0.  The blower stands on its outlet edge, centred on
 // (0, BLW_Y), BLW_SIZE tall, inlet face towards +y (the front), label
-// towards -y.  Its 70 x 28 mouth (BLW_OUT_*) is on its bottom edge at the
+// towards -y.  Its 60 x 26.7 outlet (BLW_OUT_*) is on its bottom edge at the
 // hole-less corner, so the jet goes straight down through a port in the
 // cradle's base and the deck.  The base sits in a deck pocket, the blower
 // on a foam ring on the base.
@@ -2386,13 +2140,16 @@ function blw_b()      = BLW_SIZE / 2;
 function blw_zb()     = CR_BASE - SOCK_D + BLW_GASKET;   // blower bottom
 function blw_zc()     = blw_zb() + blw_b();              // its centre height
 function blw_zt()     = blw_zb() + BLW_SIZE;             // its top = cradle top
-// the port across x: the mouth's inside, s wider each side (BLW_STEP in
-// the deck, BLW_CR_STEP in the cradle)
-function blw_xs(s = BLW_STEP) = let(a = blw_b() - BLW_OUT_OFF - BLW_OUT_T + s,
-                                    c = blw_b() - BLW_OUT_OFF - BLW_OUT_W + BLW_OUT_T - s)
+// the deck's port: the outlet's opening, s bigger each side (BLW_STEP).
+// Across it (y) the opening may sit BLW_OUT_SHIFT either way: the port
+// takes both
+function blw_xs(s = BLW_STEP) = let(a = blw_b() - BLW_OUT_END + s,
+                                    c = blw_b() - BLW_OUT_END - BLW_OUT_L - s)
                                 BLW_HAND > 0 ? [c, a] : [-a, -c];
 function blw_pw(s = BLW_STEP) = blw_xs(s)[1] - blw_xs(s)[0];    // port width (x)
-function blw_pd(s = BLW_STEP) = BLW_H - 2 * BLW_OUT_T + 2 * s;  // port depth (y)
+function blw_pd(s = BLW_STEP) = BLW_OUT_W + 2 * s + 2 * sign(s) * BLW_OUT_SHIFT; // depth (y)
+function blw_inlet_x() = -BLW_HAND * BLW_INLET_OFF;      // the inlet's centre
+function blw_out_y()  = BLW_Y - BLW_OUT_THICK * BLW_OUT_SHIFT; // the opening's centre (y)
 function blw_y_lab()  = BLW_Y - BLW_H / 2 - BLW_CLR;     // back cheek, inside
 function blw_y_in()   = BLW_Y + BLW_H / 2 + BLW_CLR;     // front cheek, inside
 function blw_x_in()   = blw_b() + BLW_CLR;               // end walls, inside
@@ -2419,6 +2176,10 @@ function blw_plate_gap() = let(pitch = GRID_OPEN + BLW_BAR,
 module blw_port_2d(s = BLW_STEP) {
     translate([blw_xs(s)[0], BLW_Y - blw_pd(s) / 2]) square([blw_pw(s), blw_pd(s)]);
 }
+// the outlet's opening itself, where BLW_OUT_THICK puts it
+module blw_opening_2d() {
+    translate([blw_xs(0)[0], blw_out_y() - BLW_OUT_W / 2]) square([BLW_OUT_L, BLW_OUT_W]);
+}
 module blw_foot_2d() {
     translate([-blw_x_out(), blw_y0()]) square([2 * blw_x_out(), blw_y1() - blw_y0()]);
     for (p = blw_ears()) translate(p) square([CR_EAR_W, CR_EAR], center = true);
@@ -2430,7 +2191,7 @@ module blw_boss_2d(boss = BLW_BOSS) {
     polygon([[-w, w], [w, w], [w, 0], [0, -w], [-w, 0]]);
 }
 // the guard window over the inlet, in the front cheek's (x, z) plane,
-// centred on the inlet: slot_window_2d (PART 4b) with the blower's numbers
+// centred on the hole (place it at blw_inlet_x()): slot_window_2d (PART 4b) with the blower's numbers
 module blw_window_2d() { slot_window_2d(BLW_GUARD_ZONE, BLW_BAR); }
 
 module blower_cradle_installed() {
@@ -2454,10 +2215,14 @@ module blower_cradle_installed() {
                     linear_extrude(CR_NUT_BOSS + EPS) blw_boss_2d();
         }
         // the port through the base, and the base screws
-        translate([0, 0, zb - 1]) linear_extrude(CR_BASE + 2, convexity = 4) blw_port_2d(BLW_CR_STEP);
+        hull() {                                        // the opening, flaring to the deck's port
+            translate([0, 0, zb - 1]) linear_extrude(1 + EPS) blw_port_2d();
+            translate([0, 0, zb + CR_BASE - EPS]) linear_extrude(EPS) blw_opening_2d();
+        }
+        translate([0, 0, zb + CR_BASE - 2 * EPS]) linear_extrude(1) blw_opening_2d();
         for (p = blw_ears()) translate([p[0], p[1], 0]) bore(M4_CLEAR, CR_BASE + 2, zb - 1);
         // the guard window
-        translate([0, blw_y_in() + BLW_IN_T / 2, blw_zc()]) rotate([90, 0, 0])
+        translate([blw_inlet_x(), blw_y_in() + BLW_IN_T / 2, blw_zc()]) rotate([90, 0, 0])
             linear_extrude(BLW_IN_T + 2 * EPS, center = true, convexity = 8) blw_window_2d();
         // the end walls' lightening windows: a CR_WIN frame stays
         for (s = [-1, 1])
@@ -2477,7 +2242,7 @@ module blower_cradle_installed() {
 
 // print orientation: as installed, base on the bed.  Cheeks and end walls
 // rise straight off it; the bosses and slots are all 45 degrees or
-// short bridges: no supports.
+// short bridges, the port's flare under 45: no supports.
 module blower_cradle() {
     translate([0, -BLW_Y, SOCK_D]) blower_cradle_installed();
 }
@@ -2500,16 +2265,20 @@ module blw_deck_add() {
 
 // the guard plates: along x, so only the x = 0 seam crosses them, GRID_OPEN
 // apart, and GRID_BAR wide on y = 0 so each quarter keeps a half plate on
-// that seam.  They run half way into the port's wall: one body with it
+// that seam.  Top edges chamfered GRID_CHAMF (upstream; narrowing upwards,
+// so it prints).  They run half way into the port's wall: one body with it
 module blw_plates() {
     pitch = GRID_OPEN + BLW_BAR;
-    translate([0, 0, deck_bed_z()]) linear_extrude(BLW_BAR_H, convexity = 6)
-        intersection() {
-            offset(delta = BLW_WALL / 2) blw_port_2d();
-            for (k = [floor((BLW_Y - blw_pd() / 2) / pitch) : ceil((BLW_Y + blw_pd() / 2) / pitch)])
-                let(w = k == 0 ? GRID_BAR : BLW_BAR)
-                    translate([-500, k * pitch - w / 2]) square([1000, w]);
-        }
+    c = GRID_CHAMF;
+    translate([0, 0, deck_bed_z()]) intersection() {
+        linear_extrude(BLW_BAR_H, convexity = 6) offset(delta = BLW_WALL / 2) blw_port_2d();
+        for (k = [floor((BLW_Y - blw_pd() / 2) / pitch) : ceil((BLW_Y + blw_pd() / 2) / pitch)])
+            let(w = k == 0 ? GRID_BAR : BLW_BAR)
+                translate([0, k * pitch, 0]) rotate([90, 0, 90])     // (y, z) profile along x
+                    linear_extrude(1000, center = true)
+                        polygon([[-w / 2, 0], [w / 2, 0], [w / 2, BLW_BAR_H - c],
+                                 [w / 2 - c, BLW_BAR_H], [-w / 2 + c, BLW_BAR_H], [-w / 2, BLW_BAR_H - c]]);
+    }
 }
 
 // what the blower cuts: the cradle's pocket, self-tap pilots down the
@@ -2810,16 +2579,23 @@ module assembly(skirt = true) {
     assert(abs(BLW_CLR + BLW_IN_T - (GRID_OPEN + BLW_WALL)) < 0.01,
            "the cradle's base moved: printed bdeck pockets no longer take it");
     assert(blw_plate_gap() <= 7, "port guard: an edge opening is over 7 mm");
+    // the cradle's port flares from the opening to the deck's port: the
+    // opening inside the port wherever BLW_OUT_THICK puts it, and the flare
+    // under 45 degrees (it overhangs as the base prints)
+    let(dy = blw_pd() / 2 - BLW_OUT_W / 2 - abs(BLW_OUT_THICK) * BLW_OUT_SHIFT,
+        fl = BLW_STEP + 2 * BLW_OUT_SHIFT)
+        assert(dy >= 0 && BLW_STEP >= 0 && fl <= CR_BASE && abs(BLW_OUT_THICK) <= 1,
+               "the cradle's port does not flare cleanly from the opening to the deck's port");
     assert(nz_gap >= SOCK_RIM && bin_gap >= SOCK_RIM && tray_gap >= SOCK_RIM,
            "the cradle's pocket runs into another pocket");
     assert(CR_SCREW_L - CR_BASE >= 6, "base screws reach under 6 mm into the deck");
     assert(CR_SCREW_L - CR_BASE < -deck_bed_z() - SOCK_D - 1, "base screws poke out under the deck");
     assert(nut_past >= 1, "blower screws too short to reach their nuts");
     assert(CR_WIN >= BLW_CLR + BLW_IN_T + 1, "an end-wall window runs past the inlet face");
-    assert((BLW_SIZE - BLW_GUARD_ZONE) / 2 >= 3 && blw_zc() - BLW_GUARD_ZONE / 2 - (CR_BASE - SOCK_D) >= 3,
+    assert(blw_b() - BLW_INLET_OFF - BLW_GUARD_ZONE / 2 >= 3 && blw_zc() - BLW_GUARD_ZONE / 2 - (CR_BASE - SOCK_D) >= 3,
            "the inlet window runs off the front cheek");
     for (p = blw_holes()) {
-        assert(norm([p[0], p[1] - blw_zc()]) - BLW_BOSS / sqrt(2) > BLW_GUARD_ZONE / 2 + 1,
+        assert(norm([p[0] - blw_inlet_x(), p[1] - blw_zc()]) - BLW_BOSS / sqrt(2) > BLW_GUARD_ZONE / 2 + 1,
                "a blower screw sits in the inlet window");
         assert(abs(p[0]) + BLW_BOSS / 2 <= blw_x_in() && p[1] + BLW_BOSS / 2 <= blw_zt()
                && p[1] - BLW_BOSS / 2 >= CR_BASE - SOCK_D, "a nut boss runs off its cheek");
@@ -2836,10 +2612,10 @@ module assembly(skirt = true) {
     for (k = DT_KEYS_H)
         assert(pk[0] > DT_BLOCK[1] / 2 || pk[1] < -DT_BLOCK[1] / 2 || abs(k[0]) - DT_BLOCK[0] / 2 > pkx,
                "a dovetail key lands in the blower cradle's pocket");
-    echo(str("BLOWER   port ", blw_pw(), " x ", blw_pd(), " in the deck, ", blw_pw(BLW_CR_STEP), " x ",
-             blw_pd(BLW_CR_STEP), " in the cradle, straight down; cradle inside ", 2 * blw_x_in(), " x ",
+    echo(str("BLOWER   port ", blw_pw(), " x ", blw_pd(), " in the deck; in the cradle the ", BLW_OUT_L, " x ", BLW_OUT_W,
+             " opening flaring to it, straight down; cradle inside ", 2 * blw_x_in(), " x ",
              blw_y_in() - blw_y_lab(), ", window ", BLW_GUARD_ZONE, ";  guard plates ", BLW_BAR,
-             " x ", BLW_BAR_H, " (edge opening ", blw_plate_gap(), ");  cradle ", 2 * blw_x_out(), " x ",
+             " x ", BLW_BAR_H, " chamfered ", GRID_CHAMF, " (edge opening ", blw_plate_gap(), ");  cradle ", 2 * blw_x_out(), " x ",
              blw_y1() - blw_y0(), ", ", blw_zt(), " mm above the deck;  pocket to nozzle / bin / tray pockets ",
              nz_gap, " / ", bin_gap, " / ", tray_gap, " mm;  base screws into the deck ",
              CR_SCREW_L - CR_BASE, " mm;  blower screws past their bosses ", nut_past, " mm"));
@@ -2872,24 +2648,36 @@ module assembly(skirt = true) {
              " mm; screws past their bosses ", tf_nut_past(), " mm; cards leave ", TF_CARD_SET,
              " mm of the inlet open"));
 
-    // ---- battery packs: two 12 V bricks in snap frames, clear of the
-    // switch bracket's base, the fan's pocket, the stand and the deck edge
-    pk_f = pack_frame_half();
-    pk_g = pack_flange_half();
+    // ---- battery packs: two 12 V bricks taped down, clear of the switch
+    // bracket's base, the fan's pocket, the stand and the deck edge
+    pk_s = PACK_SIZE / 2;
     for (p = PACK_POS) {
-        assert(abs(p[0]) + pk_g[0] <= DECK_X / 2 - 2 && abs(p[1]) + pk_g[1] <= DECK_Y / 2 - 2,
-               "a pack frame's flange reaches the deck edge: move PACK_POS");
-        assert(p[1] > 0 || p[1] + pk_f[1] <= SW_POS[1] - 1 || abs(p[0]) + pk_f[0] <= SW_POS[0] - SW_FACE_W / 2 - 1,
-               "a pack frame runs into the switch bracket's base: move PACK_POS");
-        assert(p[1] > 0 || abs(p[0]) - pk_f[0] >= tf_base()[0] / 2 + 2,
-               "a pack frame runs into the nozzle pocket: move PACK_POS");
-        assert(p[1] < 0 || abs(p[0]) - pk_g[0] >= STAND_X / 2 + 2,
-               "a pack frame's flange runs into the stick stand: move PACK_POS");
-        assert(norm([abs(p[0]) - pk_f[0], abs(p[1]) - pk_f[1]]) >= FLANGE_OD / 2 + 1,
-               "a pack frame's inner corner is under the cage ring: move PACK_POS");
+        assert(abs(p[0]) + pk_s[0] <= DECK_X / 2 - 2 && abs(p[1]) + pk_s[1] <= DECK_Y / 2 - 2,
+               "a pack reaches the deck edge: move PACK_POS");
+        assert(p[1] > 0 || p[1] + pk_s[1] <= SW_POS[1] - 1 || abs(p[0]) + pk_s[0] <= SW_POS[0] - SW_FACE_W / 2 - 1,
+               "a pack runs into the switch bracket's base: move PACK_POS");
+        assert(p[1] > 0 || abs(p[0]) - pk_s[0] >= tf_base()[0] / 2 + 2,
+               "a pack runs into the nozzle pocket: move PACK_POS");
+        assert(p[1] < 0 || abs(p[0]) - pk_s[0] >= STAND_X / 2 + 2,
+               "a pack runs into the stick stand: move PACK_POS");
+        assert(norm([abs(p[0]) - pk_s[0], abs(p[1]) - pk_s[1]]) >= FLANGE_OD / 2 + 1,
+               "a pack's inner corner is under the cage ring: move PACK_POS");
     }
+    // ---- balance: the loaded craft's centre of mass, +x right, +y forward.
+    // The trays are symmetric, so they only add mass; the packs do the trimming
+    bal = concat([[G_DECK + G_SKIRT + 2 * G_TRAY, [0, 0]],
+                  BLOWER ? [G_BLOWER, [0, BLW_Y]] : [G_PROP_FAN, [0, 0]],
+                  THRUST == "fan" ? [G_TFAN, slot_centre() + [0, TF_Y]] : [G_NOZZLE, slot_centre()],
+                  [G_BIN, BIN_POS], [G_STAND, [0, DECK_Y / 2 - STAND_Y / 2]],
+                  [2 * G_SWITCH, [0, SW_POS[1]]]],
+                 [for (p = PACK_POS) [G_PACK, p]]);
+    bal_m = vsum([for (b = bal) b[0]]);
+    bal_c = [for (k = [0, 1]) round(10 * vsum([for (b = bal) b[0] * b[1][k]]) / bal_m) / 10];
+    assert(norm(bal_c) <= BAL_MAX, "the loaded craft's centre of mass is off the cushion's centre: move PACK_POS");
+    echo(str("BAL      loaded craft ~", bal_m, " g, centre of mass ", bal_c,
+             " mm from the deck centre (+x right, +y forward); trim by sliding a pack, ~1 mm per 10 mm"));
     echo(str("RULE 3f-ii  two 12.0 V packs (10 x 1.2 V by label), one per motor, never in series: ",
-             "no two points exceed 12.0 V.  Labels face up in the frames; packs lift out at impound (2a).  ",
+             "no two points exceed 12.0 V.  Labels face up, taped clear of them; packs peel off for impound (2a).  ",
              SWITCHES, " switch", SWITCHES == 2 ? "es" : "", " (3f-iii: one per motor)"));
 
     if (DECK_PRINTED) color("WhiteSmoke") deck_printed(); else deck_preview();
@@ -2913,8 +2701,9 @@ module assembly(skirt = true) {
         // inlet ring on the front face) and its cradle
         color("DimGray") difference() {
             translate([-blw_b(), BLW_Y - BLW_H / 2, blw_zb()]) cube([BLW_SIZE, BLW_H, BLW_SIZE]);
-            translate([0, BLW_Y + BLW_H / 2 - 1, blw_zc()]) rotate([-90, 0, 0])
+            translate([blw_inlet_x(), BLW_Y + BLW_H / 2 - 1, blw_zc()]) rotate([-90, 0, 0])
                 cylinder(d = BLW_INLET_D, h = 2);
+            translate([0, 0, blw_zb() - 1]) linear_extrude(3) blw_opening_2d();
         }
         color("Teal") blower_cradle_installed();
     } else {
@@ -2970,13 +2759,11 @@ module assembly(skirt = true) {
     }
 
     // the two battery packs, not printed; shown so nothing else gets
-    // planned for that space.  Each sits 1 mm up, on its foam strip, in
-    // its glue-on frame on the deck top (no pocket, so no -drop)
-    for (p = PACK_POS) {
-        color("Gray", 0.5) translate([p[0], p[1], 1 + PACK_H / 2])
+    // planned for that space.  Each is taped straight onto the deck top
+    // (no pocket, so no -drop)
+    for (p = PACK_POS)
+        color("Gray", 0.5) translate([p[0], p[1], PACK_H / 2])
             cube([PACK_SIZE[0], PACK_SIZE[1], PACK_H], center = true);
-        color("DarkSeaGreen") translate([p[0], p[1], 0]) pack_mount();
-    }
 
     // toggle switches on their brackets, levers pointing backwards: one
     // per motor, right for the lift motor, left for the thrust fan
@@ -3007,17 +2794,12 @@ else if (PART == "plate")       orifice(plate_hole(PLATE_TIME), plate_label(PLAT
 else if (PART == "plates")      orifice_set(PLATE_BATCH);
 else if (PART == "plate_zero")  orifice(0, "0");
 else if (PART == "plate_test")  orifice_test();
-else if (PART == "plate_rack")  plate_rack();
-else if (PART == "rack_aux")    rack_aux();
-else if (PART == "chart_plate") chart_plate();
 else if (PART == "nickel_tray") nickel_tray();
 else if (PART == "tray_bar")    tray_bar();
 else if (PART == "coin_bin")    coin_bin();
 else if (PART == "bin_lid")     bin_lid();
 else if (PART == "stick_stand") stick_stand();
 else if (PART == "switch_bracket") switch_bracket();
-else if (PART == "pack_mount")  pack_mount();            // print two
-else if (PART == "wire_clips")  wire_clips();
 else if (PART == "deck_fl")     deck_quarter(-1,  1);     // front left
 else if (PART == "deck_fr")     deck_quarter( 1,  1);     // front right
 else if (PART == "deck_bl")     deck_quarter(-1, -1);     // back left
@@ -3034,7 +2816,6 @@ else if (PART == "tfan_cradle") tfan_cradle();           // thrust fan instead o
 else if (PART == "tfan_card")   tfan_card(TF_CARD_H);
 else if (PART == "tfan_cards")  tfan_cards();
 else if (PART == "tfan_zero")   tfan_card(0, "0");
-else if (PART == "tfan_rack")   tfan_rack();
 else if (PART == "templates")   templates();
 else if (PART == "wear_pad")    wear_pad();
 else echo(str("Unknown PART: ", PART));

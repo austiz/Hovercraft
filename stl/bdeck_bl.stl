@@ -27467,6 +27467,132 @@ solid OpenSCAD_Model
       vertex 51.27786402893071 58.57377587205452 8.5
     endloop
   endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 80 71.69999999850988 0
+      vertex 82.5 71.69999999850988 0
+      vertex 82.5 71.69999999850988 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 80 72.90000000149011 0
+      vertex 80 72.90000000149011 5.600000001490116
+      vertex 82.5 72.90000000149011 0
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 80 71.69999999850988 0
+      vertex 82.5 71.69999999850988 5.600000001490116
+      vertex 80 71.69999999850988 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 82.5 72.90000000149011 0
+      vertex 80 72.90000000149011 5.600000001490116
+      vertex 82.5 72.90000000149011 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 -0.7071067811865476 0.7071067811865476
+    outer loop
+      vertex 80 71.69999999850988 5.600000001490116
+      vertex 82.5 71.69999999850988 5.600000001490116
+      vertex 82.5 72.09999999701976 6
+    endloop
+  endfacet
+  facet normal 0 -0.7071067811865476 0.7071067811865476
+    outer loop
+      vertex 80 71.69999999850988 5.600000001490116
+      vertex 82.5 72.09999999701976 6
+      vertex 80 72.09999999701976 6
+    endloop
+  endfacet
+  facet normal 0 0.7071067811865476 0.7071067811865476
+    outer loop
+      vertex 80 72.50000000298023 6
+      vertex 82.5 72.50000000298023 6
+      vertex 82.5 72.90000000149011 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 0.7071067811865476 0.7071067811865476
+    outer loop
+      vertex 80 72.50000000298023 6
+      vertex 82.5 72.90000000149011 5.600000001490116
+      vertex 80 72.90000000149011 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 80 78.79999999701977 0
+      vertex 82.5 78.79999999701977 0
+      vertex 82.5 78.79999999701977 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 80 78.79999999701977 0
+      vertex 82.5 78.79999999701977 5.600000001490116
+      vertex 80 78.79999999701977 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 -0.7071067746011025 0.7071067877719925
+    outer loop
+      vertex 80 78.79999999701977 5.600000001490116
+      vertex 82.5 78.79999999701977 5.600000001490116
+      vertex 82.5 79.20000000298023 6
+    endloop
+  endfacet
+  facet normal 0 -0.7071067746011025 0.7071067877719925
+    outer loop
+      vertex 80 78.79999999701977 5.600000001490116
+      vertex 82.5 79.20000000298023 6
+      vertex 80 79.20000000298023 6
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 80 71.7153354617511 0
+      vertex 82.5 71.69999999850988 0
+      vertex 80 71.69999999850988 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 80 71.7153354617511 0
+      vertex 80 72.90000000149011 0
+      vertex 82.5 71.69999999850988 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 82.5 71.69999999850988 0
+      vertex 80 72.90000000149011 0
+      vertex 82.5 72.90000000149011 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 80 78.79999999701977 0
+      vertex 80 78.83067092350217 0
+      vertex 82.5 78.79999999701977 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 80 78.83067092350217 0
+      vertex 80 80 0
+      vertex 82.5 78.79999999701977 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 80 80 0
+      vertex 82.5 80 0
+      vertex 82.5 78.79999999701977 0
+    endloop
+  endfacet
   facet normal -1 0 0
     outer loop
       vertex 18 59.5 8.5
@@ -27681,7 +27807,112 @@ solid OpenSCAD_Model
     outer loop
       vertex 42.51433746388539 60.11902205162738 8.5
       vertex 28.943375672996858 78.39999999850988 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
+      vertex 42.83474064085087 60.500863688854594 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 42.83474064085087 60.500863688854594 8.5
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 43.191570812015705 60.84890601483867 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 43.58128163882605 61.15969002857928 8.5
+      vertex 43.191570812015705 60.84890601483867 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 44 61.43012701892219 8.5
+      vertex 43.58128163882605 61.15969002857928 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 44.44356448434694 61.657529261558366 8.5
+      vertex 44 61.43012701892219 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 44.90756674874158 61.83963673083566 8.5
+      vertex 44.44356448434694 61.657529261558366 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 45.387395330218425 61.97463956090912 8.5
+      vertex 44.90756674874158 61.83963673083566 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 45.878281476762574 62.061196033000854 8.5
+      vertex 45.387395330218425 61.97463956090912 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 46.37534654130963 62.09844591000408 8.5
+      vertex 45.878281476762574 62.061196033000854 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 46.87365046793212 62.086018985905895 8.5
+      vertex 46.37534654130963 62.09844591000408 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 47.368240888334654 62.024038765061036 8.5
+      vertex 46.87365046793212 62.086018985905895 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 47.85420234071503 61.91312123475006 8.5
+      vertex 47.368240888334654 62.024038765061036 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 48.32670512183198 61.75436874322102 8.5
+      vertex 47.85420234071503 61.91312123475006 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 48.78105328676581 61.54935904405734 8.5
+      vertex 48.32670512183198 61.75436874322102 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 49.212731319328796 61.30012961575385 8.5
+      vertex 48.78105328676581 61.54935904405734 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 49.617449009293665 61.009157412340144 8.5
+      vertex 49.212731319328796 61.30012961575385 8.5
     endloop
   endfacet
   facet normal 0 0 -1
@@ -27918,7 +28149,7 @@ solid OpenSCAD_Model
   facet normal 0 -1 0
     outer loop
       vertex 55.100000001490116 59.5 8.5
-      vertex 70.14470424150996 59.5 8.5
+      vertex 70.1447042402607 59.5 8.5
       vertex 55.100000001490116 59.5 10
     endloop
   endfacet
@@ -27945,127 +28176,29 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 42.51433746388539 60.11902205162738 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 42.83474064085087 60.500863688854594 8.5
+      vertex 28.943375672996858 78.39999999850988 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
+      vertex 49.617449009293665 61.009157412340144 8.5
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 42.83474064085087 60.500863688854594 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 43.191570812015705 60.84890601483867 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 43.191570812015705 60.84890601483867 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 43.58128163882605 61.15969002857928 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 43.58128163882605 61.15969002857928 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 44 61.43012701892219 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 44 61.43012701892219 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 44.44356448434694 61.657529261558366 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 44.44356448434694 61.657529261558366 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 44.90756674874158 61.83963673083566 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 44.90756674874158 61.83963673083566 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 45.387395330218425 61.97463956090912 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 45.387395330218425 61.97463956090912 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 45.878281476762574 62.061196033000854 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 45.878281476762574 62.061196033000854 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 46.37534654130963 62.09844591000408 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 46.37534654130963 62.09844591000408 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 46.87365046793212 62.086018985905895 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 46.87365046793212 62.086018985905895 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 47.368240888334654 62.024038765061036 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 47.368240888334654 62.024038765061036 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 47.85420234071503 61.91312123475006 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 48.32670512183198 61.75436874322102 8.5
-      vertex 47.85420234071503 61.91312123475006 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
+      vertex 50.891107866851144 59.49126989310659 8.5
+      vertex 50.631193871579974 59.91660029031811 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 50.33022221559489 60.31393804843269 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
       vertex 50.631193871579974 59.91660029031811 8.5
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 49.617449009293665 61.009157412340144 8.5
-      vertex 49.212731319328796 61.30012961575385 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 48.32670512183198 61.75436874322102 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 48.78105328676581 61.54935904405734 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 48.78105328676581 61.54935904405734 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 49.212731319328796 61.30012961575385 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 49.617449009293665 61.009157412340144 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
       vertex 49.991184090430366 60.679334246298595 8.5
     endloop
   endfacet
@@ -28073,68 +28206,33 @@ solid OpenSCAD_Model
     outer loop
       vertex 50.33022221559489 60.31393804843269 8.5
       vertex 49.991184090430366 60.679334246298595 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 50.891107866851144 59.49126989310659 8.5
-      vertex 50.631193871579974 59.91660029031811 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 50.891107866851144 59.49126989310659 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
       vertex 55.100000001490116 59.5 8.5
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 55.100000001490116 59.5 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 68.30000000447035 78.39999999850988 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 55.100000001490116 59.5 8.5
-      vertex 68.30000000447035 78.39999999850988 8.5
-      vertex 68.30000000447035 63.80000000447035 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 55.100000001490116 59.5 8.5
-      vertex 68.30000000447035 63.80000000447035 8.5
-      vertex 70.14470424150996 59.5 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 70.14470424150996 59.5 8.5
-      vertex 68.30000000447035 63.80000000447035 8.5
-      vertex 72.62731040269136 63.80000000447035 8.5
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 71.1839347223001 59.5 8.5
-      vertex 73.6665408834815 63.80000000447035 8.5
+      vertex 71.18393472140313 59.5 8.5
+      vertex 78.30000000447035 63.80000000447035 8.5
       vertex 80.89999999850988 59.5 8.5
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 80.89999999850988 59.5 8.5
-      vertex 73.6665408834815 63.80000000447035 8.5
+      vertex 78.30000000447035 63.80000000447035 8.5
       vertex 80.89999999850988 63.80000000447035 8.5
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 71.1839347223001 59.5 8.5
+      vertex 71.18393472140313 59.5 8.5
       vertex 80.89999999850988 59.5 8.5
       vertex 80.89999999850988 59.5 10
     endloop
@@ -28142,337 +28240,295 @@ solid OpenSCAD_Model
   facet normal 0 -1 0
     outer loop
       vertex 55.100000001490116 59.5 10
-      vertex 70.14470424150996 59.5 8.5
-      vertex 70.14470424150996 59.5 10
+      vertex 70.1447042402607 59.5 8.5
+      vertex 70.1447042402607 59.5 10
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 71.1839347223001 59.5 8.5
+      vertex 71.18393472140313 59.5 8.5
       vertex 80.89999999850988 59.5 10
-      vertex 71.1839347223001 59.5 10
+      vertex 71.18393472140313 59.5 10
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 80.26551784775349 59.5 10.84
+      vertex 82.5 59.5 10.84
+      vertex 80.15931070871804 61.899999998509884 10.84
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 82.5 59.5 10.84
+      vertex 82.5 61.899999998509884 10.84
+      vertex 80.15931070871804 61.899999998509884 10.84
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 55.100000001490116 59.5 8.5
+      vertex 78.30000000447035 73.62538661807775 8.5
+      vertex 70.1447042402607 59.5 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 55.100000001490116 59.5 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
+      vertex 78.30000000447035 73.62538661807775 8.5
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 71.18393472140313 59.5 8.5
+      vertex 78.30000000447035 71.82538662105799 8.5
+      vertex 78.30000000447035 63.80000000447035 8.5
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 65.5 8.5
-      vertex 70 80 8.5
-      vertex 70 65.5 9.34
+      vertex 80 65.5 8.5
+      vertex 80 80 8.5
+      vertex 80 65.5 9.34
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 80 8.5
-      vertex 70 80 9.34
-      vertex 70 65.5 9.34
+      vertex 80 80 8.5
+      vertex 80 80 9.34
+      vertex 80 65.5 9.34
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 70 71.70000000298023 0
-      vertex 69.60000000149012 65.10000000149012 0
+      vertex 79.836770126281 64.65276754398737 0
+      vertex 79.60000000149012 65.10000000149012 0
+      vertex 80 65.5 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 70 72.88677685811145 0
-      vertex 70 71.70000000298023 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80 71.69999999850988 0
+      vertex 79.60000000149012 65.10000000149012 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 70 72.89999999850988 0
-      vertex 70 72.88677685811145 0
+      vertex 79.60000000149012 65.10000000149012 0
+      vertex 80 71.69999999850988 0
+      vertex 80 65.5 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 68.78579686239073 71.27836501371857 0
-      vertex 70 80 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80 71.7153354617511 0
+      vertex 80 71.69999999850988 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 70 78.79999999701977 0
-      vertex 70 72.89999999850988 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80 72.90000000149011 0
+      vertex 80 71.7153354617511 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 69.60000000149012 65.10000000149012 0
-      vertex 70 65.5 0
-      vertex 70.68467273240024 64.3101300179394 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 78.8338772343801 72.19790212720365 0
+      vertex 80 80 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 70.68467273240024 64.3101300179394 0
-      vertex 70 65.5 0
-      vertex 71.76299253932343 64.24436217303665 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80 78.79999999701977 0
+      vertex 80 72.90000000149011 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 71.76299253932343 64.24436217303665 0
-      vertex 70 65.5 0
-      vertex 72.63351601204057 63.899999998509884 0
+      vertex 79.836770126281 64.65276754398737 0
+      vertex 80 65.5 0
+      vertex 80.89999999850988 64.57390240961246 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 69.60000000149012 65.10000000149012 0
-      vertex 70 71.70000000298023 0
-      vertex 70 65.5 0
+      vertex 80 65.5 0
+      vertex 82.4955403077042 64.45555311923614 0
+      vertex 80.89999999850988 64.57390240961246 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 70 65.5 0
-      vertex 80.89999999850988 64.09346284198445 0
-      vertex 72.63351601204057 63.899999998509884 0
+      vertex 80 65.5 0
+      vertex 82.5 64.4552223213143 0
+      vertex 82.4955403077042 64.45555311923614 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.84053082731438 72.13625854544445 0
-      vertex 68.81633913213074 72.36038748670589 0
-      vertex 69.16530614911943 78.40049695623797 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.78579686239073 71.27836501371857 0
-      vertex 68.84053082731438 72.13625854544445 0
-      vertex 70 80 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 70 80 0
-      vertex 70 78.79999999701977 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.81633913213074 72.36038748670589 0
-      vertex 68.91741825666091 78.40404772359727 0
-      vertex 69.16530614911943 78.40049695623797 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.84053082731438 72.13625854544445 0
-      vertex 69.16530614911943 78.40049695623797 0
-      vertex 70 80 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.16530614911943 78.40049695623797 0
-      vertex 69.20000000298023 79.0696690188362 0
-      vertex 70 80 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.20000000298023 79.0696690188362 0
-      vertex 68.96040284394066 80 0
-      vertex 70 80 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 72.63351601204057 63.899999998509884 0
-      vertex 80.89999999850988 64.09346284198445 0
-      vertex 80.89999999850988 63.899999998509884 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 70 65.5 0
-      vertex 82.48961304444227 64.13066500198303 0
-      vertex 80.89999999850988 64.09346284198445 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 70 65.5 0
+      vertex 80 65.5 0
       vertex 82.5 65.5 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 82.5 64.4552223213143 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 82.48540478895893 63.899999998509884 0
-      vertex 82.48961304444227 64.13066500198303 0
-      vertex 82.5 63.899999998509884 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80 78.83067092350217 0
+      vertex 80 78.79999999701977 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 82.5 63.899999998509884 0
-      vertex 82.48961304444227 64.13066500198303 0
-      vertex 82.5 65.5 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80 80 0
+      vertex 80 78.83067092350217 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.8338772343801 72.19790212720365 0
+      vertex 78.92097494270023 73.55483408754834 0
+      vertex 80 80 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.92097494270023 73.55483408754834 0
+      vertex 78.88298227224927 74.02789722563278 0
+      vertex 79.1706016342642 78.40038650138023 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.88298227224927 74.02789722563278 0
+      vertex 78.94818897171956 78.40331057969578 0
+      vertex 79.1706016342642 78.40038650138023 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.92097494270023 73.55483408754834 0
+      vertex 79.1706016342642 78.40038650138023 0
+      vertex 80 80 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 79.1706016342642 78.40038650138023 0
+      vertex 79.20000000298023 78.97104397235083 0
+      vertex 80 80 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 79.20000000298023 78.97104397235083 0
+      vertex 79.00253749022177 80 0
+      vertex 80 80 0
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 65.5 0
-      vertex 70 71.70000000298023 0
-      vertex 70 65.5 6
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 70 72.89999999850988 0
-      vertex 70 78.79999999701977 0
-      vertex 70 72.89999999850988 6
+      vertex 80 65.5 0
+      vertex 80 71.69999999850988 0
+      vertex 80 65.5 6
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
-      vertex 70 65.5 0
+      vertex 80 65.5 0
       vertex 82.5 65.5 6
       vertex 82.5 65.5 0
     endloop
   endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 80 72.90000000149011 0
+      vertex 80 78.79999999701977 0
+      vertex 80 72.90000000149011 5.600000001490116
+    endloop
+  endfacet
   facet normal 0 1 0
     outer loop
-      vertex 70 65.5 0
-      vertex 70 65.5 6
+      vertex 80 65.5 0
+      vertex 80 65.5 6
       vertex 82.5 65.5 6
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 78.79999999701977 0
-      vertex 70 78.79999999701977 6
-      vertex 70 72.89999999850988 6
+      vertex 80 78.79999999701977 0
+      vertex 80 78.79999999701977 5.600000001490116
+      vertex 80 72.90000000149011 5.600000001490116
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 71.70000000298023 0
-      vertex 70 65.5 8.5
-      vertex 70 65.5 6
+      vertex 80 71.69999999850988 0
+      vertex 80 71.69999999850988 5.600000001490116
+      vertex 80 65.5 8.5
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 71.70000000298023 0
-      vertex 70 71.70000000298023 6
-      vertex 70 65.5 8.5
+      vertex 80 71.69999999850988 0
+      vertex 80 65.5 8.5
+      vertex 80 65.5 6
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 71.70000000298023 6
-      vertex 70 72.89999999850988 6
-      vertex 70 65.5 8.5
+      vertex 80 71.69999999850988 5.600000001490116
+      vertex 80 72.09999999701976 6
+      vertex 80 65.5 8.5
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 72.89999999850988 6
-      vertex 70 78.79999999701977 6
-      vertex 70 65.5 8.5
+      vertex 80 72.50000000298023 6
+      vertex 80 72.90000000149011 5.600000001490116
+      vertex 80 78.79999999701977 5.600000001490116
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 78.79999999701977 6
-      vertex 70 80 6
-      vertex 70 80 8.5
+      vertex 80 72.50000000298023 6
+      vertex 80 78.79999999701977 5.600000001490116
+      vertex 80 79.20000000298023 6
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 70 78.79999999701977 6
-      vertex 70 80 8.5
-      vertex 70 65.5 8.5
+      vertex 80 72.09999999701976 6
+      vertex 80 72.50000000298023 6
+      vertex 80 65.5 8.5
     endloop
   endfacet
-  facet normal 0 0 -1
+  facet normal 1 0 0
     outer loop
-      vertex 70 71.70000000298023 0
-      vertex 70 72.88677685811145 0
-      vertex 82.5 71.70000000298023 0
+      vertex 80 72.50000000298023 6
+      vertex 80 79.20000000298023 6
+      vertex 80 65.5 8.5
     endloop
   endfacet
-  facet normal 0 0 -1
+  facet normal 1 0 0
     outer loop
-      vertex 70 72.89999999850988 0
-      vertex 82.5 71.70000000298023 0
-      vertex 70 72.88677685811145 0
+      vertex 80 79.20000000298023 6
+      vertex 80 80 6
+      vertex 80 80 8.5
     endloop
   endfacet
-  facet normal 0 0 -1
+  facet normal 1 0 0
     outer loop
-      vertex 70 78.79999999701977 0
-      vertex 70 80 0
-      vertex 82.5 78.79999999701977 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 70 72.89999999850988 0
-      vertex 82.5 72.89999999850988 0
-      vertex 82.5 71.70000000298023 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 70 80 0
-      vertex 82.5 80 0
-      vertex 82.5 78.79999999701977 0
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 70 72.89999999850988 0
-      vertex 70 72.89999999850988 6
-      vertex 82.5 72.89999999850988 0
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 70 71.70000000298023 0
-      vertex 82.5 71.70000000298023 0
-      vertex 82.5 71.70000000298023 6
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 70 78.79999999701977 0
-      vertex 82.5 78.79999999701977 0
-      vertex 82.5 78.79999999701977 6
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 70 71.70000000298023 0
-      vertex 82.5 71.70000000298023 6
-      vertex 70 71.70000000298023 6
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 70 78.79999999701977 0
-      vertex 82.5 78.79999999701977 6
-      vertex 70 78.79999999701977 6
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 82.5 72.89999999850988 0
-      vertex 70 72.89999999850988 6
-      vertex 82.5 72.89999999850988 6
+      vertex 80 79.20000000298023 6
+      vertex 80 80 8.5
+      vertex 80 65.5 8.5
     endloop
   endfacet
   facet normal 0 -1 0
@@ -41740,13 +41796,6 @@ solid OpenSCAD_Model
       vertex -8.699999995529652 80 10.84
     endloop
   endfacet
-  facet normal 0.9493101051365747 -0.31434109544503674 0
-    outer loop
-      vertex 6.430773884057999 76.95000000298023 10.01
-      vertex 7.204953469696804 79.28802234395623 10.01
-      vertex 6.430773884057999 76.95000000298023 10.84
-    endloop
-  endfacet
   facet normal 0 1 0
     outer loop
       vertex 6.430773884057999 76.95000000298023 10.01
@@ -41759,13 +41808,6 @@ solid OpenSCAD_Model
       vertex 6.430773884057999 76.95000000298023 10.01
       vertex 6.430773884057999 76.95000000298023 10.84
       vertex 12.569226115942001 76.95000000298023 10.84
-    endloop
-  endfacet
-  facet normal 0.9493101051365647 -0.3143410954450666 -9.349839962581014e-14
-    outer loop
-      vertex 7.204953469696804 79.28802234395623 10.01
-      vertex 7.284551512424457 79.52840843220685 10.01
-      vertex 6.430773884057999 76.95000000298023 10.84
     endloop
   endfacet
   facet normal 0.949310105136574 -0.3143410954450388 0
@@ -42149,28 +42191,28 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 82.5 9.006622523069382 10.84
-      vertex 82.5 59.5 10.84
+      vertex 80.26551784775349 59.5 10.84
       vertex 52.70000000298023 61.899999998509884 10.84
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 55.100000001490116 59.5 10
-      vertex 70.14470424150996 59.5 10
+      vertex 70.1447042402607 59.5 10
       vertex 68.36028856784105 56.40930139273405 10
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 69.39951904863119 56.40930139273405 10
-      vertex 71.1839347223001 59.5 10
+      vertex 71.18393472140313 59.5 10
       vertex 80.89999999850988 56.40930139273405 10
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 82.5 59.5 10.84
-      vertex 82.5 61.899999998509884 10.84
+      vertex 80.26551784775349 59.5 10.84
+      vertex 80.15931070871804 61.899999998509884 10.84
       vertex 52.70000000298023 61.899999998509884 10.84
     endloop
   endfacet
@@ -42188,9 +42230,16 @@ solid OpenSCAD_Model
       vertex 82.5 59.5 10.84
     endloop
   endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 82.5 9.006622523069382 10.84
+      vertex 82.5 59.5 10.84
+      vertex 80.26551784775349 59.5 10.84
+    endloop
+  endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 71.1839347223001 59.5 10
+      vertex 71.18393472140313 59.5 10
       vertex 80.89999999850988 59.5 10
       vertex 80.89999999850988 56.40930139273405 10
     endloop
@@ -45475,7 +45524,7 @@ solid OpenSCAD_Model
     outer loop
       vertex -34.9394518956542 80 0
       vertex -33.49337747693062 80 0
-      vertex -28.545360454570712 79.96863166223163 0
+      vertex -28.546498571463005 79.97150772754344 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -45503,7 +45552,7 @@ solid OpenSCAD_Model
     outer loop
       vertex -33.49337747693062 80 0
       vertex -28.557773536760067 80 0
-      vertex -28.545360454570712 79.96863166223163 0
+      vertex -28.546498571463005 79.97150772754344 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -48625,7 +48674,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 0 80 0
       vertex 7.440707661211491 80 0
-      vertex 7.392180150371232 79.85344691774213 0
+      vertex 7.397497634509705 79.86950571978778 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -48637,16 +48686,16 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.635677179237959 79.76931780339672 0
+      vertex 11.627208826238856 79.79489222955895 0
       vertex 11.55929234623909 80 0
-      vertex 22.691797161943406 79.55012557210392 0
+      vertex 25.507714729008995 79.5500355609588 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 11.55929234623909 80 0
       vertex 26.440180809966485 80 0
-      vertex 22.691797161943406 79.55012557210392 0
+      vertex 25.507714729008995 79.5500355609588 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -48665,16 +48714,16 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 14.612495479039353 56.809301391243935 0
-      vertex 26.4344314162932 79.01257765824771 0
+      vertex 14.630459162923799 56.809301391243935 0
       vertex 27.095608634832068 78.39999999850988 0
+      vertex 27.095854817250846 78.39999999850988 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 14.630459162923799 56.809301391243935 0
+      vertex 14.612495479039353 56.809301391243935 0
+      vertex 26.47733114096816 79.09314943970483 0
       vertex 27.095608634832068 78.39999999850988 0
-      vertex 27.095854817250846 78.39999999850988 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -48686,16 +48735,9 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 22.691797161943406 79.55012557210392 0
+      vertex 25.507714729008995 79.5500355609588 0
       vertex 26.440180809966485 80 0
-      vertex 26.290231423467183 79.55001054771816 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 26.290231423467183 79.55001054771816 0
-      vertex 26.440180809966485 80 0
-      vertex 26.581632120705237 79.64660673838979 0
+      vertex 26.59727598226153 79.60752307609863 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -48709,7 +48751,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 41.40877132535343 56.809301391243935 0
       vertex 27.906405365534916 78.39999999850988 0
-      vertex 28.60767656538271 78.98144790897834 0
+      vertex 28.558986405499454 79.06578173972844 0
     endloop
   endfacet
   facet normal -0.866025403811644 0.49999999995287886 0
@@ -48856,7 +48898,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 56.01036297112341 33.218602791428566 0
       vertex 56.10522309682473 33.43050194451261 0
-      vertex 67.88750452096065 55.559301398694515 0
+      vertex 68.04567222114778 55.85636282437058 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -49022,13 +49064,6 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 56.01036297112341 33.218602791428566 0
-      vertex 67.88750452096065 55.559301398694515 0
-      vertex 68.90877132535343 55.559301398694515 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
       vertex 51.4358054207448 56.34110081847946 0
       vertex 67.6456953563045 55.97158965509878 0
       vertex 54.51620176441538 56.19031983252742 0
@@ -49038,126 +49073,147 @@ solid OpenSCAD_Model
     outer loop
       vertex 54.51620176441538 56.19031983252742 0
       vertex 67.6456953563045 55.97158965509878 0
-      vertex 67.64309164821049 55.96707990043093 0
+      vertex 67.69662839792592 55.96616943797738 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 56.01036297112341 33.218602791428566 0
+      vertex 68.04567222114778 55.85636282437058 0
+      vertex 68.90877132535343 55.559301398694515 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 67.69662839792592 55.96616943797738 0
+      vertex 67.6456953563045 55.97158965509878 0
+      vertex 68.01135171022614 56.40930139273405 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 67.6456953563045 55.97158965509878 0
+      vertex 67.89840834804414 56.40930139273405 0
+      vertex 68.01135171022614 56.40930139273405 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 68.04567222114778 55.85636282437058 0
+      vertex 68.26675782216884 55.9593013972044 0
+      vertex 68.90877132535343 55.559301398694515 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 69.60159164957167 55.9593013972044 0
-      vertex 69.60617163406219 55.96723416305306 0
+      vertex 69.8569083467471 56.40152288946875 0
       vertex 80.89999999850988 55.9593013972044 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 69.57421383793893 56.809301391243935 0
-      vertex 73.52147601000583 63.54874027332674 0
-      vertex 69.63045915554765 56.809301391243935 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.57421383793893 56.809301391243935 0
-      vertex 72.45261561338363 63.400000005960464 0
-      vertex 73.52147601000583 63.54874027332674 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.60617163406219 55.96723416305306 0
-      vertex 80.89999999850988 56.15930048636329 0
+      vertex 69.8569083467471 56.40152288946875 0
+      vertex 80.89999999850988 56.21372067191348 0
       vertex 80.89999999850988 55.9593013972044 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 82.34053457489406 55.9593013972044 0
-      vertex 82.3446315771999 56.183868335891646 0
+      vertex 82.3447279575406 56.18915118331136 0
       vertex 82.5 55.9593013972044 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 82.5 55.9593013972044 0
-      vertex 82.3446315771999 56.183868335891646 0
+      vertex 82.3447279575406 56.18915118331136 0
       vertex 82.5 56.186510579138385 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 68.67300974173406 73.68829213651979 0
-      vertex 68.78579686239073 71.27836501371857 0
+      vertex 71.79708794377686 61.73963642608628 0
+      vertex 78.28129227742055 71.79637170282152 0
+      vertex 75.43121426932817 66.85650397143692 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 68.31634039491168 76.99272874076952 0
-      vertex 68.67300974173406 73.68829213651979 0
+      vertex 75.43121426932817 66.85650397143692 0
+      vertex 78.28129227742055 71.79637170282152 0
+      vertex 78.28178975173607 71.79384553810146 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 72.45261561338363 63.400000005960464 0
-      vertex 72.88630899722433 63.80000000447035 0
-      vertex 73.52147601000583 63.54874027332674 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 78.30167187364992 71.692884516856 0
+      vertex 78.32087327561592 71.59538017802173 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.81633913213074 72.36038748670589 0
-      vertex 68.701428575362 73.42500000074507 0
-      vertex 68.91741825666091 78.40404772359727 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 78.32087327561592 71.59538017802173 0
+      vertex 78.33079202304498 74.73104880331665 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.701428575362 73.42500000074507 0
-      vertex 68.71817446338514 78.40690170872213 0
-      vertex 68.91741825666091 78.40404772359727 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 78.33079202304498 74.73104880331665 0
+      vertex 78.8338772343801 72.19790212720365 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 72.63351601204057 63.899999998509884 0
-      vertex 80.89999999850988 63.899999998509884 0
-      vertex 72.88630899722433 63.80000000447035 0
+      vertex 79.836770126281 64.65276754398737 0
+      vertex 80.89999999850988 64.57390240961246 0
+      vertex 80.28823529470029 63.80000000447035 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 72.88630899722433 63.80000000447035 0
-      vertex 80.89999999850988 63.899999998509884 0
-      vertex 77.88736062819166 63.80747587027257 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 77.93529412080775 63.80000000447035 0
-      vertex 77.88736062819166 63.80747587027257 0
-      vertex 80.89999999850988 63.899999998509884 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 77.93529412080775 63.80000000447035 0
-      vertex 80.89999999850988 63.899999998509884 0
+      vertex 80.28823529470029 63.80000000447035 0
+      vertex 80.89999999850988 64.57390240961246 0
       vertex 80.89999999850988 63.80000000447035 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 82.48358038769774 63.80000000447035 0
-      vertex 82.48540478895893 63.899999998509884 0
+      vertex 82.4955403077042 64.45555311923614 0
       vertex 82.5 63.80000000447035 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 82.5 63.80000000447035 0
-      vertex 82.48540478895893 63.899999998509884 0
-      vertex 82.5 63.899999998509884 0
+      vertex 82.4955403077042 64.45555311923614 0
+      vertex 82.5 64.4552223213143 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.8338772343801 72.19790212720365 0
+      vertex 78.33079202304498 74.73104880331665 0
+      vertex 78.31634039491168 76.99272874076952 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.88298227224927 74.02789722563278 0
+      vertex 78.73741258969757 75.8404481734994 0
+      vertex 78.94818897171956 78.40331057969578 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.73741258969757 75.8404481734994 0
+      vertex 78.73035603456893 78.4061744479695 0
+      vertex 78.94818897171956 78.40331057969578 0
     endloop
   endfacet
   facet normal 0.8660254038116441 0.49999999995287897 0
@@ -49188,18 +49244,11 @@ solid OpenSCAD_Model
       vertex 68.10048094391823 55.9593013972044 10
     endloop
   endfacet
-  facet normal 0.8660254036898113 -0.5000000001638994 0
-    outer loop
-      vertex 69.39951904863119 56.40930139273405 0.5999999999999996
-      vertex 73.6665408834815 63.80000000447035 0.5999999999999996
-      vertex 73.6665408834815 63.80000000447035 8.5
-    endloop
-  endfacet
-  facet normal -0.8660254036898113 0.5000000001638994 0
+  facet normal -0.8660254038413862 0.4999999999013641 0
     outer loop
       vertex 68.36028856784105 56.40930139273405 0.5999999999999996
       vertex 68.36028856784105 56.40930139273405 10
-      vertex 72.62731040269136 63.80000000447035 0.5999999999999996
+      vertex 78.30000000447035 73.62538661807775 0.5999999999999996
     endloop
   endfacet
   facet normal 0 -1 0
@@ -49216,25 +49265,32 @@ solid OpenSCAD_Model
       vertex 80.89999999850988 56.40930139273405 0.5999999999999996
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal 0.8660254037986417 -0.4999999999753996 0
     outer loop
-      vertex 68.30000000447035 63.80000000447035 0.5999999999999996
-      vertex 68.30000000447035 63.80000000447035 8.5
-      vertex 68.30000000447035 78.39999999850988 0.5999999999999996
+      vertex 69.39951904863119 56.40930139273405 0.5999999999999996
+      vertex 78.30000000447035 71.82538662105799 0.5999999999999996
+      vertex 78.30000000447035 71.82538662105799 8.5
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 68.30000000447035 63.80000000447035 0.5999999999999996
-      vertex 72.62731040269136 63.80000000447035 0.5999999999999996
-      vertex 72.62731040269136 63.80000000447035 8.5
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 73.6665408834815 63.80000000447035 0.5999999999999996
+      vertex 78.30000000447035 63.80000000447035 0.5999999999999996
       vertex 80.89999999850988 63.80000000447035 0.5999999999999996
       vertex 80.89999999850988 63.80000000447035 8.5
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 78.30000000447035 63.80000000447035 0.5999999999999996
+      vertex 78.30000000447035 63.80000000447035 8.5
+      vertex 78.30000000447035 71.82538662105799 0.5999999999999996
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 78.30000000447035 73.62538661807775 0.5999999999999996
+      vertex 78.30000000447035 73.62538661807775 8.5
+      vertex 78.30000000447035 78.39999999850988 0.5999999999999996
     endloop
   endfacet
   facet normal -0.8660254037938263 -0.49999999998373995 0
@@ -49559,32 +49615,11 @@ solid OpenSCAD_Model
       vertex 68.36028856784105 56.40930139273405 10
     endloop
   endfacet
-  facet normal 0.8660254036898112 -0.5000000001638994 4.52861391621856e-17
+  facet normal 0.8660254037986412 -0.4999999999754006 0
     outer loop
       vertex 69.39951904863119 56.40930139273405 0.5999999999999996
-      vertex 73.6665408834815 63.80000000447035 8.5
-      vertex 71.1839347223001 59.5 8.5
-    endloop
-  endfacet
-  facet normal -0.8660254036898114 0.5000000001638994 0
-    outer loop
-      vertex 72.62731040269136 63.80000000447035 0.5999999999999996
-      vertex 70.14470424150996 59.5 8.5
-      vertex 72.62731040269136 63.80000000447035 8.5
-    endloop
-  endfacet
-  facet normal 0.8660254036898113 -0.5000000001638994 0
-    outer loop
-      vertex 69.39951904863119 56.40930139273405 0.5999999999999996
-      vertex 71.1839347223001 59.5 8.5
+      vertex 71.18393472140313 59.5 8.5
       vertex 69.39951904863119 56.40930139273405 10
-    endloop
-  endfacet
-  facet normal -0.8660254036898113 0.5000000001638996 0
-    outer loop
-      vertex 72.62731040269136 63.80000000447035 0.5999999999999996
-      vertex 68.36028856784105 56.40930139273405 10
-      vertex 70.14470424150996 59.5 8.5
     endloop
   endfacet
   facet normal 0.8660254037938263 -0.49999999998373995 0
@@ -49608,25 +49643,46 @@ solid OpenSCAD_Model
       vertex 80.89999999850988 56.40930139273405 10
     endloop
   endfacet
+  facet normal 0.8660254037986419 -0.4999999999753994 -6.31965242507253e-16
+    outer loop
+      vertex 69.39951904863119 56.40930139273405 0.5999999999999996
+      vertex 78.30000000447035 71.82538662105799 8.5
+      vertex 71.18393472140313 59.5 8.5
+    endloop
+  endfacet
+  facet normal -0.8660254038413912 0.49999999990135535 -1.5248187654450773e-14
+    outer loop
+      vertex 78.30000000447035 73.62538661807775 0.5999999999999996
+      vertex 68.36028856784105 56.40930139273405 10
+      vertex 70.1447042402607 59.5 8.5
+    endloop
+  endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 68.30000000447035 63.80000000447035 0.5999999999999996
-      vertex 72.62731040269136 63.80000000447035 8.5
-      vertex 68.30000000447035 63.80000000447035 8.5
+      vertex 78.30000000447035 63.80000000447035 0.5999999999999996
+      vertex 80.89999999850988 63.80000000447035 8.5
+      vertex 78.30000000447035 63.80000000447035 8.5
+    endloop
+  endfacet
+  facet normal -0.8660254038413859 0.49999999990136434 0
+    outer loop
+      vertex 78.30000000447035 73.62538661807775 0.5999999999999996
+      vertex 70.1447042402607 59.5 8.5
+      vertex 78.30000000447035 73.62538661807775 8.5
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 68.30000000447035 78.39999999850988 0.5999999999999996
-      vertex 68.30000000447035 63.80000000447035 8.5
-      vertex 68.30000000447035 78.39999999850988 8.5
+      vertex 78.30000000447035 71.82538662105799 0.5999999999999996
+      vertex 78.30000000447035 63.80000000447035 8.5
+      vertex 78.30000000447035 71.82538662105799 8.5
     endloop
   endfacet
-  facet normal 0 -1 0
+  facet normal -1 0 0
     outer loop
-      vertex 73.6665408834815 63.80000000447035 0.5999999999999996
-      vertex 80.89999999850988 63.80000000447035 8.5
-      vertex 73.6665408834815 63.80000000447035 8.5
+      vertex 78.30000000447035 78.39999999850988 0.5999999999999996
+      vertex 78.30000000447035 73.62538661807775 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
     endloop
   endfacet
   facet normal -0.8660254037938264 -0.49999999998374 0
@@ -49657,17 +49713,17 @@ solid OpenSCAD_Model
       vertex 68.36028856784105 56.40930139273405 10
     endloop
   endfacet
-  facet normal -0.8660254036898114 0.5000000001638994 0
+  facet normal -0.8660254038413864 0.4999999999013634 0
     outer loop
-      vertex 70.14470424150996 59.5 8.5
+      vertex 70.1447042402607 59.5 8.5
       vertex 68.36028856784105 56.40930139273405 10
-      vertex 70.14470424150996 59.5 10
+      vertex 70.1447042402607 59.5 10
     endloop
   endfacet
-  facet normal 0.8660254036898114 -0.5000000001638994 0
+  facet normal 0.8660254037986412 -0.4999999999754006 0
     outer loop
-      vertex 71.1839347223001 59.5 8.5
-      vertex 71.1839347223001 59.5 10
+      vertex 71.18393472140313 59.5 8.5
+      vertex 71.18393472140313 59.5 10
       vertex 69.39951904863119 56.40930139273405 10
     endloop
   endfacet
@@ -49722,29 +49778,29 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -35.04284670978028 79.99301389431699 0
+      vertex -35.03537491204226 79.99351874331818 0
       vertex -34.9394518956542 80 0
-      vertex -28.545360454570712 79.96863166223163 0
+      vertex -28.546498571463005 79.97150772754344 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -28.545360454570712 79.96863166223163 0
+      vertex -28.546498571463005 79.97150772754344 0
       vertex -28.557773536760067 80 0
       vertex -28.48149545809433 80 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -41.36523586653112 79.98374588744892 0
-      vertex -41.1986561559675 79.98135978543674 0
+      vertex -41.365786531718726 79.98508871589785 0
+      vertex -41.19865683496789 79.98289144746644 0
       vertex 0.8767094299082316 78.78240831722195 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex -41.27872752729995 79.77279037109571 0
-      vertex -41.36523586653112 79.98374588744892 0
+      vertex -41.365786531718726 79.98508871589785 0
       vertex 0.8767094299082316 78.78240831722195 0
     endloop
   endfacet
@@ -49757,16 +49813,16 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -41.1986561559675 79.98135978543674 0
-      vertex -37.54977826942499 79.9569703302353 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex -41.19865683496789 79.98289144746644 0
+      vertex -37.51917891641483 79.96015610912231 0
+      vertex 7.062854248397173 78.85888269703607 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -37.54977826942499 79.9569703302353 0
+      vertex -37.51917891641483 79.96015610912231 0
       vertex -37.136479009891644 80 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex 7.062854248397173 78.85888269703607 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -49779,8 +49835,8 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex -37.136479009891644 80 0
-      vertex -35.04284670978028 79.99301389431699 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex -35.03537491204226 79.99351874331818 0
+      vertex 7.062854248397173 78.85888269703607 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -49806,14 +49862,14 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -35.04284670978028 79.99301389431699 0
-      vertex -28.545360454570712 79.96863166223163 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex -35.03537491204226 79.99351874331818 0
+      vertex -28.546498571463005 79.97150772754344 0
+      vertex 7.062854248397173 78.85888269703607 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -28.545360454570712 79.96863166223163 0
+      vertex -28.546498571463005 79.97150772754344 0
       vertex -28.48149545809433 80 0
       vertex 0 80 0
     endloop
@@ -49834,16 +49890,16 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -41.1986561559675 79.98135978543674 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex -41.19865683496789 79.98289144746644 0
+      vertex 7.062854248397173 78.85888269703607 0
       vertex 0.8767094299082316 78.78240831722195 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -28.545360454570712 79.96863166223163 0
+      vertex -28.546498571463005 79.97150772754344 0
       vertex 0 80 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex 7.062854248397173 78.85888269703607 0
     endloop
   endfacet
   facet normal 0 -1 0
@@ -50143,41 +50199,41 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 0 80 0
-      vertex 7.392180150371232 79.85344691774213 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex 7.397497634509705 79.86950571978778 0
+      vertex 7.062854248397173 78.85888269703607 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 11.635677179237959 79.76931780339672 0
-      vertex 22.691797161943406 79.55012557210392 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 11.627208826238856 79.79489222955895 0
+      vertex 25.507714729008995 79.5500355609588 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.928677701271994 78.88445622322251 0
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 26.18751008708646 79.01611458047238 0
+      vertex 11.91727445520796 78.91889402647722 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 26.252355547695608 79.0961072130901 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 26.4344314162932 79.01257765824771 0
-      vertex 26.18751008708646 79.01611458047238 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 26.47733114096816 79.09314943970483 0
+      vertex 26.252355547695608 79.0961072130901 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 28.60767656538271 78.98144790897834 0
-      vertex 26.4344314162932 79.01257765824771 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 28.558986405499454 79.06578173972844 0
+      vertex 26.47733114096816 79.09314943970483 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 26.4344314162932 79.01257765824771 0
+      vertex 26.47733114096816 79.09314943970483 0
       vertex 27.095854817250846 78.39999999850988 0
       vertex 27.095608634832068 78.39999999850988 0
     endloop
@@ -50186,70 +50242,56 @@ solid OpenSCAD_Model
     outer loop
       vertex 26.440180809966485 80 0
       vertex 26.51850454190567 80 0
-      vertex 26.581632120705237 79.64660673838979 0
+      vertex 26.59727598226153 79.60752307609863 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 26.4344314162932 79.01257765824771 0
-      vertex 28.60767656538271 78.98144790897834 0
+      vertex 26.47733114096816 79.09314943970483 0
+      vertex 28.558986405499454 79.06578173972844 0
       vertex 27.095854817250846 78.39999999850988 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 27.095854817250846 78.39999999850988 0
-      vertex 28.60767656538271 78.98144790897834 0
+      vertex 28.558986405499454 79.06578173972844 0
       vertex 27.90414519742047 78.39999999850988 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 27.90414519742047 78.39999999850988 0
-      vertex 28.60767656538271 78.98144790897834 0
+      vertex 28.558986405499454 79.06578173972844 0
       vertex 27.906405365534916 78.39999999850988 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 26.51850454190567 80 0
-      vertex 48.28971143439412 80 0
-      vertex 26.581632120705237 79.64660673838979 0
+      vertex 53.28971143439412 80 0
+      vertex 26.59727598226153 79.60752307609863 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 22.691797161943406 79.55012557210392 0
-      vertex 69.20000000298023 79.0696690188362 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 25.507714729008995 79.5500355609588 0
+      vertex 79.20000000298023 78.97104397235083 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 68.71817446338514 78.40690170872213 0
-      vertex 28.60767656538271 78.98144790897834 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 22.691797161943406 79.55012557210392 0
-      vertex 26.290231423467183 79.55001054771816 0
-      vertex 69.20000000298023 79.0696690188362 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 26.290231423467183 79.55001054771816 0
-      vertex 26.581632120705237 79.64660673838979 0
-      vertex 69.20000000298023 79.0696690188362 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 78.73035603456893 78.4061744479695 0
+      vertex 28.558986405499454 79.06578173972844 0
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
       vertex 14.5 78.39999999850988 0.5999999999999996
       vertex 26.056624327003142 78.39999999850988 0.5999999999999996
-      vertex 26.056624327003142 78.39999999850988 8.5
+      vertex 18 78.39999999850988 8.5
     endloop
   endfacet
   facet normal 0 -1 0
@@ -50361,7 +50403,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 80.92247715587024 8.57752284412976 0
       vertex 80.90990134160772 8.94716584354373 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 82.4955403077042 64.45555311923614 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -50375,7 +50417,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 81.39164091102035 8.108359088979654 0
       vertex 80.92247715587024 8.57752284412976 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 82.4955403077042 64.45555311923614 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -50396,7 +50438,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 80.90990134160772 8.94716584354373 0
       vertex 81.27388407107652 24.31480662939098 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 82.4955403077042 64.45555311923614 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -50409,7 +50451,7 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 81.39164091102035 8.108359088979654 0
-      vertex 82.3446315771999 56.183868335891646 0
+      vertex 82.3447279575406 56.18915118331136 0
       vertex 82.34053457489406 55.9593013972044 0
     endloop
   endfacet
@@ -50436,121 +50478,114 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 26.581632120705237 79.64660673838979 0
-      vertex 48.28971143439412 80 0
-      vertex 69.20000000298023 79.0696690188362 0
+      vertex 25.507714729008995 79.5500355609588 0
+      vertex 26.59727598226153 79.60752307609863 0
+      vertex 79.20000000298023 78.97104397235083 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 68.91741825666091 78.40404772359727 0
-      vertex 68.71817446338514 78.40690170872213 0
+      vertex 26.59727598226153 79.60752307609863 0
+      vertex 53.28971143439412 80 0
+      vertex 79.20000000298023 78.97104397235083 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 69.16530614911943 78.40049695623797 0
-      vertex 68.91741825666091 78.40404772359727 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 78.94818897171956 78.40331057969578 0
+      vertex 78.73035603456893 78.4061744479695 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
-      vertex 69.20000000298023 79.0696690188362 0
-      vertex 69.16530614911943 78.40049695623797 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 79.1706016342642 78.40038650138023 0
+      vertex 78.94818897171956 78.40331057969578 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 48.28971143439412 80 0
-      vertex 67.99174603762607 80 0
-      vertex 69.20000000298023 79.0696690188362 0
+      vertex 11.69244628148509 79.59787511390677 0
+      vertex 79.20000000298023 78.97104397235083 0
+      vertex 79.1706016342642 78.40038650138023 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 81.39164091102035 8.108359088979654 0
       vertex 82.48358038769774 63.80000000447035 0
-      vertex 82.3446315771999 56.183868335891646 0
+      vertex 82.3447279575406 56.18915118331136 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 81.27388407107652 24.31480662939098 0
       vertex 80.89999999850988 55.9593013972044 0
-      vertex 80.89999999850988 56.15930048636329 0
+      vertex 80.89999999850988 56.21372067191348 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 81.39164091102035 8.108359088979654 0
-      vertex 82.48540478895893 63.899999998509884 0
+      vertex 82.4955403077042 64.45555311923614 0
       vertex 82.48358038769774 63.80000000447035 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 81.39164091102035 8.108359088979654 0
-      vertex 82.48961304444227 64.13066500198303 0
-      vertex 82.48540478895893 63.899999998509884 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
       vertex 81.27388407107652 24.31480662939098 0
-      vertex 80.89999999850988 56.15930048636329 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 80.89999999850988 56.21372067191348 0
+      vertex 82.4955403077042 64.45555311923614 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 80.89999999850988 56.15930048636329 0
+      vertex 80.89999999850988 56.21372067191348 0
       vertex 80.89999999850988 63.80000000447035 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 82.4955403077042 64.45555311923614 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 67.99174603762607 80 0
-      vertex 68.72352941560206 80 0
-      vertex 69.20000000298023 79.0696690188362 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.20000000298023 79.0696690188362 0
-      vertex 68.94411026987272 80 0
-      vertex 68.96040284394066 80 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.20000000298023 79.0696690188362 0
-      vertex 68.72352941560206 80 0
-      vertex 68.94411026987272 80 0
+      vertex 53.28971143439412 80 0
+      vertex 77.99174603762607 80 0
+      vertex 79.20000000298023 78.97104397235083 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 80.89999999850988 63.80000000447035 0
-      vertex 80.89999999850988 63.899999998509884 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 80.89999999850988 64.57390240961246 0
+      vertex 82.4955403077042 64.45555311923614 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 80.89999999850988 63.899999998509884 0
-      vertex 80.89999999850988 64.09346284198445 0
-      vertex 82.48961304444227 64.13066500198303 0
+      vertex 77.99174603762607 80 0
+      vertex 78.72597251245074 80 0
+      vertex 79.20000000298023 78.97104397235083 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.72597251245074 80 0
+      vertex 78.9719844028599 80 0
+      vertex 79.20000000298023 78.97104397235083 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 79.20000000298023 78.97104397235083 0
+      vertex 78.9719844028599 80 0
+      vertex 79.00253749022177 80 0
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
       vertex 28.943375672996858 78.39999999850988 0.5999999999999996
-      vertex 68.30000000447035 78.39999999850988 0.5999999999999996
-      vertex 68.30000000447035 78.39999999850988 8.5
+      vertex 78.30000000447035 78.39999999850988 0.5999999999999996
+      vertex 78.30000000447035 78.39999999850988 8.5
     endloop
   endfacet
   facet normal -1 0 0
@@ -50577,15 +50612,15 @@ solid OpenSCAD_Model
   facet normal 0 -1 0
     outer loop
       vertex 14.5 78.39999999850988 0.5999999999999996
-      vertex 26.056624327003142 78.39999999850988 8.5
       vertex 18 78.39999999850988 8.5
+      vertex 14.5 78.39999999850988 10
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 14.5 78.39999999850988 0.5999999999999996
+      vertex 26.056624327003142 78.39999999850988 0.5999999999999996
+      vertex 26.056624327003142 78.39999999850988 8.5
       vertex 18 78.39999999850988 8.5
-      vertex 14.5 78.39999999850988 10
     endloop
   endfacet
   facet normal 0 -1 0
@@ -50593,13 +50628,6 @@ solid OpenSCAD_Model
       vertex 27.90414519742047 78.39999999850988 0.5999999999999996
       vertex 27.90414519742047 78.39999999850988 8.5
       vertex 27.095854817250846 78.39999999850988 8.5
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 28.943375672996858 78.39999999850988 0.5999999999999996
-      vertex 48.18511850447354 78.39999999850988 8.5
-      vertex 28.943375672996858 78.39999999850988 8.5
     endloop
   endfacet
   facet normal 0 -1 0
@@ -50633,8 +50661,8 @@ solid OpenSCAD_Model
   facet normal 0 -1 0
     outer loop
       vertex 28.943375672996858 78.39999999850988 0.5999999999999996
-      vertex 68.30000000447035 78.39999999850988 8.5
-      vertex 48.18511850447354 78.39999999850988 8.5
+      vertex 78.30000000447035 78.39999999850988 8.5
+      vertex 28.943375672996858 78.39999999850988 8.5
     endloop
   endfacet
   facet normal -1 0 0
@@ -58711,7 +58739,7 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex -42.89997609704733 80 0
-      vertex -41.370945210801764 80 0
+      vertex -41.3710224288733 80 0
       vertex -42.31969202817315 79.85577119889922 0
     endloop
   endfacet
@@ -60496,15 +60524,15 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex -42.31969202817315 79.85577119889922 0
-      vertex -41.36523586653112 79.98374588744892 0
+      vertex -41.365786531718726 79.98508871589785 0
       vertex -41.27872752729995 79.77279037109571 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex -42.31969202817315 79.85577119889922 0
-      vertex -41.370945210801764 80 0
-      vertex -41.36523586653112 79.98374588744892 0
+      vertex -41.3710224288733 80 0
+      vertex -41.365786531718726 79.98508871589785 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -60530,16 +60558,16 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -41.370945210801764 80 0
+      vertex -41.3710224288733 80 0
       vertex -37.5066225156188 80 0
-      vertex -41.36523586653112 79.98374588744892 0
+      vertex -41.365786531718726 79.98508871589785 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -41.36523586653112 79.98374588744892 0
+      vertex -41.365786531718726 79.98508871589785 0
       vertex -37.5066225156188 80 0
-      vertex -41.1986561559675 79.98135978543674 0
+      vertex -41.19865683496789 79.98289144746644 0
     endloop
   endfacet
   facet normal 0 -1 0
@@ -60551,16 +60579,9 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex -41.1986561559675 79.98135978543674 0
+      vertex -41.19865683496789 79.98289144746644 0
       vertex -37.5066225156188 80 0
-      vertex -37.54977826942499 79.9569703302353 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex -37.54977826942499 79.9569703302353 0
-      vertex -37.5066225156188 80 0
-      vertex -37.136479009891644 80 0
+      vertex -37.51917891641483 79.96015610912231 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -60568,6 +60589,13 @@ solid OpenSCAD_Model
       vertex -37.54042436483623 80.1020815845403 0
       vertex -37.136479009891644 80 0
       vertex -37.5066225156188 80 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -37.51917891641483 79.96015610912231 0
+      vertex -37.5066225156188 80 0
+      vertex -37.136479009891644 80 0
     endloop
   endfacet
   facet normal 0 -1 0
@@ -60602,14 +60630,14 @@ solid OpenSCAD_Model
     outer loop
       vertex -37.136479009891644 80 0
       vertex -35.309821942394706 80.1901780576053 0
-      vertex -35.04284670978028 79.99301389431699 0
+      vertex -35.03537491204226 79.99351874331818 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex -35.309821942394706 80.1901780576053 0
       vertex -34.9394518956542 80 0
-      vertex -35.04284670978028 79.99301389431699 0
+      vertex -35.03537491204226 79.99351874331818 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -66369,7 +66397,7 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 0.8767094299082316 78.78240831722195 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex 7.062854248397173 78.85888269703607 0
       vertex 6.778456003414561 78 0
     endloop
   endfacet
@@ -66431,15 +66459,15 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.928677701271994 78.88445622322251 0
+      vertex 11.91727445520796 78.91889402647722 0
       vertex 14.5 78 0
       vertex 12.221543999150398 78 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 11.928677701271994 78.88445622322251 0
-      vertex 26.18751008708646 79.01611458047238 0
+      vertex 11.91727445520796 78.91889402647722 0
+      vertex 26.252355547695608 79.0961072130901 0
       vertex 14.5 78 0
     endloop
   endfacet
@@ -66664,7 +66692,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 14.612495479039353 56.809301391243935 0
       vertex 25.363804005086422 78 0
-      vertex 26.4344314162932 79.01257765824771 0
+      vertex 26.47733114096816 79.09314943970483 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -66712,15 +66740,15 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 14.5 78 0
-      vertex 26.18751008708646 79.01611458047238 0
+      vertex 26.252355547695608 79.0961072130901 0
       vertex 25.363804005086422 78 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 25.363804005086422 78 0
-      vertex 26.18751008708646 79.01611458047238 0
-      vertex 26.4344314162932 79.01257765824771 0
+      vertex 26.252355547695608 79.0961072130901 0
+      vertex 26.47733114096816 79.09314943970483 0
     endloop
   endfacet
   facet normal 0 0 1
@@ -66782,14 +66810,14 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 41.40877132535343 56.809301391243935 0
-      vertex 28.60767656538271 78.98144790897834 0
+      vertex 28.558986405499454 79.06578173972844 0
       vertex 41.53330686048141 57.39359952117007 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 41.53330686048141 57.39359952117007 0
-      vertex 28.60767656538271 78.98144790897834 0
+      vertex 28.558986405499454 79.06578173972844 0
       vertex 41.51400129070346 57.42703774888868 0
     endloop
   endfacet
@@ -66838,7 +66866,7 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 41.51400129070346 57.42703774888868 0
-      vertex 28.60767656538271 78.98144790897834 0
+      vertex 28.558986405499454 79.06578173972844 0
       vertex 29.636195994913578 78 0
     endloop
   endfacet
@@ -66854,27 +66882,6 @@ solid OpenSCAD_Model
       vertex 41.51400129070346 57.42703774888868 0.5999999999999996
       vertex 29.636195994913578 78 0.5999999999999996
       vertex 28.943375672996858 78.39999999850988 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 28.60767656538271 78.98144790897834 0
-      vertex 68.71817446338514 78.40690170872213 0
-      vertex 29.636195994913578 78 0
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 29.636195994913578 78 0
-      vertex 67.90000000596046 78 0.5999999999999996
-      vertex 29.636195994913578 78 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 28.943375672996858 78.39999999850988 0.5999999999999996
-      vertex 29.636195994913578 78 0.5999999999999996
-      vertex 67.90000000596046 78 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 -1
@@ -67924,7 +67931,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 56.10522309682473 33.43050194451261 0
       vertex 67.40766061842442 55.559301398694515 0
-      vertex 67.88750452096065 55.559301398694515 0
+      vertex 68.04567222114778 55.85636282437058 0
     endloop
   endfacet
   facet normal -0.8660254037511136 0.5000000000577207 0
@@ -68007,14 +68014,21 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 51.4854918355949 56.809301391243935 0
-      vertex 68.12934845685959 56.809301391243935 0
+      vertex 67.89840834804414 56.40930139273405 0
       vertex 67.6456953563045 55.97158965509878 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
+      vertex 51.4854918355949 56.809301391243935 0
+      vertex 68.12934845685959 56.809301391243935 0
+      vertex 67.89840834804414 56.40930139273405 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
       vertex 54.51620176441538 56.19031983252742 0
-      vertex 67.64309164821049 55.96707990043093 0
+      vertex 67.69662839792592 55.96616943797738 0
       vertex 67.40766061842442 55.559301398694515 0
     endloop
   endfacet
@@ -68048,23 +68062,44 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
+      vertex 28.558986405499454 79.06578173972844 0
+      vertex 78.73035603456893 78.4061744479695 0
       vertex 29.636195994913578 78 0
-      vertex 68.71817446338514 78.40690170872213 0
-      vertex 67.90000000596046 78 0
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
       vertex 29.636195994913578 78 0
-      vertex 67.90000000596046 78 0
-      vertex 67.90000000596046 78 0.5999999999999996
+      vertex 77.90000000596046 78 0.5999999999999996
+      vertex 29.636195994913578 78 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 28.943375672996858 78.39999999850988 0.5999999999999996
-      vertex 67.90000000596046 78 0.5999999999999996
-      vertex 68.30000000447035 78.39999999850988 0.5999999999999996
+      vertex 29.636195994913578 78 0.5999999999999996
+      vertex 77.90000000596046 78 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 29.636195994913578 78 0
+      vertex 78.73035603456893 78.4061744479695 0
+      vertex 77.90000000596046 78 0
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 29.636195994913578 78 0
+      vertex 77.90000000596046 78 0
+      vertex 77.90000000596046 78 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 28.943375672996858 78.39999999850988 0.5999999999999996
+      vertex 77.90000000596046 78 0.5999999999999996
+      vertex 78.30000000447035 78.39999999850988 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 -1
@@ -68091,78 +68126,71 @@ solid OpenSCAD_Model
   facet normal 0 0 -1
     outer loop
       vertex 67.40766061842442 55.559301398694515 0
-      vertex 67.64309164821049 55.96707990043093 0
-      vertex 67.88750452096065 55.559301398694515 0
+      vertex 67.69662839792592 55.96616943797738 0
+      vertex 68.04567222114778 55.85636282437058 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 67.88750452096065 55.559301398694515 0
-      vertex 67.64309164821049 55.96707990043093 0
-      vertex 67.6456953563045 55.97158965509878 0
+      vertex 67.69662839792592 55.96616943797738 0
+      vertex 68.01135171022614 56.40930139273405 0
+      vertex 68.04567222114778 55.85636282437058 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 67.88750452096065 55.559301398694515 0
-      vertex 67.6456953563045 55.97158965509878 0
+      vertex 68.04567222114778 55.85636282437058 0
+      vertex 68.01135171022614 56.40930139273405 0
+      vertex 68.26675782216884 55.9593013972044 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 67.89840834804414 56.40930139273405 0
+      vertex 68.12934845685959 56.809301391243935 0
+      vertex 68.01135171022614 56.40930139273405 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 68.26675782216884 55.9593013972044 0
+      vertex 68.01135171022614 56.40930139273405 0
       vertex 68.90877132535343 55.559301398694515 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 67.6456953563045 55.97158965509878 0
+      vertex 68.90877132535343 55.559301398694515 0
+      vertex 69.60159164957167 55.9593013972044 0
       vertex 69.37065154314041 55.559301398694515 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 68.90877132535343 55.559301398694515 0
+      vertex 69.8569083467471 56.40152288946875 0
+      vertex 69.60159164957167 55.9593013972044 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 68.01135171022614 56.40930139273405 0
+      vertex 71.79708794377686 61.73963642608628 0
       vertex 68.90877132535343 55.559301398694515 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 67.6456953563045 55.97158965509878 0
+      vertex 68.01135171022614 56.40930139273405 0
       vertex 68.12934845685959 56.809301391243935 0
-      vertex 69.57421383793893 56.809301391243935 0
+      vertex 71.79708794377686 61.73963642608628 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 67.6456953563045 55.97158965509878 0
-      vertex 69.57421383793893 56.809301391243935 0
-      vertex 69.37065154314041 55.559301398694515 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.37065154314041 55.559301398694515 0
-      vertex 69.57421383793893 56.809301391243935 0
-      vertex 69.60159164957167 55.9593013972044 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.57421383793893 56.809301391243935 0
-      vertex 69.60617163406219 55.96723416305306 0
-      vertex 69.60159164957167 55.9593013972044 0
-    endloop
-  endfacet
-  facet normal -0.8660254037284688 0.5000000000969427 0
-    outer loop
-      vertex 68.12934845685959 56.809301391243935 0
-      vertex 68.12934845685959 56.809301391243935 0.5999999999999996
-      vertex 71.93449007719755 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.57421383793893 56.809301391243935 0
-      vertex 69.63045915554765 56.809301391243935 0
-      vertex 69.60617163406219 55.96723416305306 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.60617163406219 55.96723416305306 0
-      vertex 69.63045915554765 56.809301391243935 0
+      vertex 68.90877132535343 55.559301398694515 0
       vertex 70.092339374125 56.809301391243935 0
+      vertex 69.8569083467471 56.40152288946875 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -68174,7 +68202,7 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 69.60617163406219 55.96723416305306 0
+      vertex 69.8569083467471 56.40152288946875 0
       vertex 70.092339374125 56.809301391243935 0
       vertex 80.5 56.809301391243935 0
     endloop
@@ -68209,79 +68237,37 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.12934845685959 56.809301391243935 0
-      vertex 71.93449007719755 63.400000005960464 0
-      vertex 69.57421383793893 56.809301391243935 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 69.63045915554765 56.809301391243935 0
-      vertex 73.52147601000583 63.54874027332674 0
+      vertex 68.90877132535343 55.559301398694515 0
+      vertex 71.79708794377686 61.73963642608628 0
       vertex 70.092339374125 56.809301391243935 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 69.57421383793893 56.809301391243935 0
-      vertex 71.93449007719755 63.400000005960464 0
-      vertex 72.45261561338363 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
       vertex 70.092339374125 56.809301391243935 0
-      vertex 73.52147601000583 63.54874027332674 0
-      vertex 73.89748099446297 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0.8660254037284688 -0.5000000000969427 0
-    outer loop
-      vertex 70.092339374125 56.809301391243935 0
-      vertex 73.89748099446297 63.400000005960464 0
-      vertex 73.89748099446297 63.400000005960464 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0.8660254037284688 -0.5000000000969427 0
-    outer loop
-      vertex 70.092339374125 56.809301391243935 0
-      vertex 73.89748099446297 63.400000005960464 0.5999999999999996
-      vertex 70.092339374125 56.809301391243935 0.5999999999999996
+      vertex 71.79708794377686 61.73963642608628 0
+      vertex 75.43121426932817 66.85650397143692 0
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 68.12934845685959 56.809301391243935 0.5999999999999996
       vertex 68.36028856784105 56.40930139273405 0.5999999999999996
-      vertex 72.62731040269136 63.80000000447035 0.5999999999999996
+      vertex 78.30000000447035 73.62538661807775 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0.8660254038597834 -0.49999999986949906 0
+    outer loop
+      vertex 70.092339374125 56.809301391243935 0
+      vertex 77.90000000596046 70.3325662985444 0.5999999999999996
+      vertex 70.092339374125 56.809301391243935 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 69.39951904863119 56.40930139273405 0.5999999999999996
       vertex 70.092339374125 56.809301391243935 0.5999999999999996
-      vertex 73.89748099446297 63.400000005960464 0.5999999999999996
-    endloop
-  endfacet
-  facet normal -0.8660254037284688 0.5000000000969427 0
-    outer loop
-      vertex 68.12934845685959 56.809301391243935 0.5999999999999996
-      vertex 71.93449007719755 63.400000005960464 0.5999999999999996
-      vertex 71.93449007719755 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 68.12934845685959 56.809301391243935 0.5999999999999996
-      vertex 72.62731040269136 63.80000000447035 0.5999999999999996
-      vertex 71.93449007719755 63.400000005960464 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 69.39951904863119 56.40930139273405 0.5999999999999996
-      vertex 73.89748099446297 63.400000005960464 0.5999999999999996
-      vertex 73.6665408834815 63.80000000447035 0.5999999999999996
+      vertex 77.90000000596046 70.3325662985444 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 -1
@@ -68321,9 +68307,9 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 69.60617163406219 55.96723416305306 0
+      vertex 69.8569083467471 56.40152288946875 0
       vertex 80.5 56.809301391243935 0
-      vertex 80.89999999850988 56.15930048636329 0
+      vertex 80.89999999850988 56.21372067191348 0
     endloop
   endfacet
   facet normal 0 -1 0
@@ -68358,12 +68344,12 @@ solid OpenSCAD_Model
     outer loop
       vertex 80.5 56.809301391243935 0
       vertex 80.5 63.400000005960464 0
-      vertex 80.89999999850988 56.15930048636329 0
+      vertex 80.89999999850988 56.21372067191348 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 82.3446315771999 56.183868335891646 0
+      vertex 82.3447279575406 56.18915118331136 0
       vertex 82.48358038769774 63.80000000447035 0
       vertex 82.5 56.186510579138385 0
     endloop
@@ -68377,7 +68363,7 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 80.89999999850988 56.15930048636329 0
+      vertex 80.89999999850988 56.21372067191348 0
       vertex 80.5 63.400000005960464 0
       vertex 80.89999999850988 63.80000000447035 0
     endloop
@@ -68410,228 +68396,284 @@ solid OpenSCAD_Model
       vertex 80.5 63.400000005960464 0.5999999999999996
     endloop
   endfacet
-  facet normal 0 0 -1
+  facet normal -0.8660254038761248 0.49999999984119514 0
     outer loop
-      vertex 67.90000000596046 63.400000005960464 0
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 71.93449007719755 63.400000005960464 0
+      vertex 68.12934845685959 56.809301391243935 0
+      vertex 68.12934845685959 56.809301391243935 0.5999999999999996
+      vertex 77.90000000596046 73.73256630450487 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 69.60000000149012 65.10000000149012 0
-      vertex 70.68467273240024 64.3101300179394 0
+      vertex 68.12934845685959 56.809301391243935 0
+      vertex 77.90000000596046 73.73256630450487 0
+      vertex 71.79708794377686 61.73963642608628 0
     endloop
   endfacet
-  facet normal 0 -1 0
+  facet normal 0 0 -1
     outer loop
-      vertex 67.90000000596046 63.400000005960464 0
-      vertex 71.93449007719755 63.400000005960464 0.5999999999999996
-      vertex 67.90000000596046 63.400000005960464 0.5999999999999996
+      vertex 70.092339374125 56.809301391243935 0
+      vertex 75.43121426932817 66.85650397143692 0
+      vertex 77.90000000596046 70.3325662985444 0
+    endloop
+  endfacet
+  facet normal -0.8660254038761248 0.49999999984119514 0
+    outer loop
+      vertex 68.12934845685959 56.809301391243935 0.5999999999999996
+      vertex 77.90000000596046 73.73256630450487 0.5999999999999996
+      vertex 77.90000000596046 73.73256630450487 0
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 67.90000000596046 63.400000005960464 0.5999999999999996
-      vertex 71.93449007719755 63.400000005960464 0.5999999999999996
-      vertex 68.30000000447035 63.80000000447035 0.5999999999999996
+      vertex 68.12934845685959 56.809301391243935 0.5999999999999996
+      vertex 78.30000000447035 73.62538661807775 0.5999999999999996
+      vertex 77.90000000596046 73.73256630450487 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0.8660254038597834 -0.49999999986949906 0
+    outer loop
+      vertex 70.092339374125 56.809301391243935 0
+      vertex 77.90000000596046 70.3325662985444 0
+      vertex 77.90000000596046 70.3325662985444 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
-      vertex 67.90000000596046 63.400000005960464 0
-      vertex 67.90000000596046 78 0
-      vertex 68.39999999850988 63.899999998509884 0
+      vertex 77.90000000596046 63.400000005960464 0
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80.5 63.400000005960464 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 80.28823529470029 63.80000000447035 0
+      vertex 80.5 63.400000005960464 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 79.836770126281 64.65276754398737 0
+      vertex 80.28823529470029 63.80000000447035 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 79.60000000149012 65.10000000149012 0
+      vertex 79.836770126281 64.65276754398737 0
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 77.90000000596046 63.400000005960464 0
+      vertex 80.5 63.400000005960464 0
+      vertex 80.5 63.400000005960464 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 77.90000000596046 63.400000005960464 0
+      vertex 77.90000000596046 70.3325662985444 0
+      vertex 78.39999999850988 63.899999998509884 0
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 67.90000000596046 63.400000005960464 0
-      vertex 67.90000000596046 63.400000005960464 0.5999999999999996
-      vertex 67.90000000596046 78 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.78579686239073 71.27836501371857 0
-      vertex 68.81633913213074 72.36038748670589 0
-      vertex 68.84053082731438 72.13625854544445 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.78579686239073 71.27836501371857 0
-      vertex 68.701428575362 73.42500000074507 0
-      vertex 68.81633913213074 72.36038748670589 0
+      vertex 77.90000000596046 63.400000005960464 0
+      vertex 77.90000000596046 63.400000005960464 0.5999999999999996
+      vertex 77.90000000596046 70.3325662985444 0
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 67.90000000596046 63.400000005960464 0.5999999999999996
-      vertex 68.30000000447035 63.80000000447035 0.5999999999999996
-      vertex 68.30000000447035 78.39999999850988 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 70.68467273240024 64.3101300179394 0
-      vertex 71.93449007719755 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 71.93449007719755 63.400000005960464 0
-      vertex 71.76299253932343 64.24436217303665 0
-      vertex 72.45261561338363 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 70.68467273240024 64.3101300179394 0
-      vertex 71.76299253932343 64.24436217303665 0
-      vertex 71.93449007719755 63.400000005960464 0
+      vertex 69.39951904863119 56.40930139273405 0.5999999999999996
+      vertex 77.90000000596046 70.3325662985444 0.5999999999999996
+      vertex 78.30000000447035 71.82538662105799 0.5999999999999996
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 67.90000000596046 63.400000005960464 0
-      vertex 71.93449007719755 63.400000005960464 0
-      vertex 71.93449007719755 63.400000005960464 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 72.45261561338363 63.400000005960464 0
-      vertex 72.63351601204057 63.899999998509884 0
-      vertex 72.88630899722433 63.80000000447035 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 71.76299253932343 64.24436217303665 0
-      vertex 72.63351601204057 63.899999998509884 0
-      vertex 72.45261561338363 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 73.52147601000583 63.54874027332674 0
-      vertex 72.88630899722433 63.80000000447035 0
-      vertex 77.88736062819166 63.80747587027257 0
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 68.30000000447035 63.80000000447035 0.5999999999999996
-      vertex 71.93449007719755 63.400000005960464 0.5999999999999996
-      vertex 72.62731040269136 63.80000000447035 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.39999999850988 63.899999998509884 0
-      vertex 67.90000000596046 78 0
-      vertex 68.31634039491168 76.99272874076952 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.78579686239073 71.27836501371857 0
-      vertex 68.67300974173406 73.68829213651979 0
-      vertex 68.701428575362 73.42500000074507 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.701428575362 73.42500000074507 0
-      vertex 68.67300974173406 73.68829213651979 0
-      vertex 68.71817446338514 78.40690170872213 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.67300974173406 73.68829213651979 0
-      vertex 68.31634039491168 76.99272874076952 0
-      vertex 68.71817446338514 78.40690170872213 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 68.31634039491168 76.99272874076952 0
-      vertex 67.90000000596046 78 0
-      vertex 68.71817446338514 78.40690170872213 0
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 67.90000000596046 63.400000005960464 0.5999999999999996
-      vertex 67.90000000596046 78 0.5999999999999996
-      vertex 67.90000000596046 78 0
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 67.90000000596046 63.400000005960464 0.5999999999999996
-      vertex 68.30000000447035 78.39999999850988 0.5999999999999996
-      vertex 67.90000000596046 78 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 73.52147601000583 63.54874027332674 0
-      vertex 77.88736062819166 63.80747587027257 0
-      vertex 73.89748099446297 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 73.89748099446297 63.400000005960464 0
-      vertex 77.88736062819166 63.80747587027257 0
-      vertex 77.93529412080775 63.80000000447035 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 73.89748099446297 63.400000005960464 0
-      vertex 77.93529412080775 63.80000000447035 0
-      vertex 80.5 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 77.93529412080775 63.80000000447035 0
-      vertex 80.89999999850988 63.80000000447035 0
-      vertex 80.5 63.400000005960464 0
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 73.89748099446297 63.400000005960464 0
-      vertex 80.5 63.400000005960464 0
+      vertex 77.90000000596046 63.400000005960464 0
       vertex 80.5 63.400000005960464 0.5999999999999996
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 73.89748099446297 63.400000005960464 0
-      vertex 80.5 63.400000005960464 0.5999999999999996
-      vertex 73.89748099446297 63.400000005960464 0.5999999999999996
+      vertex 77.90000000596046 63.400000005960464 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 73.89748099446297 63.400000005960464 0.5999999999999996
+      vertex 77.90000000596046 63.400000005960464 0.5999999999999996
       vertex 80.5 63.400000005960464 0.5999999999999996
-      vertex 73.6665408834815 63.80000000447035 0.5999999999999996
+      vertex 78.30000000447035 63.80000000447035 0.5999999999999996
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 73.6665408834815 63.80000000447035 0.5999999999999996
+      vertex 78.30000000447035 63.80000000447035 0.5999999999999996
       vertex 80.5 63.400000005960464 0.5999999999999996
       vertex 80.89999999850988 63.80000000447035 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 77.90000000596046 63.400000005960464 0.5999999999999996
+      vertex 78.30000000447035 63.80000000447035 0.5999999999999996
+      vertex 78.30000000447035 71.82538662105799 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 71.79708794377686 61.73963642608628 0
+      vertex 77.90000000596046 73.73256630450487 0
+      vertex 78.28129227742055 71.79637170282152 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 75.43121426932817 66.85650397143692 0
+      vertex 78.28178975173607 71.79384553810146 0
+      vertex 77.90000000596046 70.3325662985444 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.39999999850988 63.899999998509884 0
+      vertex 77.90000000596046 70.3325662985444 0
+      vertex 78.30167187364992 71.692884516856 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 77.90000000596046 70.3325662985444 0
+      vertex 78.28178975173607 71.79384553810146 0
+      vertex 78.30167187364992 71.692884516856 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.30167187364992 71.692884516856 0
+      vertex 78.33079202304498 74.73104880331665 0
+      vertex 78.32087327561592 71.59538017802173 0
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 77.90000000596046 63.400000005960464 0.5999999999999996
+      vertex 77.90000000596046 70.3325662985444 0.5999999999999996
+      vertex 77.90000000596046 70.3325662985444 0
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 77.90000000596046 63.400000005960464 0.5999999999999996
+      vertex 78.30000000447035 71.82538662105799 0.5999999999999996
+      vertex 77.90000000596046 70.3325662985444 0.5999999999999996
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 80.5 63.400000005960464 0
+      vertex 80.28823529470029 63.80000000447035 0
+      vertex 80.89999999850988 63.80000000447035 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.28129227742055 71.79637170282152 0
+      vertex 77.90000000596046 73.73256630450487 0
+      vertex 78.33079202304498 74.73104880331665 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.30167187364992 71.692884516856 0
+      vertex 78.28178975173607 71.79384553810146 0
+      vertex 78.33079202304498 74.73104880331665 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.28178975173607 71.79384553810146 0
+      vertex 78.28129227742055 71.79637170282152 0
+      vertex 78.33079202304498 74.73104880331665 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.8338772343801 72.19790212720365 0
+      vertex 78.31634039491168 76.99272874076952 0
+      vertex 78.92097494270023 73.55483408754834 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.92097494270023 73.55483408754834 0
+      vertex 78.31634039491168 76.99272874076952 0
+      vertex 78.88298227224927 74.02789722563278 0
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 77.90000000596046 73.73256630450487 0
+      vertex 77.90000000596046 73.73256630450487 0.5999999999999996
+      vertex 77.90000000596046 78 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 77.90000000596046 73.73256630450487 0
+      vertex 77.90000000596046 78 0
+      vertex 78.33079202304498 74.73104880331665 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.88298227224927 74.02789722563278 0
+      vertex 78.31634039491168 76.99272874076952 0
+      vertex 78.73741258969757 75.8404481734994 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.33079202304498 74.73104880331665 0
+      vertex 77.90000000596046 78 0
+      vertex 78.31634039491168 76.99272874076952 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.73741258969757 75.8404481734994 0
+      vertex 78.31634039491168 76.99272874076952 0
+      vertex 78.73035603456893 78.4061744479695 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 78.31634039491168 76.99272874076952 0
+      vertex 77.90000000596046 78 0
+      vertex 78.73035603456893 78.4061744479695 0
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 77.90000000596046 73.73256630450487 0.5999999999999996
+      vertex 78.30000000447035 73.62538661807775 0.5999999999999996
+      vertex 78.30000000447035 78.39999999850988 0.5999999999999996
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 77.90000000596046 73.73256630450487 0.5999999999999996
+      vertex 77.90000000596046 78 0.5999999999999996
+      vertex 77.90000000596046 78 0
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 77.90000000596046 73.73256630450487 0.5999999999999996
+      vertex 78.30000000447035 78.39999999850988 0.5999999999999996
+      vertex 77.90000000596046 78 0.5999999999999996
     endloop
   endfacet
   facet normal 0 1 0
@@ -68701,7 +68743,7 @@ solid OpenSCAD_Model
     outer loop
       vertex -42.89997609704733 80 0
       vertex -42.499975852668285 80 0.5999999999999996
-      vertex -41.370945210801764 80 0
+      vertex -41.3710224288733 80 0
     endloop
   endfacet
   facet normal 0 1 0
@@ -68757,12 +68799,12 @@ solid OpenSCAD_Model
     outer loop
       vertex -42.499975852668285 80 0.5999999999999996
       vertex -42.499975852668285 80 8.5
-      vertex -41.370945210801764 80 0
+      vertex -41.3710224288733 80 0
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
-      vertex -41.370945210801764 80 0
+      vertex -41.3710224288733 80 0
       vertex -42.499975852668285 80 8.5
       vertex -37.5066225156188 80 0
     endloop
@@ -69404,23 +69446,23 @@ solid OpenSCAD_Model
       vertex 12.569226115942001 76.95000000298023 0
     endloop
   endfacet
-  facet normal 0.949310105136575 -0.31434109544503586 7.525426400253968e-16
+  facet normal 0.9493101051365761 -0.3143410954450322 1.17685141981475e-15
     outer loop
       vertex 6.778456003414561 78 0
-      vertex 7.056425699581311 78.8394684796757 0
+      vertex 7.062854248397173 78.85888269703607 0
       vertex 6.430773884057999 76.95000000298023 10.01
     endloop
   endfacet
-  facet normal 0.9493101051365737 -0.3143410954450395 -1.5575672080313748e-17
+  facet normal 0.9493101051365751 -0.3143410954450353 -6.407228085879177e-16
     outer loop
-      vertex 7.056425699581311 78.8394684796757 0
-      vertex 7.392180150371232 79.85344691774213 0
-      vertex 7.284551512424457 79.52840843220685 10.01
+      vertex 7.062854248397173 78.85888269703607 0
+      vertex 7.397497634509705 79.86950571978778 0
+      vertex 7.440707661211491 80 10.01
     endloop
   endfacet
-  facet normal 0.9493101051365787 -0.3143410954450243 0
+  facet normal 0.9493101051365603 -0.31434109544507965 0
     outer loop
-      vertex 7.392180150371232 79.85344691774213 0
+      vertex 7.397497634509705 79.86950571978778 0
       vertex 7.440707661211491 80 0
       vertex 7.440707661211491 80 10.01
     endloop
@@ -69432,32 +69474,32 @@ solid OpenSCAD_Model
       vertex 12.221543999150398 78 0
     endloop
   endfacet
-  facet normal -0.9493101058285752 -0.3143410933551948 -5.476029084347746e-16
+  facet normal -0.9493101058285743 -0.3143410933551979 -8.937446001628264e-16
     outer loop
-      vertex 11.928677701271994 78.88445622322251 0
+      vertex 11.91727445520796 78.91889402647722 0
       vertex 12.221543999150398 78 0
       vertex 12.569226115942001 76.95000000298023 10.01
     endloop
   endfacet
-  facet normal -0.949310105828578 -0.31434109335518673 1.1721566186704472e-15
+  facet normal -0.9493101058285756 -0.31434109335519367 7.753478435918302e-18
     outer loop
-      vertex 11.928677701271994 78.88445622322251 0
+      vertex 11.91727445520796 78.91889402647722 0
       vertex 12.569226115942001 76.95000000298023 10.01
-      vertex 11.692217096376737 79.59856725293686 0
+      vertex 11.69244628148509 79.59787511390677 0
     endloop
   endfacet
-  facet normal -0.9493101058285747 -0.31434109335519655 0
+  facet normal -0.9493101058285784 -0.3143410933551857 0
     outer loop
-      vertex 11.635677179237959 79.76931780339672 0
+      vertex 11.627208826238856 79.79489222955895 0
       vertex 11.55929234623909 80 10.01
       vertex 11.55929234623909 80 0
     endloop
   endfacet
-  facet normal -0.9493101058285761 -0.31434109335519206 -1.1369050023945684e-16
+  facet normal -0.9493101058285852 -0.31434109335516447 -4.826453920895486e-16
     outer loop
-      vertex 11.692217096376737 79.59856725293686 0
+      vertex 11.69244628148509 79.59787511390677 0
       vertex 11.55929234623909 80 10.01
-      vertex 11.635677179237959 79.76931780339672 0
+      vertex 11.627208826238856 79.79489222955895 0
     endloop
   endfacet
   facet normal 0 1 0
@@ -69572,13 +69614,6 @@ solid OpenSCAD_Model
       vertex 82.5 31.918602794408798 10.01
     endloop
   endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 48.28971143439412 80 0
-      vertex 70 80 6
-      vertex 67.99174603762607 80 0
-    endloop
-  endfacet
   facet normal 1 0 0
     outer loop
       vertex 82.5 32.36860279366374 0
@@ -69617,78 +69652,71 @@ solid OpenSCAD_Model
   facet normal 1 0 0
     outer loop
       vertex 82.5 63.80000000447035 0
-      vertex 82.5 63.899999998509884 0
+      vertex 82.5 64.4552223213143 0
       vertex 82.5 63.80000000447035 0.5999999999999996
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 82.5 63.899999998509884 0
+      vertex 82.5 64.4552223213143 0
       vertex 82.5 65.5 0
       vertex 82.5 63.80000000447035 0.5999999999999996
     endloop
   endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 67.99174603762607 80 0
-      vertex 70 80 6
-      vertex 68.72352941560206 80 0
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 68.72352941560206 80 0
-      vertex 70 80 6
-      vertex 68.94411026987272 80 0
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 68.94411026987272 80 0
-      vertex 70 80 6
-      vertex 68.96040284394066 80 0
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 68.96040284394066 80 0
-      vertex 70 80 6
-      vertex 70 80 0
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 70 80 0
-      vertex 70 80 6
-      vertex 82.5 80 0
-    endloop
-  endfacet
   facet normal 1 0 0
     outer loop
-      vertex 82.5 71.70000000298023 0
-      vertex 82.5 72.89999999850988 0
-      vertex 82.5 71.70000000298023 6
+      vertex 82.5 71.69999999850988 0
+      vertex 82.5 72.90000000149011 0
+      vertex 82.5 71.69999999850988 5.600000001490116
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 77.99174603762607 80 0
+      vertex 80 80 6
+      vertex 78.72597251245074 80 0
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 78.9719844028599 80 0
+      vertex 80 80 6
+      vertex 79.00253749022177 80 0
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 78.72597251245074 80 0
+      vertex 80 80 6
+      vertex 78.9719844028599 80 0
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 79.00253749022177 80 0
+      vertex 80 80 6
+      vertex 80 80 0
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 80 80 0
+      vertex 80 80 6
+      vertex 82.5 80 0
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
       vertex 82.5 78.79999999701977 0
       vertex 82.5 80 0
-      vertex 82.5 78.79999999701977 6
+      vertex 82.5 78.79999999701977 5.600000001490116
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
       vertex 26.51850454190567 80 0
-      vertex 70 80 9.34
-      vertex 48.28971143439412 80 0
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 48.28971143439412 80 0
-      vertex 70 80 8.5
-      vertex 70 80 6
+      vertex 80 80 9.34
+      vertex 53.28971143439412 80 0
     endloop
   endfacet
   facet normal 1 0 0
@@ -69696,6 +69724,13 @@ solid OpenSCAD_Model
       vertex 82.5 55.9593013972044 0.5999999999999996
       vertex 82.5 56.40930139273405 0.5999999999999996
       vertex 82.5 55.9593013972044 10.01
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 53.28971143439412 80 0
+      vertex 80 80 9.34
+      vertex 77.99174603762607 80 0
     endloop
   endfacet
   facet normal 1 0 0
@@ -69707,15 +69742,36 @@ solid OpenSCAD_Model
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 82.5 72.89999999850988 0
-      vertex 82.5 72.89999999850988 6
-      vertex 82.5 71.70000000298023 6
+      vertex 82.5 72.90000000149011 0
+      vertex 82.5 72.09999999701976 6
+      vertex 82.5 71.69999999850988 5.600000001490116
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 82.5 72.90000000149011 0
+      vertex 82.5 72.50000000298023 6
+      vertex 82.5 72.09999999701976 6
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 82.5 72.90000000149011 0
+      vertex 82.5 72.90000000149011 5.600000001490116
+      vertex 82.5 72.50000000298023 6
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 82.5 80 0
+      vertex 82.5 79.20000000298023 6
+      vertex 82.5 78.79999999701977 5.600000001490116
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
       vertex 82.5 80 0
-      vertex 70 80 6
+      vertex 80 80 6
       vertex 82.5 80 6
     endloop
   endfacet
@@ -69723,7 +69779,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 82.5 80 0
       vertex 82.5 80 6
-      vertex 82.5 78.79999999701977 6
+      vertex 82.5 79.20000000298023 6
     endloop
   endfacet
   facet normal 1 0 0
@@ -69735,35 +69791,28 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 1 0
     outer loop
+      vertex 77.99174603762607 80 0
+      vertex 80 80 8.5
+      vertex 80 80 6
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
       vertex 12.569226115942001 76.95000000298023 0
       vertex 6.430773884057999 76.95000000298023 10.01
       vertex 12.569226115942001 76.95000000298023 10.01
     endloop
   endfacet
-  facet normal 0.9493101051365747 -0.31434109544503674 5.651702920213737e-16
+  facet normal 0.9493101051365739 -0.31434109544503874 -2.0712650050181746e-16
     outer loop
-      vertex 7.056425699581311 78.8394684796757 0
-      vertex 7.204953469696804 79.28802234395623 10.01
+      vertex 7.062854248397173 78.85888269703607 0
+      vertex 7.440707661211491 80 10.01
       vertex 6.430773884057999 76.95000000298023 10.01
     endloop
   endfacet
-  facet normal 0.9493101051365647 -0.31434109544506655 2.0476538441674135e-15
+  facet normal -0.9493101058285763 -0.3143410933551913 7.145864272521702e-16
     outer loop
-      vertex 7.056425699581311 78.8394684796757 0
-      vertex 7.284551512424457 79.52840843220685 10.01
-      vertex 7.204953469696804 79.28802234395623 10.01
-    endloop
-  endfacet
-  facet normal 0.9493101051365754 -0.31434109544503447 1.6465701941734028e-16
-    outer loop
-      vertex 7.392180150371232 79.85344691774213 0
-      vertex 7.440707661211491 80 10.01
-      vertex 7.284551512424457 79.52840843220685 10.01
-    endloop
-  endfacet
-  facet normal -0.9493101058285764 -0.3143410933551913 -1.5016671297328216e-16
-    outer loop
-      vertex 11.692217096376737 79.59856725293686 0
+      vertex 11.69244628148509 79.59787511390677 0
       vertex 12.569226115942001 76.95000000298023 10.01
       vertex 11.55929234623909 80 10.01
     endloop
@@ -69793,12 +69842,12 @@ solid OpenSCAD_Model
     outer loop
       vertex 26.51850454190567 80 0
       vertex 20.399999998509884 80 9.34
-      vertex 70 80 9.34
+      vertex 80 80 9.34
     endloop
   endfacet
-  facet normal 0.9493101051365753 -0.31434109544503447 1.750199545581253e-14
+  facet normal 0.949310105136574 -0.3143410954450388 0
     outer loop
-      vertex 7.284551512424457 79.52840843220685 10.01
+      vertex 6.430773884057999 76.95000000298023 10.01
       vertex 7.440707661211491 80 10.01
       vertex 6.430773884057999 76.95000000298023 10.84
     endloop
@@ -69873,18 +69922,18 @@ solid OpenSCAD_Model
       vertex 82.5 2 10.01
     endloop
   endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 48.28971143439412 80 0
-      vertex 70 80 9.34
-      vertex 70 80 8.5
-    endloop
-  endfacet
   facet normal 1 0 0
     outer loop
       vertex 82.5 56.40930139273405 0.5999999999999996
       vertex 82.5 56.40930139273405 10.01
       vertex 82.5 55.9593013972044 10.01
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 80 80 8.5
+      vertex 77.99174603762607 80 0
+      vertex 80 80 9.34
     endloop
   endfacet
   facet normal 1 0 0
@@ -77352,7 +77401,7 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 20.399999998509884 61.899999998509884 9.34
-      vertex 70 80 9.34
+      vertex 80 80 9.34
       vertex 20.399999998509884 80 9.34
     endloop
   endfacet
@@ -77570,90 +77619,97 @@ solid OpenSCAD_Model
     outer loop
       vertex 20.399999998509884 61.899999998509884 9.34
       vertex 40.29999999701977 61.899999998509884 9.34
-      vertex 70 80 9.34
+      vertex 80 80 9.34
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 40.29999999701977 61.899999998509884 9.34
       vertex 52.70000000298023 61.899999998509884 9.34
-      vertex 70 80 9.34
+      vertex 80 80 9.34
     endloop
   endfacet
-  facet normal 0 0 1
+  facet normal 0 1 0
     outer loop
-      vertex 52.70000000298023 61.899999998509884 9.34
-      vertex 70 65.5 9.34
-      vertex 70 80 9.34
+      vertex 80.15931070871804 61.899999998509884 10.84
+      vertex 82.5 61.899999998509884 9.34
+      vertex 52.70000000298023 61.899999998509884 10.84
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
       vertex 82.5 61.899999998509884 10.84
       vertex 82.5 61.899999998509884 9.34
-      vertex 52.70000000298023 61.899999998509884 10.84
+      vertex 80.15931070871804 61.899999998509884 10.84
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 52.70000000298023 61.899999998509884 9.34
       vertex 82.5 61.899999998509884 9.34
-      vertex 70 65.5 9.34
+      vertex 80 65.5 9.34
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 52.70000000298023 61.899999998509884 9.34
+      vertex 80 65.5 9.34
+      vertex 80 80 9.34
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 82.5 61.899999998509884 9.34
       vertex 82.5 65.5 9.34
-      vertex 70 65.5 9.34
+      vertex 80 65.5 9.34
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 82.5 71.70000000298023 6
-      vertex 70 72.89999999850988 6
-      vertex 70 71.70000000298023 6
+      vertex 80 72.50000000298023 6
+      vertex 80 72.09999999701976 6
+      vertex 82.5 72.50000000298023 6
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 82.5 78.79999999701977 6
-      vertex 70 80 6
-      vertex 70 78.79999999701977 6
+      vertex 82.5 72.09999999701976 6
+      vertex 82.5 72.50000000298023 6
+      vertex 80 72.09999999701976 6
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 82.5 71.70000000298023 6
-      vertex 82.5 72.89999999850988 6
-      vertex 70 72.89999999850988 6
+      vertex 82.5 79.20000000298023 6
+      vertex 80 80 6
+      vertex 80 79.20000000298023 6
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 82.5 78.79999999701977 6
+      vertex 82.5 79.20000000298023 6
       vertex 82.5 80 6
-      vertex 70 80 6
+      vertex 80 80 6
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
-      vertex 70 65.5 8.5
-      vertex 82.5 65.5 9.34
-      vertex 70 65.5 6
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 70 65.5 6
+      vertex 80 65.5 6
       vertex 82.5 65.5 9.34
       vertex 82.5 65.5 6
     endloop
   endfacet
   facet normal 0 1 0
     outer loop
-      vertex 70 65.5 8.5
-      vertex 70 65.5 9.34
+      vertex 80 65.5 8.5
+      vertex 82.5 65.5 9.34
+      vertex 80 65.5 6
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 80 65.5 8.5
+      vertex 80 65.5 9.34
       vertex 82.5 65.5 9.34
     endloop
   endfacet
