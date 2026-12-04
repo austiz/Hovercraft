@@ -94,7 +94,8 @@ Flip the craft and check, in this order:
 - **Skirt holes in the bag?**  Two ~Ø24 mm for the blower deck (open
   them toward Ø28 if it floats but drags), six ~Ø25 mm for the propeller
   deck: ring just outside the wear pad, centres ~10 cm from the bag's
-  centre, evenly spaced.  The first-build instructions never said to cut
+  centre, evenly spaced (`skirt_hole_template.pdf` marks them, each cut
+  through a tape patch).  The first-build instructions never said to cut
   them (now fixed, ENGINEERING_CHECK §9.3 step 7).  **No holes = no lift**, full stop: the bag inflates hard
   and sits there.
 - **Wear pad** taped to the centre of the bag's outside face, chamfer
@@ -102,10 +103,14 @@ Flip the craft and check, in this order:
 - **Foam deck only: guard nubs down** (toward the bag): they stop the
   plastic sealing flat against the grid.  The printed deck's guard has
   no nubs: the fan's flow blows the plastic off it.
-- **Seams and pocket floors taped** underneath; tube and nozzle pockets
-  glued airtight; hold the deck to a light — no glowing pinholes.
-- **Zero card in** the nozzle guide (or any card — never an open slot
-  for a float test).
+- **Seams and pocket floors taped** underneath; hold the deck to a
+  light — no glowing pinholes.  Race build: the thrust fan's pocket floor
+  is solid (no slot to seal) and its cradle is screwed down.  Nozzle
+  build (`THRUST = "nozzle"`) or foam deck: tube and nozzle pockets
+  glued airtight.
+- **Zero card in**: `tfan_zero` in the thrust fan cradle's guide, or the
+  thrust fan switched off.  Nozzle build: a card in the nozzle guide,
+  never an open slot for a float test.
 
 ### Step 4 — bare float
 

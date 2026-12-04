@@ -60,6 +60,9 @@ const listAfter = (src, re) => {
 };
 const exported = new Set(listAfter(exp, /^\$parts\s*=/m));
 const exportedV1 = new Set(listAfter(exp, /foreach \(\$part in "nozzle"/m));
+// the RS-550 backup parts: still in $parts, but written to rs550\stl\
+const exportedRs = new Set(listAfter(exp, /^\$rs550\s*=/m));
+for (const p of exportedRs) if (!exported.has(p)) err(`${p}: in export_stl.ps1 $rs550 but not in $parts`);
 
 // ---- 4. slice_all.ps1: the ordered table, keys -> stl paths
 const slice = read("slice_all.ps1");
@@ -89,15 +92,16 @@ for (const p of header) if (!dispatch.has(p)) err(`${p}: in the header PART list
 for (const p of agents) if (!dispatch.has(p)) err(`${p}: in AGENTS.md PART values but has no dispatch line`);
 for (const p of [...exported, ...exportedV1]) need(dispatch, p, "the dispatch chain");
 for (const p of exported) {
-    const hits = [...sliced.values()].filter(s => s === `${p}.stl`);
+    const want = exportedRs.has(p) ? `rs550/stl/${p}.stl` : `${p}.stl`;
+    const hits = [...sliced.values()].filter(s => s === want);
     if (!hits.length) err(`${p}: exported but no row in slice_all.ps1 $parts`);
     if (!inPrintSettings(p)) err(`${p}: exported but no row in PRINT_SETTINGS.md`);
 }
 for (const p of exportedV1)
     if (![...sliced.values()].includes(`v1/${p}.stl`)) warn(`v1/${p}: exported but not sliced by slice_all.ps1`);
 for (const [k, s] of sliced) {
-    const m = s.match(/^(v1\/)?([a-z0-9_]+)\.stl$/);
-    const ok = m && (m[1] ? exportedV1 : exported).has(m[2]);
+    const m = s.match(/^(v1\/|rs550\/stl\/)?([a-z0-9_]+)\.stl$/);
+    const ok = m && (m[1] === "v1/" ? exportedV1 : m[1] ? exportedRs : exported).has(m[2]);
     if (!ok) err(`slice_all.ps1 row ${k}: ${s} is not produced by export_stl.ps1`);
 }
 

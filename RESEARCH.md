@@ -175,7 +175,7 @@ Race-day robustness, learned from past failures:
 
 ## 7. Sources
 
-- 2027 Div B rules (`Science_Olympiad_Div_B_Rules_2027_Hovercraft (1).pdf`
+- 2027 Div B rules (`reference/Science_Olympiad_Div_B_Rules_2027_Hovercraft.pdf`
   in this repo).
 - scioly.org wiki, "Hovercraft" — 2026-season revision, retrieved
   2026-10-06 via the Wayback Machine (the live page is bot-gated):

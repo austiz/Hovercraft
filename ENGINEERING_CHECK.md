@@ -81,12 +81,15 @@ reach the adapter):
 | nickel trays, coin bin | hot glue or foam tape; walls 14 mm hold the rolls (rule 4g: no tape or glue on the nickels themselves) | 400 g per tray; the air cushion carries it from below |
 | stick stand | glue the 46 × 36 base (32 wide neck at the edge); the arm hangs 20 mm past the deck edge | 10 g dowel. Cantilever moment ≈ 0 |
 | dowel | 6.85 mm bore (prints ~6.6), 36 mm deep + M3 × 8 set screw from the back | any 1/4" dowel (6.0–6.35) drops in; the set screw pins it. A snug bore was a mistake: printed holes shrink and a true 6.35 dowel would not have fitted |
-| switch | through the 12.8 mm hole in the bracket's 3 mm panel with its own M12 nut; bracket glued | – |
-| battery packs (two 12 V 2000 mAh NiMH bricks) | taped flat on their engraved boxes, two duct or gaffer straps over each, clear of the label: rear right (lift fan), front left (thrust fan), labels up | straps peel off for impound; one pack per motor, never in series (§8.5) |
+| blower_cradle, tfan_cradle | each base sits flat on the smooth skin and takes 4 × M4 × 10 into Ø10 deck columns (in a 1.5 mm pocket when `DECK_SOCKETS` is on) | the fans slide into the cradles with no screws through them (§8.7, §8.8); the blower sits on foam strips that seal its outlet |
+| switches | each toggle on its side, taped flat to the deck where its wires route best; wire runs taped down | no printed bracket (dropped 2026-11-07) |
+| battery packs (two 12 V 2000 mAh NiMH bricks) | taped flat at `PACK_POS`, two duct or gaffer straps over each, clear of the label: rear right (lift fan), front left (thrust fan), labels up | straps peel off for impound; one pack per motor, never in series (§8.5) |
 
-**Fasteners to buy: 2 × M3×6, 6 × M3×10, 6 × M3 nuts, 1 × M3×8, 8 × 6.3 mm
-spade crimps (two switches).**  The printed deck needs none: its quarters lock with
-dovetails and glue.  Nothing else on the craft uses a screw.  (Flying
+**Fasteners to buy: 8 × M4×10 (the two cradles' bases), ~35 cm of 3 mm
+closed-cell foam tape (under the blower), 1 × M3×8, 8 × 6.3 mm spade
+crimps (two switches); for the backup prop deck also 2 × M3×6, 6 × M3×10
+and 6 × M3 nuts.**  The printed deck's quarters need none: they lock with
+dovetails and glue.  Nothing goes through either fan.  (Flying
 the HS390 instead: 2 × M2.5×5 in place of the 2 × M3×6, §8.6.)
 
 ---
@@ -222,22 +225,30 @@ The race build (blower deck).  Printed masses are the slicer's
 
 | Item | g | Basis |
 |---|---|---|
-| Printed deck: four bdeck quarters + dovetail keys | 239 | 227 g sliced + 12 g of keys; the backup prop deck's quarters are 309; a 5 mm foam-board deck is 80 |
+| Printed deck: four bdeck quarters + dovetail keys | 224 | 212 g sliced (top face down since 2026-11-07, §9) + 12 g of keys; the backup prop deck's quarters are 322; a 5 mm foam-board deck is 80 |
 | Skirt (3 mil sheet, taped on) + wear pad | 44 | 70 g/m² + tape; the pad is 9 g sliced |
-| Lift fan: blower + cradle + M4 hardware | 408 | blower ~295 (§8.7), cradle 98 sliced, 3 × M4 × 50 + nuts + 4 × M4 × 10 ~15.  The backup RS-550 + prop + cage is 220 + 15 + 61 = ~300 |
-| Thrust fan, cradle, card, M4 hardware | 310 | fan ~190, cradle 79, card 19, screws + nuts ~20 (§8.8); the nozzle it replaced was 70 |
+| Lift fan: blower + cradle + base screws + foam | 400 | blower ~295 (§8.7), cradle 98 sliced, 4 × M4 × 10 ~6, foam strips ~1.  No screws through the blower.  The backup RS-550 + prop + cage is 220 + 15 + 61 = ~300 |
+| Thrust fan, cradle, card, base screws | 287 | fan ~190, cradle 72 sliced, card 19, 4 × M4 × 10 ~6 (§8.8); no screws through the fan; the nozzle it replaced was 70 |
 | Two 12 V 2000 mAh NiMH packs | 564 | 281.8 g each by the listing photo (§8.5) |
 | Two switches, wire, connectors | 50 | |
-| Other printed parts on the craft | 103 | sliced: two trays 44 + bars 6, bin + lid 23, stand 12, two brackets 18 |
+| Other printed parts on the craft | 85 | sliced: two trays 44 + bars 6, bin + lid 23, stand 12 (no switch brackets) |
 | Tape on the packs | 5 | four straps of duct or gaffer tape |
 | Dowel | 10 | |
-| **Craft, empty** | **~1 733** | |
+| **Craft, empty** | **~1 669** | |
 | Nickels, all of them | 1 000 | rule 5d |
-| **Craft, loaded** | **~2 733 g = 26.8 N** | |
+| **Craft, loaded** | **~2 669 g = 26.2 N** | |
+
+The thrust fan's base screws, the filled-in nozzle slot and the cradle's
+solid base added 13 g on 2026-11-07; taking the screws out of both fans
+(they slide in, §8.7, §8.8) and the thrust cradle's bosses and 3 mm of
+inlet plate with them took 39 g off again the same day, and printing the
+blower deck top face down (§9) dropped its bridge scaffolding, 20 g
+more.  The 2.73 kg used below is now ~2 % heavy: every margin it feeds is a little better than
+stated, so the figures that use it stand.
 
 The first build (foam deck, nozzle, 10 loose AA cells in spring holders)
 was 1 050 / 2 050 g.  The printed deck added ~160 g, the blower and its
-cradle ~110 g over the RS-550 stack, the thrust fan ~240 g net and the
+cradle ~100 g over the RS-550 stack, the thrust fan ~215 g net and the
 two welded packs ~230 g net of the holders they replace: a third more
 weight, so a third more pressure (§5.2).  The backup prop build comes to
 about the same, ~2.71 kg (heavier deck, lighter fan).  `tools/motor_model.js`
@@ -247,8 +258,8 @@ aboard.  (An earlier version of this table counted the cage in "printed
 parts" and left the blower out, which is where the old 2.63 kg came
 from.)
 
-The printed parts are about a third of the empty craft (~540 of ~1 730 g);
-the bdeck quarters (227 g) and the two cradles (98 + 79 g) are the heavy
+The printed parts are about a third of the empty craft (~500 of ~1 669 g);
+the bdeck quarters (212 g) and the two cradles (98 + 72 g) are the heavy
 ones, all at 3 walls and 15 % infill already.
 
 ### 5.2 What pressure the bag needs
@@ -391,11 +402,13 @@ further back only if the chart was made that way.  The finish must come
 within 2 × TT (36 s at TT 18): a complete run is fine.
 
 Balance: the craft only floats level if its centre of mass is near the
-centre of the cushion.  Nothing on the deck can move to trim it: the rolls
-sit in fixed slots in trays that are symmetric (±118), and the bin, stand,
-switches and both fans are in their pockets.  The two taped 282 g packs
+centre of the cushion.  Nothing on the deck should move to trim it: the
+rolls sit in fixed slots in trays that are symmetric (±118), both fans'
+cradles screw down, and the bin, stand and switches are glued or taped
+where they are drawn (the smooth skin of 2026-11-07 has no pockets; their
+locating features go on top of it).  The two taped 282 g packs
 are the trim weights.  Front-back: the lift fan is on centre, the thrust
-fan (~310 g) at the back, the coin bin (~220 g with its nickels) and the
+fan (~290 g) at the back, the coin bin (~220 g with its nickels) and the
 stand at the front; left-right: the bin is 62 mm right.  The rear-right
 pack cannot come inboard (the thrust fan's base is 128 wide), so the
 front-left pack goes out to the corner, (−124, 126), which leaves the
@@ -466,7 +479,7 @@ charge the two together) and move both front packs out to the corners.
 | whole-mm plate holes | 0.1 mm | slow-end resolution and 0.5 s targets |
 | press-fit speed plates | drop-in cards in a guide | the seal is made by pressure, not by the fit; nothing to tune or wear |
 | self-tapped cage screws | nuts trapped in the lugs | the cage comes off for every prop change |
-| switch "through the deck" (implied) | on a printed bracket | foam cannot take an M12 panel nut |
+| switch "through the deck" (implied) | taped on its side to the deck (a printed bracket until 2026-11-07) | foam cannot take an M12 panel nut, and a taped switch lets the wires route short |
 
 ---
 
@@ -757,23 +770,23 @@ is then on its bottom edge, pointing straight down, and the jet goes
 through a port in the cradle's base that flares from the opening to the
 deck's 61 × 29 port, without turning.
 `blower_cradle` is a 3 mm base with 1.6 mm cheeks and end walls round the
-blower, 123 mm tall, 0.3 mm clear of it on every face (`BLW_CLR`, the
+blower, its top ~124 mm above the deck, 0.3 mm clear of it on every face (`BLW_CLR`, the
 thrust fan cradle's fit): the front cheek is a 7.8 mm plate (`BLW_IN_T`)
 carrying a Ø80 window of vertical 6.5 mm slots over the Ø76 inlet
 (centred on it, 5 mm off the housing's middle); the
 back cheek sits 0.3 mm off the label; the end walls have lightening windows with a 10 mm
 frame.  The base stands in a 1.5 mm deck pocket like the other parts and
 is held by **four M4 × 10** through ears on its front and back edges into
-Ø10 columns in the deck (7 mm of thread).  The blower is held by **three
-M4 × 50 with nuts**: in from the front through the window plate, the
-blower's own three Ø4.3 holes, the back
-cheek, and nut bosses on the outside of the back cheek with hex pockets
-the nuts drop into.  The wires leave through the open top.  The
-`assembly` BLOWER line checks all of this: the port and its guard, the
-cradle's pocket to the nozzle, bin and tray pockets (57.7 / 56.1 /
-29.1 mm), the screw lengths (base screws 7 mm into the deck, blower screws
-4 mm past their nuts), the window's clearance from the screws, and that no
-dovetail key lands in the pocket.
+Ø10 columns in the deck (7 mm of thread).  **Nothing goes through the
+blower** (since 2026-11-07, after the thrust fan slid into its cradle at
+the same 0.3 mm and sat without play): it slides straight down into the
+box and its weight holds it on a bed of foam strips (below).  Its own
+three Ø4.3 holes are not used.  The wires leave through the open top.
+The `assembly` BLOWER line checks all of this: the port and its guard,
+the cradle's pocket to the nozzle, bin and tray pockets (57.7 / 56.1 /
+29.1 mm), the base screws' length (7 mm into the deck), that the window
+covers the inlet at any foam height, and that no dovetail key lands in
+the pocket.
 
 **The air path.**  The outlet is not the whole face.  It is an opening
 60.0 ± 0.5 long and 26.7 wide in the bottom edge, starting 2 mm from the
@@ -796,9 +809,46 @@ flare 0.65 mm to match; left at 0 it is centred, and the worst lip is the
 drawn 0.8 mm inside the -A sheet's opening along its length and 1.45 mm
 across it (87 % of the opening), stopped inside it: a flat lip the jet hit
 head on, ~10 Pa with the jump back out into the deck's port.
-The flare is ~1 Pa.  A 3 mm foam ring (`BLW_GASKET`, squeezed to 1.5)
-between the blower and the cradle's base, hard against the port's edge,
-seals it.
+The flare is ~1 Pa.
+
+**The seal, with no screws.**  The blower sits on 3 mm closed-cell foam
+tape, 3 mm wide (`BLW_FOAM`), laid as four strips on the base's top face:
+one along the foot of each cheek, end to end (the base has 2.95 mm each
+side of the port there); one across the end the port runs to, trimmed to
+2 mm (2.3 mm between the port and the end wall); one across, hard against
+the port's other end.  Together they are a closed ring round the port,
+and they carry the blower's whole bottom edge, so it sits level: foam
+under the outlet end alone would let it tip.  ~730 mm² of foam carries it.
+
+| Load on the foam | N | Contact pressure on the foam | Against the air inside |
+|---|---|---|---|
+| Blower's weight (~295 g) | 2.89 down | | |
+| Floating, fresh pack: bag ~510 Pa on the ~1 850 mm² inside the strips + jet (13 L/s, 8.1 m/s) | 0.94 + 0.13 up | **~2.5 kPa** (1.8 N net) | **~5×** the 510 Pa |
+| Floating, tired pack: bag ~355 Pa + jet (9 L/s, 5.6 m/s) | 0.66 + 0.06 up | ~3.0 kPa (2.2 N net) | ~8× |
+| No skirt holes at all (the worst real case): ~800 Pa, no flow | 1.5 up | ~1.9 kPa (1.4 N net) | ~2.4× |
+| Outlet blocked solid: shut-off ~1 020–1 100 Pa | 1.9–2.0 up | ~1.2–1.4 kPa (0.9–1.0 N net) | ~1.1–1.3× |
+
+The outlet opens straight into the bag, so it sees the bag's pressure
+(§5.2), not the cushion's.  It never lifts, even at shut-off, and while
+floating the foam is pressed 5–8 times harder than the air pushes to get
+past it.  Squeezed by the weight alone, the foam
+goes down about a quarter, to `BLW_GASKET` = 2.25 mm; the window covers
+the inlet anywhere from 1.5 to 3 mm of foam (asserted), so the exact
+squeeze does not matter.  The base itself sits flat in its pocket and is
+screwed down, so that joint does not leak either.  If the foam were not
+touching at all, the only way out is the 0.3 mm gap between the blower and
+the box, to the end-wall windows and, the biggest path, round to the
+inlet window, where the blower draws it back in: ~0.5 L/s at ~430 Pa,
+about 5 % of the 9–13 L/s.  With the foam pressed it is nil.  Check it on the bench:
+power the blower in the cradle on the deck, skirt off, and feel round the
+foot of the box with a wet finger.  A draught means a strip has a gap at
+a corner: press the ends together or add a scrap.
+
+**Not too tight for the air either.**  Nothing that touches the air moved:
+the port, its flare, the guard plates and the inlet window are as above
+(~8 Pa for the whole path), and the window has 2 mm round the inlet
+(at least 1.25 at either end of the foam's range).  The box clears the blower's label side by 0.3 mm, and
+the blower draws only through the window on its inlet face.
 
 The port's guard is 1.2 mm plates, 6 mm deep, running across the craft
 (so only the centre seam crosses them) and 7 mm apart on the bed.  They
@@ -815,17 +865,16 @@ flow; 8 Pa costs ~4 Pa.  The guards are not what limits the cushion: the
 skirt holes and the pack's voltage are.  The port's dynamic head is dumped into the bag either way.
 
 Prints: the cradle prints as installed, base on the bed.  The cheeks and
-end walls rise straight off it; the nut bosses have flat
-tops and 45° points underneath; the window's slots stand up so each
+end walls rise straight off it; the window's slots stand up so each
 one's top is a 6.5 mm bridge (the cage's ring grid stood on edge would be
-~40 mm bridges); the hex pockets have a flat up (a 4 mm bridge).  Nothing
-needs support.  Each deck quarter is the plain 10.8 mm deck with the
-cradle's pocket, a 1.6 mm wall round the port from the bed to the skin,
-the guard plates on the bed, and a Ø10 column under each ear.
+~40 mm bridges).  Nothing needs support.  Each deck quarter is the plain 10.8 mm deck with the
+cradle's pocket, a 1.6 mm wall round the port from the lip bottom to the skin,
+the guard plates flush with the top face, and a Ø10 column under each ear.
+It prints top face down (§9), so the skin and the guard plates start on the bed.
 
 **Operating point:** solve the fan line against the skirt holes (Ø24 each)
 plus the nozzle's 22 mm card, Cd 0.62.  **The card is gone in the race
-build**: `tfan_cradle` seals the slot (§8.8), so read this table as the
+build**: with the thrust fan the deck has no slot (§8.8), so read this table as the
 floor; with the slot sealed and the welded packs the two-hole column is
 about **510 / 430 / 355 Pa** fresh / nominal / tired.  Computed on the old
 holder pack (13 / 12 /
@@ -855,7 +904,7 @@ columns are what the fan holds for a given hole count venting to free
 air; on the floor the cushion settles at the weight's ~240 Pa whatever
 the fan could hold, the bag sits above it by the drop across the holes
 (~400–550 Pa, §5.2), and what changes is how high it rides.  The battery draw is lower (2–3.4 A).  The
-cradle stands 123 mm above the deck, a little more than the ~113 mm to the
+cradle stands ~124 mm above the deck, a little more than the ~113 mm to the
 top of the RS-550 on its cage, with the blower's ~300 g centred over the
 cushion; rule 3a's box is 400 mm tall, so height is not a concern.
 
@@ -867,11 +916,11 @@ logic).  Do not tie blue to +12 V: the PWM input is not rated for it.
 **Fit (from Delta's BFB1212GH-A drawing, catalogue p. 138):** 120 ± 1
 square and 32 thick; the holes are Ø4.3 ± 0.2 on a 105 ± 0.3 square at
 the three corners away from the outlet, and are assumed to run through
-the full 32 mm (the M4 × 50 screws go through them).  Stand the blower on
+the full 32 mm (nothing goes through them now).  Stand the blower on
 its outlet edge with the label towards you: the outlet should be at the
 bottom **right** (`BLW_HAND = 1`; the drawing's view from the inlet side
 has it top left).  If yours is at the bottom left, set `BLW_HAND = -1`
-and the ports, bosses and window follow it.  Three numbers are scaled off
+and the ports and window follow it.  Three numbers are scaled off
 the drawing, not dimensioned on it: the outlet starts 2 mm from the corner
 (`BLW_OUT_END`), the inlet is Ø76 (`BLW_INLET_D`; Delta's older drawing
 says Ø74), and its centre is 5 mm off the housing's middle, away from the
@@ -894,7 +943,8 @@ outlet's far end.  Now both come from the -A drawing: the port is the
 61 × 29 at its bottom, the window Ø80 on the Ø76 inlet.
 The base, ears and deck pocket did not move, so printed bdeck quarters
 still take it (their 71 × 29 port is bigger all round the new 61 × 29
-one), and the M4 × 50s still come 4 mm past their nuts.
+one).  **Third change (2026-11-07):** no screws through the blower.  It
+slides into the same 0.3 mm box and sits on foam strips (the seal, above).
 
 Sources: DigiKey BFB1212GH-A listing; Delta BFB1212H manual (ManualsLib);
 the BFB1212GH-6A21R reseller listings (IndiaMART, Amazon); delta-fan.com.
@@ -919,16 +969,26 @@ walls' windows look at the fan's solid frame.
 **Layout** (knobs under `// --- thrust fan`): the fan stands on its edge
 over the nozzle slot, axis along Y, **inlet to the front**, blowing
 straight back.  The cradle's base is the nozzle's flange outline, so it
-**drops into the nozzle's own pocket**: no deck change.  A recess under
-the base clears the slot's lip and covers the slot (the bag no longer
-leaks there; the two skirt holes do all the lifting).  Outlet plate
-3 mm with four M4 nut bosses behind it; inlet plate 6 mm with the screw
-heads sunk into it under the speed cards' guide channel; 2 mm end walls
-with lightening windows.  Four **M4 × 50** go in from the front through
-the inlet plate and the fan's corner holes into the nuts.  The cradle is
-96.6 × 56.5 on the 128 × 64 pocket, the fan axis 47.9 mm and the cradle
-top 95.9 mm above the deck (the cage top is ~113: rule 3a's box is not
-touched), and the card guide clears the cage ring by 10.8 mm.
+**drops into the nozzle's own pocket**.  The deck no longer has the
+slot under it: with `THRUST = "fan"` the slot is not cut (`deck_slot()`),
+the pocket floor runs solid, and the cradle's base screws down with four
+**M4 × 10** through its end flanges into Ø10 deck columns, the way the
+blower cradle's ears do.  Before this the cradle was held by its weight
+alone (~3.1 N), and bag pressure pushed up on it through the slot
+(~430 Pa × 2 580 mm² ≈ 1.1 N); a knock lifted it and the slot then
+leaked.  The base is flat underneath and sits on the solid floor; the
+two skirt holes do all the lifting.  Outlet and inlet plates 3 mm, the
+speed cards' guide channel on the inlet plate, 2 mm end walls with
+lightening windows.  **Nothing goes through the fan** (since 2026-11-07:
+the fan slid into the printed cradle and sat without play): it slides
+straight down, 0.3 mm clear all round (`TF_CLR`).  Its thrust (~0.34 N)
+pushes it forward onto the inlet plate and its weight (~1.9 N) holds it
+down; the cradle itself is screwed down.  The inlet plate was 6 mm to
+sink the screw heads; at 3 mm its slots are half as deep, which can only
+help the inlet.  The cradle is 96.6 × 49.5 on the 128 × 64 pocket, the
+fan axis 47.9 mm and the cradle top 93.9 mm above the deck (the cage top
+is ~113: rule 3a's box is not touched), and the card guide clears the cage
+ring by 13.8 mm.
 
 **How much thrust:** the fan has its own pack (§8.5) and draws 1.2 A
 through ~0.3 Ω, so it sees a full **12 V**: the listing's free air is
@@ -1018,9 +1078,9 @@ took t₁; for run 2 take the card whose *chart* time is **TT × (TT ÷ t₁)**:
 ran 10 % slow, pick the card the chart says is 10 % faster.  Same start
 position both runs.
 
-**Mass and lift:** the fan is ~190 g (weigh it) and the cradle (79 g) plus a
-card (19 g) ~100 g, against the 65 g nozzle and its 5 g card, plus ~20 g of
-screws and nuts: about **+240 g on
+**Mass and lift:** the fan is ~190 g (weigh it) and the cradle (72 g) plus a
+card (19 g) ~91 g, against the 65 g nozzle and its 5 g card, plus ~6 g of
+base screws: about **+215 g on
 the craft**.  With the two 12 V packs (§8.5) the loaded craft is ~2.73 kg
 (§5.1), and lift pressure is weight over cushion area (§5.2), so the bag
 needs ~240–255 Pa.  **On the blower deck (§8.7) that is covered**: with
@@ -1049,11 +1109,11 @@ the pinout on your fan's label; Wathai's 4-pin header is the PC
 standard (black −, yellow or red +12, green tach, blue PWM) but colours
 vary.  Cut the header off and crimp the two power leads.
 
-**Fit risks (from the listing, not a drawing):** hole spacing 82.5
-(`TF_HOLE_P`), frame 92 × 38 (`TF_SIZE`, `TF_D`, with 0.3 mm a side of
-clearance), opening 86.  Measure yours before printing the cradle; a
-frame thicker than 38.6 will not go in.  The listing's eight holes are
-four through-holes, one each corner, seen from both faces.
+**Fit risks (from the listing, not a drawing):** frame 92 × 38
+(`TF_SIZE`, `TF_D`, with 0.3 mm a side of clearance), opening 86.  A
+frame bigger than 92.6 or thicker than 38.6 will not go in.  The user's
+fan slid in and sat without play (2026-11-07).  Nothing goes through its
+corner holes, so their spacing does not matter.
 
 Sources: the Amazon listing for the Wathai 9238 12 V PWM fan (specs
 above); fan-curve shape from comparable 92 × 38 server fans (Delta
@@ -1072,13 +1132,34 @@ screws: the quarters lock together with vertical dovetails.
 
 | Piece | Where | Print size (mm) | Sliced g |
 |---|---|---|---|
-| `deck_fit_test` | – | 200 × 115 × 61 | 37 |
-| `deck_fl` | front left | 170 × 172 × 61 | 76.4 |
-| `deck_fr` | front right | 170 × 165 × 61 | 78.6 |
-| `deck_bl` | back left | 170 × 165 × 61 | 76.7 |
-| `deck_br` | back right | 170 × 172 × 61 | 75.1 |
+| `deck_fit_test` | – | 200 × 99 × 61 | 38.1 |
+| `deck_fl` | front left | 170 × 172 × 61 | 76.8 |
+| `deck_fr` | front right | 170 × 165 × 61 | 79.0 |
+| `deck_bl` | back left | 170 × 165 × 61 | 80.1 |
+| `deck_br` | back right | 170 × 172 × 61 | 78.3 |
 
-Each quarter fits the P1S bed (256 × 256) and prints **top face up, as
+**The blower deck (`bdeck_*`, the race deck) prints top face DOWN**
+(`DECK_TOP_DOWN`, 2026-11-07): `deck_quarter()` turns it over about X, so
+the top face is on the bed and the skin is the print's first three
+layers, **solid, not bridged**: 0.20 bottom surface, 0.48 solid infill,
+0.76 top surface, each a full sheet (sliced G-code: no Bridge feature
+below z = 10).  Airtight by construction, and the top face comes out
+bed-flat.  Everything else rises from the skin: grid, seam and band ribs,
+the lip wall (its 45° chamfer and ridge print last, at the top: 0.4 mm
+steps, no support), the port wall, the screw columns (their 1 mm M4 pilot
+caps are the only bridges, at the top) and the dovetail blocks.  The
+port's guard plates moved to the **top** of the port (z −6 … 0 installed)
+so they start full width on the bed; their 0.4 chamfer is now on the
+downstream edge.  The half-ribs, side-band ties and rib feet only existed
+to carry a bridged skin and hold thin ribs to the bed, so the flipped
+quarters leave them off (`deck_grid_2d(down)`): 52.1–53.8 g and
+1 h 09 – 1 h 13 each instead of 58.9–60.6 g and 1 h 22 – 1 h 27.  Print
+height 10.84; nothing under 0.84 thick; `deck_fit_test` prints its keys
+and column coupon the same way (no riser), its duct seam halves top up.
+The prop deck below cannot flip: its duct rises 50 mm above the top
+face.
+
+The **prop deck** (`deck_*`, the backup): each quarter fits the P1S bed (256 × 256) and prints **top face up, as
 installed**: the skirt lip's ridge is the first layer (a built-in adhesion
 foot), the ribs run full depth to the bed, the quarter-duct rises 50 mm
 up, and the skin is **bridged** across the rib cells 10 mm above the bed.
@@ -1089,6 +1170,14 @@ would web the grid openings shut.  Nothing to snap out.
 
 ### 9.1 The sockets
 
+**Off since 2026-11-07 (`DECK_SOCKETS = false`, `DECK_MARKS = false`).**  The
+reprint starts from a smooth top skin: nothing is cut into it except the
+blower port and the cradles' M4 pilots, and the parts sit on the flat skin
+(`sock_d()` = 0, so the cradles' fan heights are 1.5 mm higher than with
+pockets).  Whatever locates the trays, bin and stand gets added on top of
+the skin instead.  What follows is the pocket design, kept because the code
+still builds it when the knob is true.
+
 The fan tube and fan guard no longer have pockets — they are part of the
 quarters (§1.1).  The remaining pockets are recesses in the top surface.
 The deck prints top face up, so every pocket floor is skin: **bridged**
@@ -1097,11 +1186,10 @@ the pocket walls and rims printed upward from it.
 
 | Part | Pocket | Notes |
 |---|---|---|
-| nozzle | its 128 × 64 flange outline, 1.5 deep, down to the slot; the flange (2.4 mm) sits 0.9 proud | a 1.35 mm **lip** stands round the slot, 0.3 inside the nozzle's own slot edge.  The deck slot is 96.7 × 26.7 mm (2 580 mm², still 1.5× the 46 mm exit); the speed cards are calibrated with it in place, so nothing changes |
+| nozzle / tfan_cradle | its 128 × 64 flange outline, 1.5 deep; the flange (2.4 mm) sits 0.9 proud | **Thrust fan** (`THRUST = "fan"`, the build): a solid floor and four Ø10 columns with M4 pilots under the cradle's end flanges.  **Nozzle** (`THRUST = "nozzle"`): the floor goes down to the slot, and a 1.35 mm **lip** stands round it, 0.3 inside the nozzle's own slot edge.  The deck slot is 96.7 × 26.7 mm (2 580 mm², still 1.5× the 46 mm exit); the speed cards are calibrated with it in place, so nothing changes |
 | nickel trays (2) | 53 × 91, 1.5 deep | six **pegs** (Ø 11.2, flush with the deck top) stand up through the trays' 12 mm floor holes |
 | coin bin | 53 × 55, 1.5 deep | |
 | stick stand | 46 × 32 plate + a 32 wide neck out through the front edge, 1.5 deep | the deck keeps a 4 × 7 mm **shoulder** each side of the neck: the stand's wide plate stops on it, so the stand cannot slide forward off the deck (it used to be held by glue alone) |
-| switch bracket | 34 × 33 with the panel's square corners, 1.5 deep | |
 
 - **Fit — the direction flipped.**  The pocket walls used to be first-layer
   features, squeezed tight by elephant's foot; now they are top-surface
@@ -1175,11 +1263,13 @@ front middle by design, reaches past the lip).  The deck loses ~4 % of
 its area at the corners.
 
 ```
-   deck edge, section            (printed as installed, the ridge is the
-   ─────────────┐  skin           FIRST layer: a built-in adhesion foot
-                │ 10 mm wall      all round the part.  The chamfer above
-     plastic ──►│                 it recedes inward at 45°: no overhang,
-     cord ────► ◯│                no support)
+   deck edge, section            (prop deck, printed as installed: the
+   ─────────────┐  skin           ridge is the FIRST layer, a built-in
+                │ 10 mm wall      adhesion foot all round the part, and
+     plastic ──►│                 the chamfer above it recedes inward at
+     cord ────► ◯│                45°.  Blower deck, top face down: the
+                                 chamfer widens out at 45° and the ridge
+                                 is the last 1.2 mm.  No support either way)
               ▄▄▄┘ ridge 1.6 out    ← plastic wraps under here
 ```
 
@@ -1218,31 +1308,52 @@ its area at the corners.
 ### 9.1a Thin-spot audit (0.20 first layer, then 0.28)
 
 The slicer prints a layer where the model is solid at the layer's middle,
-so a feature's real thickness is a whole number of layers.  With the deck
-printed as installed, the skin sits 10 mm up and every one of its layers
-is bridged; the thin features, checked on that grid:
+so a feature's real thickness is a whole number of layers.  This table is
+the **prop deck**, printed as installed: the skin sits 10 mm up and every
+one of its layers is bridged.  (The blower deck prints top face down:
+its skin and band are the first three layers, solid on the bed, the
+half-ribs, ties and rib feet are left off, and its thinnest feature is the
+0.84 skin; asserted ≥ 3 layers on the bed.)  The thin features, checked
+on that grid:
 
 | Feature | Model | Printed | Note |
 |---|---|---|---|
 | main skin | 0.84 | **3 layers** | all bridged across the rib cells; the first is a bridge layer with gaps, the next two close it.  Light-test every quarter |
-| edge band | 0.84 | 3 | a rib ring at mid-band (`DECK_BAND_RING`, 20 mm in) splits the 40 mm band into two ~19 mm bridges (thick bridges ON) |
-| under the battery-pack marks | 0.84 − 0.28 + a strip | 3 | the mark takes the top layer; a strip under each mark puts one back |
+| edge band | 0.84 | 3 | a rib ring at mid-band (`DECK_BAND_RING`, 20 mm in) splits the 40 mm band into two ~19 mm bridges across it (thick bridges ON); in the two side bands, ties along X (`DECK_BAND_TIES`) cut the bridges along it (below) |
+| under the marks | 0.84 − 0.28 + a strip | 3 | only with `DECK_MARKS` (off since 2026-11-07): the mark takes the top layer; a strip under each mark puts one back |
 | skirt lip wall | 1.35 wide | 3 lines | 10 mm tall; the 1.6 × 1.2 ridge is the first layer on the bed |
-| pocket floors (all) | 0.84 | **3** | same bridged skin |
-| duct wall | 2.4 | 5 lines | 3 wall loops: slices as solid perimeters, airtight by construction |
+| pocket floors (all) | 0.84 | **3** | only with `DECK_SOCKETS` (off since 2026-11-07); same bridged skin (`SOCK_FLOOR`, asserted ≥ 3 layers) |
+| duct wall | 2.4 | 6 lines | 3 wall loops each side: solid, airtight by construction |
 | guard grid rings | 1.6 wide × 3 thick, top edges chamfered 0.4 | 4 lines / 11 layers | the first layers, on the bed; spokes stay 2.4 |
 | guard half-bars at the seams | 1.2 per quarter | 3 lines | joined pairs make 2.4 bars; worst assembled opening 6.7 ≤ 7 mm (probe rule) |
-| rims, lips, slot lip | 2.34 tall; 2.4 / 1.35 wide | 9 | 5 / 3 lines wide |
-| tray pegs | Ø11.2 × 1.5 | 6 | on the top surface |
-| grid ribs | 0.9 wide × 10 tall | 2 lines | a 0.6 mm foot, 0.4 wider each side, anchors them to the bed |
-| half-ribs | 0.45 wide × 10 tall | **1 line** | along X through the middle of every cell, cutting the skin's worst bridge from ~46 to ~24 mm; same foot (1.25 wide).  Scaffolding for the skin, not structure: a sagged or broken one costs nothing once the skin is on |
-| seam ribs | 1.6 wide × 10 tall | 3 lines (arachne) | same foot |
+| rims, lips, slot lip | 2.34 tall; 2.4 / 1.35 wide | 9 | 5 / 3 lines wide; the slot lip only with the nozzle (`THRUST = "nozzle"`), the pocket rims only with `DECK_SOCKETS` |
+| tray pegs | Ø11.2 × 1.5 | 6 | only with `DECK_SOCKETS`; on the top surface |
+| grid ribs | 0.9 wide × 10 tall (on the grid, asserted) | 2 lines (classic: two 0.42 outer lines + gap fill) | a two-layer foot (`DECK_RIB_FOOT_H` = 0.48), drawn 0.4 wider each side, anchors them to the bed |
+| half-ribs | 0.45 wide × 10 tall | **1 line** | along X through the middle of every cell, cutting the skin's worst bridge from ~46 to ~24 mm; same foot (1.25 wide).  Needs `detect_thin_wall` (slice_all sets it for the decks): without it the classic generator prints a collapsed, over-extruded double loop.  Scaffolding for the skin, not structure: a sagged or broken one costs nothing once the skin is on |
+| side-band ties | 0.9 wide × 10 tall | 2 lines | in line with the X ribs and half-ribs (every 23.8 mm), lip wall to rim, only in the two side bands; same foot |
+| seam ribs | 1.6 wide × 10 tall | 4 lines (classic) | lip to lip, band included, so the seam skin's edge is never an overhang; same foot |
 | dovetail sockets | 1.8 mm walls round the tail | 4 lines | 10 × 10 blocks, bed up; the tail neck is 4 mm |
 | edge dovetail keys | 10 × 10 blocks | 4 lines round the socket | in the band, 9 mm in from the edge; band-skin deep |
 
 Nothing on the deck is thinner than three layers.  The only one-line
 walls are the half-ribs, which only have to hold the skin up while it
 bridges.
+
+**Bridge direction (2026-11-07 printability pass).**  The ribs only cut the
+spans if the bridge lines cross them.  Bambu's auto angle picks one
+direction for the whole skin layer, and on these quarters it ran the lines
+along the side bands: 100–154 mm free spans.  slice_all.ps1 now forces
+`bridge_angle = 90` for the decks (lines along Y), so over the grid a
+line runs from one X rib or half-rib to the next, and in the side bands
+from one tie to the next; the front and back bands span edge to ring
+across their width.  Checked in the G-code of all eight quarters
+(each bridge line at z 10.28 against the extrusion at z 10.00 under
+it, arcs included): the longest free span is **22.9 mm** on every
+quarter, none over 26 mm (deck_fit_test 21.6); the skin is bridge 10.28,
+solid 10.56, top 10.84 everywhere, and no quarter has an overhang wall.
+Masses changed by under 0.1 g.  The .scad asserts `DECK_SKIN`,
+`DECK_BAND_SKIN` and `SOCK_FLOOR` ≥ 3 × `LAYER_H` and `DECK_RIB_H` on the
+layer grid.
 
 ### 9.2 How it is built
 
@@ -1274,8 +1385,9 @@ bridges.
   round every edge of the rib zone, each rib on a 0.6 mm bed foot.  The
   grid now runs all the way in to the bore edge (r = 68), inside the duct
   wall, which itself runs down to the guard on the bed.  One-line
-  half-ribs along X split every cell (worst bridge ~24 mm).  No ribs
-  round the nozzle slot.
+  half-ribs along X split every cell (worst bridge ~24 mm).  The thrust
+  fan build has no slot (ribs run under its solid pocket floor); with
+  `THRUST = "nozzle"` the slot is cut and has no ribs round it.
 - **Deck joints — no screws.**  The first deck's seam screws sat under
   the deck between the ribs, where a driver could barely reach them, and
   the horizontal holes printed small.  They are gone.  Every joint is now
@@ -1315,16 +1427,19 @@ bridges.
 
 ### 9.3 Build order
 
-1. **Print `deck_fit_test`** (~1 h).  Press a tray and the nozzle into
-   their coupons, take the two duct-seam halves and
+1. **Print `deck_fit_test`** (~1 h).  Press a tray and the
+   `tfan_cradle` base (the nozzle's flange outline) into their coupons,
+   drive one M4 × 10 into the cradle coupon's screw column (it should
+   self-tap snug without splitting the column), take the two duct-seam halves and
    **lower one onto the other**: the dovetail should slide all the way
    down by hand with no wobble (too tight: `DT_CLR` **up** 0.05; wobbly:
    **down** 0.05).  Do the same with the outer key and back edge key pairs.  Try an M3 nut in the lug trap.  The pocket fits run **loose**, not tight:
    tune `SOCK_FIT` **down** until parts go in with a firm
    push and stay.  Reprint the coupons, not the quarters.
-2. **Print** the four quarters (top face up, no brim, no auto support —
-   both mandatory).  Nothing to snap out: the guard grid printed on the
-   bed.  Hold each quarter up to a bright light: no pinholes in the skin,
+2. **Print** the four quarters (no brim, no auto support — both
+   mandatory; the STLs are already the right way up: the blower deck top
+   face down, the prop deck top face up).  Nothing to snap out: the guard
+   grid or guard plates printed on the bed.  Hold each quarter up to a bright light: no pinholes in the skin,
    pocket floors included.
 3. **Dry-fit — no glue yet.**  On a flat table, top side up: hold
    front-left still and **lower front-right straight down** onto it until
@@ -1359,14 +1474,27 @@ bridges.
    outside the pad — hole centres ~10 cm from the bag's centre, evenly
    spaced, and never under the pad: **two ~Ø24 mm for the blower deck**
    (§8.7; open them toward Ø28 later if it drags), **six ~Ø25 mm for the
-   propeller deck**.  These holes are where
+   propeller deck**.  Mark them with `skirt_hole_template.pdf` (page 1
+   blower, page 2 propeller), printed at actual size: its centre is cut
+   out to the pad's size, so it drops round the pad and centres itself.
+   Cut each hole through a 4–5 cm patch of clear packing tape, the
+   workshop's own step: the tape stops a hole tearing into a rip.
+   (`node tools/skirt_template.js` rewrites the PDF from `WEAR_PAD_D`.)
+   These holes are where
    the cushion air escapes under the craft: **a bag with no holes inflates
    but lifts nothing** (§5.3), which is exactly what a first build that
    skips this step does.
-8. Flip it.  **Bead of glue in the nozzle pocket, press the nozzle in.**
-   Trays, bin, stand and bracket just press in; a dot of glue on each if
-   you want them permanent.  Motor into the cage, prop on, cage back on
-   its six lugs.
+8. Flip it.  **Drop `tfan_cradle` into the nozzle pocket, inlet (card
+   guide) to the front, and drive 4 × M4 × 10 through its end flanges
+   into the deck columns, snug, not tight.  No glue: it comes out for
+   service.**  On the blower deck, `blower_cradle` goes into its pocket
+   and takes its own 4 × M4 × 10 the same way.  Cradles first, then the
+   foam strips and the fans, which slide into their cradles with no screws
+   (§8.7, §8.8; the header's build orders).  Trays, bin and stand
+   just press in; a dot of glue on each if you want them
+   permanent.  Backup prop deck: motor into the cage, prop on, cage back
+   on its six lugs.  Only with `THRUST = "nozzle"`, which cuts the slot:
+   a bead of glue in the pocket and press the nozzle in.
 
 ### 9.4 Checks
 
@@ -1416,7 +1544,7 @@ the rejected ones.
 (3.96 A was a reseller figure) and weighs ~295 g (Delta's sheet for the
 VH/SH/EH/GH family; the 230 g some listings quote is the lower-power
 L/M/H/HH family's sheet, a different fan); `G_DECK` is 227 g from the sliced bdeck set
-(the prop deck is 309); the §8.7 table still carries the retired nozzle
+(the prop deck is 309; 232 / 314 since the slot was filled in); the §8.7 table still carries the retired nozzle
 card's leak, so the race build runs ~510 / 430 / 355 Pa, not
 370 / 315 / 250; the thrust fan's 1.0 N / 3.1 s was the fan without its
 window (0.34 N / 5.5 s open) and its table was at 2.2 kg (now 2.73);
@@ -1441,8 +1569,9 @@ header and knobs.  Rejected: the puff-bound rounding, the G_DECK key
 double-count and the six-hole sentence.
 
 **Slicer only, not applied:** both cradles at 2 walls instead of 3 save
-about 16 g and 14 min.  The fan screws clamp through the plates so it is
-safe, but 16 g is 0.6 % of the craft and not worth a reprint.
+about 16 g and 14 min.  It was safe while the fan screws clamped through
+the plates; since the fans slide in (2026-11-07) the walls carry them
+alone, and 16 g is 0.6 % of the craft: keep 3.
 
 **Rejected, and why:**
 

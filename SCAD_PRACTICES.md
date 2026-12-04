@@ -27,11 +27,12 @@ flag, because that flag is missing for some parts (`tray_bar`).
 | Clearance ≠ printer slop | BOSL2 separates `$slop` (printer error) from designed clearance | ✅ the per-side fit knobs are clearance; the printer's error is measured by the fit test |
 | Horizontal holes droop | Use teardrop holes, or oversize them | ✅ `M3_TAP_H`, teardrop roof on the switch panel hole and the nozzle exit |
 | `circle()` is an *inscribed* polygon, so holes come out small (polyholes) | Compensate with fewer, larger segments | ✅ not needed here: with `$fa=2 $fs=0.5` an M3 hole has 19–22 sides and loses only 0.04 mm across the flats, about a tenth of the 0.3–0.5 mm print error |
-| Overhangs ≤ 45°, chamfer downward faces | Design so no supports are needed | ✅ modeled breakaway supports on the deck, 45° roofs, chamfered wear pad |
+| Overhangs ≤ 45°, chamfer downward faces | Design so no supports are needed | ✅ no supports on any v2 part: 45° roofs and gables (nozzle exit, tfan_cradle end windows), chamfered wear pad; the deck skin bridges rib to rib with the bridge direction forced to 90 (worst span 22.9 mm, measured in the G-code). Only `deck_fit_test` keeps modeled breakaway risers |
 | Round inside corners | Sharp inside corners are stress risers; do it with `offset()` in 2D | ⚠️ partly: `offset()` is used 25×. Worth a look at the snap-arm roots (`aa4_mount`, `tray_bar`, `bin_lid` legs) before the next reprint |
-| Elephant's foot | Chamfer the first-layer edges, or use slicer compensation | ✅ slicer compensation (0.15) on the parts that need it |
+| Elephant's foot | Chamfer the first-layer edges, or use slicer compensation | ✅ slicer compensation at the profile default (0.15) on every part; the deck rib feet are drawn 0.4 wider each side for it |
 | Layer direction under load | Orient so flexing parts bend in-plane | ✅ `tray_bar` prints on its side for exactly this |
 | Minimum wall | ≥ 1.2 mm (3 lines) for a 0.4 nozzle | ✅ 2.4 mm duct wall, 3 walls everywhere |
+| Design to the layer grid | Heights that matter should be whole layers, or the slicer rounds them | ✅ `FIRST_LAYER_H` / `LAYER_H` knobs match slice_all; skins over bridges asserted ≥ 3 layers (airtight), rib height asserted on the grid |
 
 ## 2. Code structure
 

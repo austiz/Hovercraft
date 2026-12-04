@@ -31,9 +31,13 @@ $failed = @()
 function Invoke-Part([string] $part, [string] $outFile, [string[]] $extra = @()) {
     $wrap = Join-Path $root "_verify_$part.scad"     # MCP and include paths want it in the repo; _*.scad is gitignored
     "include <hovercraft_parts.scad>`nPART = `"$part`";" | Set-Content -Encoding ascii $wrap
+    Remove-Item $outFile -ErrorAction SilentlyContinue     # no stale echo file read back
     $log = & $exe -o $outFile @extra $wrap 2>&1 | Out-String
     $code = $LASTEXITCODE
     Remove-Item $wrap -ErrorAction SilentlyContinue
+    # An .echo export writes its WARNINGs into the file, not the console: an
+    # unknown module (a part whose module was deleted) only shows up there.
+    if ($outFile -like "*.echo" -and (Test-Path $outFile)) { $log += Get-Content $outFile -Raw }
     # -cmatch: the nightly's harmless "Fontconfig error" must not count as ERROR
     if ($code -ne 0 -or $log -cmatch "ERROR|WARNING|not.*manifold|Assertion") {
         Write-Warning "$part`n$log"; return $null

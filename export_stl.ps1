@@ -1,4 +1,5 @@
-# Exports every printable part in hovercraft_parts.scad to the stl\ folder.
+# Exports every printable part in hovercraft_parts.scad to the stl\ folder,
+# and the RS-550 backup build's parts to rs550\stl\ (archived there).
 # Run from this folder:   powershell -ExecutionPolicy Bypass -File export_stl.ps1
 
 $out = Join-Path $PSScriptRoot "stl"
@@ -20,19 +21,27 @@ New-Item -ItemType Directory -Force $out | Out-Null
 
 # fan_tube / fan_guard are foam-board-deck-only now: the printed deck
 # quarters have the duct and bottom guard built in.
-$parts = "fan_cage", "fan_cage_hs390", "nozzle",
+$parts = "nozzle",
          "plates", "plate_zero", "plate_test",
          "nickel_tray", "tray_bar", "coin_bin", "bin_lid",
-         "stick_stand", "switch_bracket", "templates", "wear_pad", "deck_fit_test",
-         "deck_fl", "deck_fr", "deck_bl", "deck_br",
-         "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_cradle",
-         "tfan_cradle", "tfan_cards", "tfan_zero"
+         "stick_stand", "templates", "wear_pad", "deck_fit_test",
+         "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_cradle", "blower_cradle_low",
+         "tfan_cradle", "tfan_cradle_low", "tfan120_cradle", "tfan120_cradle_low", "tfan120_adapter", "tfan_cards", "tfan_zero",
+         "fan_cage", "fan_cage_hs390",
+         "deck_fl", "deck_fr", "deck_bl", "deck_br"
+
+# the RS-550 + propeller backup build: these go to rs550\stl\, not stl\
+$rs550 = "fan_cage", "fan_cage_hs390",
+         "deck_fl", "deck_fr", "deck_bl", "deck_br"
+$out550 = Join-Path $PSScriptRoot "rs550\stl"
+New-Item -ItemType Directory -Force $out550 | Out-Null
 
 # Windows PowerShell mangles quotes inside native arguments, so instead of
 # -D PART="..." each part gets a one-line wrapper (the last assignment wins).
 $failed = @()
 foreach ($part in $parts) {
-    $file = Join-Path $out "$part.stl"
+    $dir = if ($rs550 -contains $part) { $out550 } else { $out }
+    $file = Join-Path $dir "$part.stl"
     $wrap = Join-Path $PSScriptRoot "_export_$part.scad"
     Write-Host "Rendering $part ..."
     "include <hovercraft_parts.scad>`nPART = `"$part`";" | Set-Content -Encoding ascii $wrap
@@ -58,11 +67,14 @@ foreach ($part in "nozzle", "plates", "plate_zero", "plate_test") {
     if ($bad) { Write-Warning "v1 $part`n$log"; $failed += "v1/$part" }
 }
 
-# the whole craft as one model, for looking at, not printing
-Write-Host "Rendering mockup_assembly (view only) ..."
-$wrap = Join-Path $PSScriptRoot "_export_mockup.scad"
-"include <hovercraft_parts.scad>`nPART = `"mockup`";" | Set-Content -Encoding ascii $wrap
-& $exe -o (Join-Path $out "mockup_assembly.stl") $wrap 2>&1 | Out-Null
-Remove-Item $wrap -ErrorAction SilentlyContinue
+# the whole craft as one model, for looking at, not printing: the race
+# build (blower) in stl\, the RS-550 backup in rs550\stl\
+foreach ($m in @(@($out, 'FAN_TYPE = "blower";'), @($out550, 'FAN_TYPE = "prop";'))) {
+    Write-Host "Rendering mockup_assembly into $($m[0]) (view only) ..."
+    $wrap = Join-Path $PSScriptRoot "_export_mockup.scad"
+    "include <hovercraft_parts.scad>`nPART = `"mockup`";`n$($m[1])" | Set-Content -Encoding ascii $wrap
+    & $exe -o (Join-Path $m[0] "mockup_assembly.stl") $wrap 2>&1 | Out-Null
+    Remove-Item $wrap -ErrorAction SilentlyContinue
+}
 
-Write-Host "Done. STLs are in $out  (print nickel_tray twice; mockup_assembly is view-only)"
+Write-Host "Done. STLs are in $out and $out550  (print nickel_tray twice; mockup_assembly is view-only)"
