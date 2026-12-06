@@ -249,19 +249,21 @@
                     through its counterbores into the deck's existing
                     columns, then the cradle on top with 4x M4 x 10 into
                     the plate.  8 screws in all.
-     "tfan_card"    one SWISS-CHEESE throttle card: it stands in the
-                    guide against tfan_guard's front plate, covers the
-                    whole inlet and has 90 round holes over the fan's
-                    blades, TF_CARD_D mm across.  Every card has the same
-                    holes in the same places (one in front of each cell
-                    of the guard's honeycomb); only their size changes.
-                    Smaller holes = less air = less thrust = slower.  Its
-                    number is the hole size in tenths of a millimetre
-                    (47 = 4.7 mm), big on the front face and small on top
-                    of the head.
-     "tfan_cards"   four of them (TF_CARD_SET: 34, 39, 47, 65).  Print
-                    these first: they span the band.
-     "tfan_cards_b" the four in between (TF_CARD_SET_B: 32, 36, 42, 54)
+     "tfan_card"    one SWISS-CHEESE throttle card (number TF_CARD_N): it
+                    stands in the guide against tfan_guard's front plate,
+                    covers the whole inlet and has 90 round holes over
+                    the fan's blades.  Every card has the same holes in
+                    the same places (one in front of each cell of the
+                    guard's honeycomb); only their size changes.  The
+                    cards are numbered 1 to 10: 1 has the smallest holes
+                    and is the slowest, 10 the biggest and the fastest,
+                    and each number up is the same step quicker (about
+                    1.3 s in the model, ~18 s down to ~6 s).  The number
+                    is big on the front face and small on top of the
+                    head.
+     "tfan_cards"   cards 1 to 4 on one plate
+     "tfan_cards_b" cards 5 to 8
+     "tfan_cards_c" cards 9 and 10
      "tfan_zero"    the card with no holes: shuts the inlet (drift test)
                     A rubber band holds the set in the impound box.
 
@@ -542,14 +544,17 @@
         12 V wire.  Yellow (tach) unused, tape it.
      4. Stand a card in the guide's corners, on the base, its big number
         facing the FRONT (the head hangs over the front).  "tfan_zero"
-        shuts the inlet for the drift test; the others let air in through
-        90 round holes, and a bigger number means bigger holes and a
-        faster run.  The fastest run of all is with NO card: the guard
-        stays on.  There is no magic number for a fan: time each card
-        on the track and write the chart on a laminated card that goes to
-        impound with the craft (rule 2a; ENGINEERING_CHECK section 8.8).
-        Change TF_CARD_SET to the hole sizes that give the times you want
-        and reprint.
+        shuts the inlet for the drift test; cards 1 to 10 let air in
+        through 90 round holes, and a bigger number means bigger holes
+        and a faster run, the same step for every number.  The fastest
+        run of all is with NO card: the guard stays on.  There is no
+        magic number for a fan: time the cards on the track and write the
+        chart on a laminated card that goes to impound with the craft
+        (rule 2a; ENGINEERING_CHECK section 8.8).  If the steps between
+        your times are not even, give the times to the model:
+            node tools/tfan_model.js --m 2.51 --fit 1:18.4,4:14.9,7:10.6,10:6.9
+        It prints a new TF_CARD_SET line that spaces the ten cards evenly
+        on YOUR craft: paste it in below, re-export and reprint.
 
    WHY THE MOTOR BOLTS STRAIGHT TO THE CAGE: an RS-550 shaft only sticks out
    7.5 to 12.5 mm.  Any plate between motor and cage lifts the propeller
@@ -1622,9 +1627,11 @@ TF_CARD_W   = TF_BIG ? 118 : 90;    // throttle cards: wider than the window (as
 // old shutter cards shut the inlet from one side: each blade went from
 // starved to fed once a turn).  The card lies on tfan_guard's front plate,
 // which is a honeycomb on the SAME lattice: every hole looks into its own
-// cell, so no bar of the guard ever covers part of a hole.  The number on a
-// card is its holes' diameter in TENTHS of a millimetre: no
-// decimal point to print (47 = 4.7 mm)
+// cell, so no bar of the guard ever covers part of a hole.  The cards are
+// NUMBERED 1 to 10 (the user's call, 2026-12-05: "even scaling 1 through
+// 10 to make timing and testing speed easy"): 1 is the slowest, 10 the
+// fastest, and the hole sizes are chosen so that every number up takes the
+// same time off the run
 TF_CH_MAX   = GRID_OPEN; // the biggest hole any card can have: the guard's
                       // cell is GRID_OPEN across its flats, and a bigger
                       // hole would only look at the cell's walls.  (A card
@@ -1640,23 +1647,35 @@ TF_CH_OVER  = 2;      // a biggest hole may run this far over the hub's edge
                       // model and nothing reached the 6 s target.  With
                       // the edge rows there are 90, and the fastest card
                       // makes ~6.1 s
-TF_CARD_D   = 4.7;    // for PART = "tfan_card": its holes' diameter, mm
-                      // (0 = no holes: the zero card)
-TF_CARD_SET   = [3.4, 3.9, 4.7, 6.5]; // "tfan_cards": print these FIRST, they
-                      // span the band.  Four cards fill the bed
-TF_CARD_SET_B = [3.2, 3.6, 4.2, 5.4]; // "tfan_cards_b": the four in between.
-                      // Together the eight are even ~1.8 s steps in the
-                      // model (tools/tfan_model.js: 12 V, own pack, 250 Pa
-                      // shut-off), ~19 s down to ~6 s timed from the race
-                      // start; with NO card (the guard alone) ~5.5 s.  The
-                      // fan's real pressure curve is unknown, so
-                      // CALIBRATE: time every card, then set the
-                      // diameters that give the times you want (0.1 mm
-                      // steps are meaningful) and reprint
+TF_CARD_SET = [3.28, 3.42, 3.58, 3.78, 4.01, 4.28, 4.62, 5.05, 5.64, 6.5];
+                      // the holes' diameter on cards 1, 2, ... 10, mm.
+                      // From tools/tfan_model.js --pick 10: even 1.3 s
+                      // steps in the model (12 V, own pack, 250 Pa
+                      // shut-off), 18.0 s for card 1 down to 6.1 s for
+                      // card 10, timed from the race start; with NO card
+                      // (the guard alone) ~5.5 s.  The steps in hole size
+                      // are NOT even: thrust goes with the open area and
+                      // the run time with 1 / its root, so the slow cards
+                      // differ by 0.15 mm and the fast ones by 0.9.  The
+                      // fan's real pressure curve is unknown, so after the
+                      // first track test run the model's --fit with the
+                      // times you measured: it prints this line again,
+                      // re-spaced for your craft.  tfan_model.js keeps a
+                      // copy (CARD_SET): change both
+TF_CARD_N   = 6;      // for PART = "tfan_card" and the assembly: which
+                      // card, 1 to len(TF_CARD_SET) (0 = the zero card)
+TF_CARD_PLATE = 4;    // cards on one plate: 2 x 2 fills the bed
+TF_CARD_COLS  = 2;    // ... and columns on it.  (10 and 5 lay the whole set
+                      // out for a picture: mockup/11_thrust_cards.png)
 TF_CARD_NUM = 13;     // the number on a card's face, letter height: it sits
                       // on the solid middle, over the fan's hub (asserted to
                       // fit), and faces the front with the card in
 TF_CARD_NUM_HEAD = 5; // ... and on top of the head, read from above
+TF_CARD_BAR_GAP = 0.12; // a 6 and a 9 get a bar under them: the head is read
+TF_CARD_BAR_T   = 0.16; // from either side of the craft, and each is the
+                      // other upside down.  The bar's gap below the digit
+                      // and its thickness, both x the letter height (0.8 mm
+                      // on the head: two lines)
 
 // ---------------------------------------------------------------- finger guards
 // The low cradles hold only the bottom third of each fan, so the blower's
@@ -2260,7 +2279,7 @@ function tf_ch_pts()   = [for (q = tf_ch_lattice(tf_ch_r1())) if (norm(q) >= tf_
 function tf_ch_count() = len(tf_ch_pts());
 function tf_ch_area(d) = tf_ch_count() * PI * d * d / 4;        // a card's holes, mm^2 (the edge rows count whole here; tfan_model.js counts what is over the annulus)
 function tf_annulus()  = PI / 4 * (TF_OPEN_D * TF_OPEN_D - TF_HUB_D * TF_HUB_D); // the blade annulus, mm^2
-function tf_card_label(d) = str(round(10 * d));                 // tenths of a millimetre
+function tf_card_d(n) = n == 0 ? 0 : TF_CARD_SET[n - 1];           // card n's hole diameter (card 0 has none)
 function tf_rail()     = (2 * tf_x_out() - (TF_CARD_W + 1)) / 2; // guide rails: the end walls' front ends
 // guide face to the cage ring, at x = 0, with the base on the slot's centre
 function tf_cage_gap0() = -(slot_centre()[1] + tf_y_gf()) - CAGE_OD / 2;
@@ -2476,7 +2495,8 @@ module tfan_body() {
 
 // a swiss-cheese throttle card: a plate that covers the whole inlet, with
 // the speed cards' T head on top and d mm holes over the blade annulus, on
-// the guard's honeycomb lattice (tf_ch_*: the same centres on every card).  d = 0 has no holes: it
+// the guard's honeycomb lattice (tf_ch_*: the same centres on every card).
+// n is the card's number and d = TF_CARD_SET[n - 1]; card 0 has no holes: it
 // shuts the inlet (the drift test).  Prints lying on its back, head sticking
 // up, no supports.
 // The NUMBER is on it twice, both the right way round on the print (the
@@ -2484,14 +2504,28 @@ module tfan_body() {
 // is UP on the bed, in the solid middle over the fan's hub (that face looks
 // forward with the card in); and small in the top of the head, read from
 // above with the head's overhang towards you
+// a card's number, centred on the origin, with the bar under a 6 or a 9
+function tf_num_bar(lab) = lab == "6" || lab == "9";
+function tf_num_bar_h(lab, size) = tf_num_bar(lab) ? (TF_CARD_BAR_GAP + TF_CARD_BAR_T) * size : 0;  // what the bar adds below
+module tf_card_num_2d(lab, size) {
+    up = tf_num_bar_h(lab, size) / 2;                    // digit and bar are centred together
+    translate([0, up]) text(lab, size = size, font = DECK_LABEL_FONT, halign = "center", valign = "center");
+    if (tf_num_bar(lab))
+        translate([-0.35 * size, up - size / 2 - tf_num_bar_h(lab, size)]) square([0.7 * size, TF_CARD_BAR_T * size]);
+}
 module tfan_card_holes_2d(d) {
     for (q = tf_ch_pts()) translate(q) circle(d = d);
 }
-module tfan_card(d = TF_CARD_D, label = undef) {
+module tfan_card(n = TF_CARD_N) {
+    assert(n == floor(n) && n >= 0 && n <= len(TF_CARD_SET), str("There is no card ", n, ": cards are 1 to ", len(TF_CARD_SET), ", or 0"));
+    assert(n < 2 || TF_CARD_SET[n - 1] > TF_CARD_SET[n - 2],
+           str("TF_CARD_SET: card ", n, "'s holes are not bigger than card ", n - 1, "'s (a bigger number has to be faster)"));
     L   = tf_card_len();
-    lab = is_undef(label) ? tf_card_label(d) : label;
+    d   = tf_card_d(n);
+    lab = str(n);
     hw  = TF_CARD_W + CARD_HEAD_W - CARD_W;              // the head overhangs as the speed cards' do
-    num_r = norm([len(lab) * TF_CARD_NUM * DECK_LABEL_ASPECT, TF_CARD_NUM]) / 2;   // the number's half diagonal, at most
+    num_r = norm([len(lab) * TF_CARD_NUM * DECK_LABEL_ASPECT, TF_CARD_NUM + tf_num_bar_h(lab, TF_CARD_NUM)]) / 2;   // the number's half diagonal, at most
+    assert(TF_CARD_NUM_HEAD + tf_num_bar_h(lab, TF_CARD_NUM_HEAD) + 1 <= CARD_HEAD_D, "the head's number (and its bar) does not fit on the head");
     assert(TF_CH_MAX <= GRID_OPEN, "TF_CH_MAX above GRID_OPEN: a card would no longer stop the 3/8 inch dowel");
     assert(d == 0 || (d >= TF_CH_MIN && d <= TF_CH_MAX),
            str("Card ", lab, ": ", d, " mm holes; they have to be ", TF_CH_MIN, " to ", TF_CH_MAX, " mm (or 0)"));
@@ -2515,22 +2549,26 @@ module tfan_card(d = TF_CARD_D, label = undef) {
                 tfan_card_holes_2d(d);
         // the number on the face (print: seen from above, so drawn as is)
         translate([TF_CARD_W / 2, tf_card_axis(), CARD_T - PLATE_TEXT_D]) linear_extrude(PLATE_TEXT_D + EPS)
-            text(lab, size = TF_CARD_NUM, font = DECK_LABEL_FONT, halign = "center", valign = "center");
+            tf_card_num_2d(lab, TF_CARD_NUM);
         // ... and in the top of the head.  That face looks along +y: seen
         // from outside, +x runs to the LEFT, so the text is mirrored in x to
         // read the right way round
         translate([TF_CARD_W / 2, L + CARD_HEAD_H + EPS, CARD_HEAD_D / 2])
             rotate([90, 0, 0]) linear_extrude(PLATE_TEXT_D + EPS) mirror([1, 0, 0])
-                text(lab, size = TF_CARD_NUM_HEAD, font = DECK_LABEL_FONT, halign = "center", valign = "center");
+                tf_card_num_2d(lab, TF_CARD_NUM_HEAD);
     }
 }
 
-// a plate of them: two columns, two rows (four fill the bed)
-module tfan_cards(set = TF_CARD_SET) {
+// a plate of them: two columns, two rows (four fill the bed).  Plate 0 is
+// cards 1 to 4, plate 1 cards 5 to 8, plate 2 the rest
+module tfan_cards(plate = 0) {
     hw = TF_CARD_W + CARD_HEAD_W - CARD_W;
-    assert(len(set) >= 1 && len(set) <= 4, "tfan_cards: one to four cards on a plate");
-    for (i = [0 : len(set) - 1])
-        translate([(i % 2) * (hw + 6), -floor(i / 2) * (tf_card_len() + CARD_HEAD_H + 6), 0]) tfan_card(set[i]);
+    n0 = plate * TF_CARD_PLATE + 1;
+    n1 = min(len(TF_CARD_SET), n0 + TF_CARD_PLATE - 1);
+    assert(n1 >= n0, str("tfan_cards: plate ", plate, " is empty (", len(TF_CARD_SET), " cards, ", TF_CARD_PLATE, " a plate)"));
+    assert(len(TF_CARD_SET) <= 3 * TF_CARD_PLATE, "TF_CARD_SET has more cards than the three plates (tfan_cards, _b, _c) hold");
+    for (n = [n0 : n1]) let (i = n - n0)
+        translate([(i % TF_CARD_COLS) * (hw + 6), -floor(i / TF_CARD_COLS) * (tf_card_len() + CARD_HEAD_H + 6), 0]) tfan_card(n);
 }
 
 
@@ -4502,9 +4540,9 @@ module assembly(skirt = true) {
              "; fan slides in, no screws; base screws at x ", tf_bolt_x(),
              " (the deck has columns at x ", tf_bolt_x_92(), " and ", tf_bolt_x_120(), ", y ", tf_centre_y(), " +/- ", TF_BOLT_Y, ")",
              ", ", TF_BASE_SCREW_L - TF_BASE, " mm into the deck; swiss-cheese cards: ", tf_ch_count(), " holes on the guard's honeycomb lattice (pitch ",
-             tf_ch_pitch(), ", centres r ", tf_ch_r0(), " to ", tf_ch_r1(), "), d ", TF_CARD_SET, " and ", TF_CARD_SET_B,
-             " mm = ", round(tf_ch_area(min(concat(TF_CARD_SET, TF_CARD_SET_B))) / 10) / 10, " to ",
-             round(tf_ch_area(max(concat(TF_CARD_SET, TF_CARD_SET_B))) / 10) / 10, " cm2 of holes in front of the ",
+             tf_ch_pitch(), ", centres r ", tf_ch_r0(), " to ", tf_ch_r1(), "), cards 1 to ", len(TF_CARD_SET), " d ", TF_CARD_SET,
+             " mm = ", round(tf_ch_area(min(TF_CARD_SET)) / 10) / 10, " to ",
+             round(tf_ch_area(max(TF_CARD_SET)) / 10) / 10, " cm2 of holes in front of the ",
              round(tf_annulus() / 10) / 10, " cm2 blade annulus"));
 
     // ---- battery packs: two 12 V bricks taped down, clear of the fan's
@@ -4673,7 +4711,7 @@ module assembly(skirt = true) {
     }
 
     // over the slot, blowing backwards: the thrust fan in its cradle with
-    // the TF_CARD_D card in, or the nozzle with a "12" in it
+    // card TF_CARD_N in, or the nozzle with a "12" in it
     if (THRUST == "fan") {
         color("Chocolate") translate([0, tf_centre_y(), sock_d() - drop]) tfan_cradle_installed(CRADLE_LOW);
         if (CRADLE_LOW) color("Orange") translate([0, tf_centre_y(), sock_d() - drop]) tfan_guard_installed();
@@ -4681,7 +4719,7 @@ module assembly(skirt = true) {
         color("Gold")
             translate([TF_CARD_W / 2, tf_centre_y() + tf_y_if() + CARD_CLEAR / 2,
                        (CRADLE_LOW ? tf_zb() : tf_zt() - tf_card_len()) + sock_d() - drop])
-                rotate([0, 0, 180]) rotate([90, 0, 0]) tfan_card(TF_CARD_D);   // its bed face to the fan, head forward
+                rotate([0, 0, 180]) rotate([90, 0, 0]) tfan_card(TF_CARD_N);   // its bed face to the fan, head forward
     } else {
         color("Chocolate")
             translate([0, -DECK_Y / 2 + SLOT_BACK, -drop]) nozzle();
@@ -4779,10 +4817,11 @@ else if (PART == "tfan120_cradle") tfan_cradle();        // the same two for the
 else if (PART == "tfan120_cradle_low") tfan_cradle(low = true);
 else if (PART == "tfan120_adapter") tfan120_adapter();
 else if (PART == "tfan_cradle") tfan_cradle();           // thrust fan instead of the nozzle
-else if (PART == "tfan_card")   tfan_card(TF_CARD_D);
-else if (PART == "tfan_cards")  tfan_cards();
-else if (PART == "tfan_cards_b") tfan_cards(TF_CARD_SET_B);
-else if (PART == "tfan_zero")   tfan_card(0, "0");
+else if (PART == "tfan_card")   tfan_card(TF_CARD_N);
+else if (PART == "tfan_cards")  tfan_cards(0);
+else if (PART == "tfan_cards_b") tfan_cards(1);
+else if (PART == "tfan_cards_c") tfan_cards(2);
+else if (PART == "tfan_zero")   tfan_card(0);
 else if (PART == "templates")   templates();
 else if (PART == "wear_pad")    wear_pad();
 else if (PART == "skirt_posts") skirt_posts();          // the tied centre: four posts,

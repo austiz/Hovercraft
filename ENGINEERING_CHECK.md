@@ -105,7 +105,7 @@ correct the `G_*` knobs.
 | Skirt (3 mil sheet, taped on) | 21 | `G_SKIRT`, estimate: 70 g/m² film, ~16 g for the cut sheet, + ~5 g of lip tape; its pad is the next row (the backup's taped pad is 9 g) |
 | Tied skirt centre: `skirt_pad` + its screws | 19 | `G_SKPAD`: pad 13 sliced, 4 × M4 × 10 ~6 (2026-12-05; the pillars are in the deck's figure) |
 | Lift fan: blower + cradle + guard + base screws + foam | 366 | blower 295.0 (Delta's sheet, §8.7), `blower_cradle_low` 44 and `blower_guard` 20 sliced (the archived tall cradle, guard built in, was 98), 4 × M4 × 10 ~6, foam strips ~1.  No screws through the blower |
-| Thrust fan, cradle, guard, card, base screws | 229 | 92 fan 140 (Wathai's listings: 136 g US, 140 g UK; it was guessed at 190), `tfan_cradle_low` 41 and `tfan_guard` 20 sliced (the archived tall cradle 72), a swiss-cheese card ~22 (20–22 sliced), 4 × M4 × 10 ~6 (§8.8).  The 120 fan instead: 390 + 54 + 33, so +276 |
+| Thrust fan, cradle, guard, card, base screws | 229 | 92 fan 140 (Wathai's listings: 136 g US, 140 g UK; it was guessed at 190), `tfan_cradle_low` 41 and `tfan_guard` 20 sliced (the archived tall cradle 72), a swiss-cheese card ~22 (18–23 sliced: card 10 to card 1), 4 × M4 × 10 ~6 (§8.8).  The 120 fan instead: 390 + 54 + 33, so +276 |
 | Two 12 V 2000 mAh NiMH packs | 510 | Tenergy 11606, "approx. 255 g" each on Tenergy's page (§8.5) |
 | Two switches, wire, connectors | 40 | `G_SWITCH` 20 a side: switch with its leads ~12 (4.2 oz per 10), Nilight connector pair 4.5 (45.3 g per 10), ~3.5 of wire and tape |
 | Other printed parts on the craft | 83 | sliced: two trays 47 + bars 5, bin + lid 19, stand 12 (no switch brackets) |
@@ -898,14 +898,21 @@ wholly inside the annulus, 60 of them, topped out at ~7.8 s and nothing
 reached a 6 s target.  The card stands on the cradle's base in the corner
 guides, against the guard's front plate.
 
-**The number on a card is its hole size in tenths of a millimetre**
-(47 = 4.7 mm): big on the face, over the solid middle in front of the
-hub, where it faces the front of the craft, and small on top of the
-head.  Both read the right way round on the print (the head's did not on
-the shutter cards: it was drawn un-mirrored on a face seen from behind.
-The assembly preview had hidden that by mirroring the whole card).  From
-the front of the craft the head's number is upside down, not mirrored:
-read it from behind the fan.
+**The cards are numbered 1 to 10** (the user's call, 2026-12-05: "even
+scaling 1 through 10 to make timing and testing speed easy").  Card 1 has
+the smallest holes and is the slowest, card 10 the biggest and the
+fastest, and the hole sizes (`TF_CARD_SET`) are chosen so that **every
+number up takes the same time off the run**: ~1.3 s a card in the model,
+18 s for card 1 down to ~6 s for card 10.  A target time then reads
+straight off the chart, and half-way between two cards' times means the
+target is half-way between them.  The number is big on the face, over
+the solid middle in front of the hub, where it faces the front of the
+craft, and small on top of the head.  Both read the right way round on
+the print (the head's did not on the shutter cards: it was drawn
+un-mirrored on a face seen from behind, and the assembly preview had
+hidden that by mirroring the whole card).  The 6 and the 9 have a bar
+under them, because the head is read from either side of the craft and
+each is the other upside down.
 
 **The model** (`node tools/tfan_model.js`): the fan as a straight line
 from its shut-off pressure to free air, the card's holes as one orifice
@@ -919,26 +926,41 @@ at 12 V, 150–300 at 10.4.  Timed runs, 12 V:
 
 | Card | holes (mm) | open cm² | t at 150 Pa | **t at 250 Pa** | t at 400 Pa | plate |
 |---|---|---|---|---|---|---|
-| 32 | 3.2 | 7.2 | 23.8 s | **18.8 s** | 15.2 s | `tfan_cards_b` |
-| 34 | 3.4 | 8.1 | 21.3 | **16.9** | 13.7 | `tfan_cards` |
-| 36 | 3.6 | 9.1 | 19.2 | **15.2** | 12.4 | `tfan_cards_b` |
-| 39 | 3.9 | 10.6 | 16.7 | **13.3** | 10.8 | `tfan_cards` |
-| 42 | 4.2 | 12.2 | 14.7 | **11.7** | 9.6 | `tfan_cards_b` |
-| 47 | 4.7 | 15.2 | 12.1 | **9.8** | 8.1 | `tfan_cards` |
-| 54 | 5.4 | 19.8 | 9.7 | **7.9** | 6.6 | `tfan_cards_b` |
-| 65 | 6.5 | 28.1 | 7.3 | **6.1** | 5.2 | `tfan_cards` |
+| 1 | 3.28 | 7.6 | 22.8 s | **18.0 s** | 14.5 s | `tfan_cards` |
+| 2 | 3.42 | 8.2 | 21.1 | **16.7** | 13.5 | `tfan_cards` |
+| 3 | 3.58 | 9.0 | 19.4 | **15.4** | 12.5 | `tfan_cards` |
+| 4 | 3.78 | 10.0 | 17.6 | **14.0** | 11.4 | `tfan_cards` |
+| 5 | 4.01 | 11.2 | 15.9 | **12.7** | 10.4 | `tfan_cards_b` |
+| 6 | 4.28 | 12.7 | 14.2 | **11.4** | 9.3 | `tfan_cards_b` |
+| 7 | 4.62 | 14.7 | 12.5 | **10.1** | 8.3 | `tfan_cards_b` |
+| 8 | 5.05 | 17.4 | 10.8 | **8.7** | 7.3 | `tfan_cards_b` |
+| 9 | 5.64 | 21.5 | 9.1 | **7.4** | 6.2 | `tfan_cards_c` |
+| 10 | 6.50 | 28.1 | 7.3 | **6.1** | 5.2 | `tfan_cards_c` |
 | no card (the guard alone) | | 32.4 | 6.6 | **5.5** | 4.8 | |
 
-Three things fall out of it.  First, the eight sizes are **even steps of
-~1.8 s** at 250 Pa (`--pick 8` chose them), ~19 s down to ~6 s, so the
-6–18 s band is covered whatever the real curve is: a weak fan (150 Pa)
-loses the fast end below ~7 s to the guard, a strong one (400 Pa) wants
-a card smaller than 32 for the slowest targets (`TF_CH_MIN` allows down
-to 20).  `tfan_cards` is every second size and is printed first;
-`tfan_cards_b` fills the gaps once the first four have been timed.
+Three things fall out of it.  First, the ten sizes are **even steps of
+1.3 s** at 250 Pa (`--pick 10 --slow 18` chose them), and the steps stay
+even if the fan is weaker or stronger than that: 1.7 s a card at 150 Pa,
+1.0 s at 400.  What moves is where the ladder starts and ends: a weak fan
+(150 Pa) runs 23 s down to 7.3 s and leaves the fastest targets to the
+guard alone, a strong one (400 Pa) 14.5 s down to 5.2 s and has no card
+for the slowest targets.  The steps in hole size are not even: the slow
+cards differ by 0.15 mm, the fast ones by 0.9.
+**Re-spacing from track times:** time at least a slow, a middle and a
+fast card (and no card), then
+`node tools/tfan_model.js --m 2.51 --fit 1:18.4,4:14.9,7:10.6,10:6.9,none:6.0`
+(card:seconds).  It fits the fan's shut-off pressure and how much smaller
+than drawn the holes printed to those times, shows what each of the ten
+cards should then do, and prints a new `TF_CARD_SET` line with even
+steps from 18 s down to 6 s (or to what the biggest hole can do; `--slow`
+and `--fast` change the ends).  Paste the line into the .scad, re-export
+the three plates and reprint.  Tried on made-up times from a 180 Pa fan
+with holes 0.15 mm small, it found 180 Pa and 0.14 mm.
 Second, the
+sensitivitySecond, the
 sensitivity is about **t ∝ 1/d^1.6**, so 0.1 mm of hole moves a 12 s run
-by ~0.45 s, and printed holes come out 0.1–0.3 mm small: the times will
+by ~0.45 s (and an 18 s run by ~0.9 s), and printed holes come out
+0.1–0.3 mm small: the times will
 be slower than the table, every card must be printed with the same
 settings, and the calibration below is
 not optional.  Third, **there is no magic number for a fan**: the nozzle's
@@ -951,7 +973,7 @@ with the competition load and fresh cells, from the race start position
 
 What the model leaves out: the guard's cell walls behind a card (a hole
 of 6.5 mm exactly fills its cell, and the card has ±0.25 mm of side play
-in its guides, so the 65 card can lose a sliver of each hole), the loss
+in its guides, so card 10 can lose a sliver of each hole), the loss
 where the edge rows' air turns in behind the hub and the rim, and any
 leak round the card.  All of it is in the track times.
 
@@ -965,15 +987,16 @@ leak round the card.  All of it is in the track times.
    not creep.  If it does, check the centre of mass first (§5.5), then that the
    cradle's base sits flat on the skin with its four screws snug and the
    card lies flat on the guard.
-3. Each card in `TF_CARD_SET`, and no card, twice, full load, fresh
-   cells, from the
+3. Cards 1, 4, 7 and 10 and no card first (then all ten), twice each,
+   full load, fresh cells, from the
    race start position (§5.5: ruler from the start line to the dowel,
-   2.5 cm): record t.  Plot t against the hole size (log-log is close to
-   a straight line).  Fresh and tired cells differ, so note the pack
-   voltage too.
-4. Read the hole size for each target time you want off the plot, set
-   `TF_CARD_SET` and `TF_CARD_SET_B` to those sizes (0.1 mm steps are
-   meaningful; the card's number follows), reprint, and run them again.  Write the result on a card,
+   2.5 cm): record t.  Plot t against the card's number: the aim is a
+   straight line from ~18 s at card 1 to ~6 s at card 10.  Fresh and
+   tired cells differ, so note the pack voltage too.
+4. If the line is bent, or its ends are not where you want them, give the
+   times to `tfan_model.js --fit` (above), paste the `TF_CARD_SET` line
+   it prints into the .scad, re-export and reprint the three plates, and
+   run them again.  Write the result on a card,
    laminate it and put it in the impound box: rule 2a, the chart must be
    impounded to be used.  The nozzle's magic-number chart is retired.
 
@@ -1001,7 +1024,7 @@ pack**, its own supply (§8.5): the fan runs at a full 12 V whatever the
 lift motor does to the other pack, and `tools/tfan_model.js` defaults to
 `--v 12` (use `--v 10.4` only if the two are ever put on one pack).  At
 12 V every card runs ~14 % faster than it would at the lift pack's
-~10.4 V (time ∝ 1/V): the 42 card models 11.7 s, not 13.5.
+~10.4 V (time ∝ 1/V): card 6 models 11.4 s, not 13.2.
 `TF_CARD_SET` stays a bracket until timed.  Yellow (tach) and blue
 (PWM) stay open: tape their ends.  Check
 the pinout on your fan's label; Wathai's 4-pin header is the PC
@@ -1414,6 +1437,6 @@ alone, and 16 g is 0.6 % of the craft: keep 3.
   bin, 10 from each slot (§6 step 3); never tape them (rule 4g).
 
 **Closed 2026-12-05:** the shutter set topped out at 50 mm, ~7.3 s
-timed, and TT 6 had no card.  The swiss-cheese sets run from ~19 s to
-~6.1 s in the model and no card gives ~5.5 s (§8.8).  **Still open:** all
+timed, and TT 6 had no card.  The ten swiss-cheese cards run from 18 s to
+~6.1 s in the model, in even steps, and no card gives ~5.5 s (§8.8).  **Still open:** all
 of that is the model; nothing is printed or timed.

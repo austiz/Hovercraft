@@ -24,7 +24,7 @@ Retired parts are in `archive/` (below).
 | `stl/` | committed exports of the race build. **Regenerate after any geometry change** (`export_stl.ps1`) |
 | `archive/stl/` | retired parts (2026-12-05), `$archived` in `export_stl.ps1`: the tall guarded cradles (`blower_cradle`, `tfan_cradle`, `tfan120_cradle`), the nozzle and its cards (`nozzle`, `plates`, `plate_zero`, `plate_test`; the v1 set in `archive/stl/v1/`), `tfan120_adapter`, `templates` and the prop deck's `deck_fit_test`. Still in the .scad, exported, sliced and verified; don't print them for the race build |
 | `rs550/` | the archived RS-550 + propeller backup build: `rs550/stl/` (`deck_*`, `fan_duct`, `fan_cage`, `fan_cage_hs390`, its own `mockup_assembly.stl`), `rs550/mockup/` (its pictures) and the motor's listing photo. Still exported, sliced and verified like the rest; the code stays in the one .scad |
-| `mockup/` | pictures of the race build (blower lift, thrust fan), from `tools/render_mockup.ps1`; `09_deck_marks.png` is the bare deck from above with its engraved outlines and labels painted black, `10_thrust_inlet.png` the thrust fan's inlet with a card on the guard, `11_thrust_cards.png` the `tfan_cards` plate as printed |
+| `mockup/` | pictures of the race build (blower lift, thrust fan), from `tools/render_mockup.ps1`; `09_deck_marks.png` is the bare deck from above with its engraved outlines and labels painted black, `10_thrust_inlet.png` the thrust fan's inlet with a card on the guard, `11_thrust_cards.png` the ten throttle cards side by side |
 | `PRINT_SETTINGS.md` | per-part slicing table (walls, infill, brim, supports, g, time) |
 | `ENGINEERING_CHECK.md` | the race build's (blower) math and slicer behaviour, plus what both builds share: rules, mass, start line, batteries, skirt lip (~1,150 lines: grep it, don't read the whole thing). Section numbers are kept from before the split; a moved section leaves a one-line pointer. §10 is the 2026-11-07 buffer review: what was kept, what was rejected and why, so don't re-derive those |
 | `rs550/ENGINEERING_CHECK.md` | the RS-550 + propeller backup's engineering check: fan stack, motor comparison and test day, HS390, the prop deck's print and thin-spot audit, its six-hole skirt. Same section numbers |
@@ -40,7 +40,7 @@ Retired parts are in `archive/` (below).
 | `tools/verify.ps1` | one-command verify: part lists, `assembly` rules for five builds (race, RS-550 backup, legacy duct, and both with `TFAN = 120`), every part's asserts; `-Stl a,b` / `-Stl all` adds mesh checks (calls `check_parts.js`, `mesh_check.js`) |
 | `tools/render_mockup.ps1` | re-renders the pictures: `mockup/` 01–11 the race build (`FAN_TYPE = "blower"`: isos, top, side, blower, thrust fan, underside, pack + switch, deck marks, thrust inlet, card plate), `rs550/mockup/` 01–07 the RS-550 backup (`FAN_TYPE = "prop"`: isos, top, side, fan, underside, deck marks). `-Only 01_iso_front,06_thrust_fan_closeup` for some (matching names in both folders). Re-run after a change you want to show |
 | `tools/motor_model.js` | `node tools/motor_model.js [--rpm N]`: fan motor / lift model |
-| `tools/tfan_model.js` | `node tools/tfan_model.js [--v 10.4] [--pmax 250] [--pick 8]`: thrust-fan throttle model, swiss-cheese card hole size → run time (`--pick n` gives n hole sizes with even time steps; `--shutter` the old shutter cards). Its lattice and card sets are copies of the .scad's `TF_CH_*` / `TF_CARD_SET*`: change both |
+| `tools/tfan_model.js` | `node tools/tfan_model.js [--v 10.4] [--pmax 250] [--pick 10] [--fit 1:18.4,4:14.9,10:6.9]`: thrust-fan throttle model, swiss-cheese card hole size → run time. `--pick n [--slow 18] [--fast 6]` prints a `TF_CARD_SET` line of n hole sizes with even time steps; `--fit card:seconds,...` (`none` = no card) fits the fan's shut-off pressure and the holes' print shrink to measured track times and prints the re-spaced `TF_CARD_SET`; `--shutter` is the old shutter cards. Its lattice and `CARD_SET` are copies of the .scad's `TF_CH_*` / `TF_CARD_SET`: change both |
 | `tools/skirt_template.js` | `node tools/skirt_template.js`: writes `skirt_hole_template.pdf`, the actual-size paper template for the skirt holes (page 1 the superseded 2-hole blower skirt, page 2 propeller), its centre cut-out from `WEAR_PAD_D`. Re-run if the pad or the holes change |
 | `tools/skirt_cut_template.js` | `node tools/skirt_cut_template.js --config <json> [--out <pdf>]`: the full-size cut template (outline, ridge line, deck edge, holes, tiles with crosshairs, steps and checks). Race build: `--config skirt_cfd/template_tied_blower.json` (`pad_fix: "screws"` draws the pad's screw points from `skp_nodes()` and checks the holes against `SK_HOLE_*`); backup: `--config rs550/skirt_template_rs550.json --out rs550/skirt_cut_template.pdf`. Reads the deck from the .scad and asserts the layout; `skirt_cfd/template_config.example.json` lists the keys. Re-run both if the deck edge, lip or holes change |
 | `tools/skirt_layout.py` | `python tools/skirt_layout.py` (needs matplotlib): writes `skirt_layout.png`, the one-page picture of the race build's tied-centre skirt (sheet cut, `skirt_pad` and its four screws, the six holes, a floating section, the simulated figures at 9.9 / 11 / 12.2 V, build steps). Not actual size; sizes come from the .scad and `skirt_cfd/template_tied_blower.json` (asserted equal), the floating figures and film shape from `skirt_cfd/tied_opt/results`. Re-run if the deck edge, lip, pad, pillars or holes change, or the sweep is re-run |
@@ -93,8 +93,8 @@ The nightly's `Fontconfig error` line is harmless.
   slides in, no screws through it, and its weight seals it on foam strips. These PART names set
   `BLOWER`, and so does `FAN_TYPE = "blower"` (the default) for every shared part; the `PROP_PARTS`
   list stays prop whatever `FAN_TYPE` says)
-- `tfan_cradle_low` (92 mm) `tfan120_cradle_low` (120 mm) `tfan_card` (`TF_CARD_D`) `tfan_cards`
-  (`TF_CARD_SET`) `tfan_cards_b` (`TF_CARD_SET_B`) `tfan_zero` (thrust fan **instead of the
+- `tfan_cradle_low` (92 mm) `tfan120_cradle_low` (120 mm) `tfan_card` (`TF_CARD_N`) `tfan_cards`
+  (cards 1–4) `tfan_cards_b` (5–8) `tfan_cards_c` (9, 10) `tfan_zero` (thrust fan **instead of the
   nozzle**: a Wathai 92 × 38 or 12038
   case fan on edge in a cradle that sits flat on the skin and screws down with 4 × M4 × 10 (the
   fan slides in, no screws through it), bottom third held (`TF_LOW_H`), throttled by a
@@ -102,12 +102,16 @@ The nightly's `Fontconfig error` line is harmless.
   cards are gone). Every card covers the whole inlet and has the same 90 round holes over the
   blade annulus (`tf_ch_pts()`, a honeycomb lattice of pitch `TF_CH_MAX + TF_CH_WEB` centred on
   the fan's axis, `TF_CH_OVER` past the hub and the rim); only the hole diameter changes
-  (`TF_CH_MIN` 2 to `TF_CH_MAX` 6.5 = `GRID_OPEN`), and bigger holes are faster. A card's number
-  is its hole size in tenths of a millimetre (47 = 4.7 mm), engraved on the face (it faces the
+  (`TF_CH_MIN` 2 to `TF_CH_MAX` 6.5 = `GRID_OPEN`), and bigger holes are faster. **The cards are numbered 1 to 10** (the user's call, 2026-12-05:
+  "even scaling 1 through 10 to make timing and testing speed easy"; don't go back to hole-size
+  numbers): card n has `TF_CARD_SET[n - 1]` mm holes, 1 the slowest, 10 the fastest, and the
+  sizes are chosen so each number up takes the same time off the run (1.3 s a card in the model,
+  18 s down to ~6 s; ~5.5 s with no card). The number is engraved on the face (it faces the
   front) and on top of the head; the head's text is mirrored in the model on purpose, so it
-  reads the right way round on the print. `tfan_cards` (34, 39, 47, 65) is printed first,
-  `tfan_cards_b` (32, 36, 42, 54) fills in: ~19 s down to ~6 s in the model, ~5.5 s with no
-  card. Model only: the fan's pressure curve is unknown, so the track sets the final sizes.
+  reads the right way round on the print, and the 6 and the 9 carry a bar underneath. Model
+  only: the fan's pressure curve is unknown. When track times come in, run
+  `tfan_model.js --fit` with them and paste the `TF_CARD_SET` line it prints (asserted
+  strictly increasing), then re-export the three plates.
   The back quarters have columns for **both** fans
   (`tf_deck_bolts()`). `TFAN = 120` sizes `tfan_card`, the guard and `assembly` (its layout is
   under Balance below). The cradles sit `TF_FWD` (15 mm) forward of the old slot centre

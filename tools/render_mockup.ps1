@@ -37,9 +37,9 @@ $views = @(
     @($race, "08_pack_switch",        "assembly", "340,10,210,110,-100,20",          "1600,1200", "p", $B),
     # the bare deck from above with its engraved marks and labels painted black (DECK_MARK_SHOW)
     @($race, "09_deck_marks",         "bdeck",    "0,0,900,0,0,0",                   "1800,1700", "o", $B + "`nDECK_MARK_SHOW = true;"),
-    # the thrust fan's inlet side (tfan_guard's honeycomb with the TF_CARD_D card on it), and the card plate as printed
+    # the thrust fan's inlet side (tfan_guard's honeycomb with card TF_CARD_N on it), and all ten cards side by side (they print on three plates)
     @($race, "10_thrust_inlet",       "assembly", "300,150,260,0,-95,45",            "1600,1200", "p", $B),
-    @($race, "11_thrust_cards",       "tfan_cards", "100,-3,640,100,-3,0",           "1500,1400", "o", $B),
+    @($race, "11_thrust_cards",       "tfan_cards", "267,-3,620,267,-3,0",           "2000,800",  "o", $B + "`nTF_CARD_PLATE = 10;`nTF_CARD_COLS = 5;"),
     # the RS-550 + propeller backup build (archived)
     @($r550, "01_iso_front",          "assembly", "500,640,500,0,-10,20",            "1920,1440", "p", $P),
     @($r550, "02_iso_rear",           "assembly", "-500,-640,500,0,10,20",           "1920,1440", "p", $P),

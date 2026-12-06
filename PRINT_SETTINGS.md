@@ -48,8 +48,9 @@ part's exact PLA+ figure.
 | tfan120_cradle_low | 1 | 3 | 15 % | none | **base down** (as exported) | 156 × 64 × 43 | 54.0 | 1 h 09 | **The race thrust cradle for the 120 mm fan, a Wathai 12038** (as `tfan_cradle_low`; the tall `tfan120_cradle` is archived): the box is 40 mm tall, a third of the fan, both faces open Ø116 scallops, a card stands in the corner guides (cards are 118 wide: `TFAN = 120` with `tfan_card`). Its base is 156 × 64 with its own four M4 × 10 (x ± 70.15, y ± 22): the back quarters' outer pair of columns. The fan's opening and hub are scaled off the listing photo: measure the fan first. Its finger guards are `tfan120_guard`. No supports, no brim |
 | tfan_guard | 1 | 3 | **100 %** | none | **strap down** (as exported: upside down), both plates standing | 87 × 45 × 93 | 20.5 (PLA+ 2.0) | 1 h 08 (PLA+ 2.0) | **The 92 mm thrust fan's finger guards, both faces in one part** (rule 3f-i; new 2026-12-05, not yet printed). Two 3 mm plates joined by a strap: a U that drops over the fan's top, each plate's round lower end in the cradle's Ø88 scallop. The back plate has 6.5 mm slots; the front one is a honeycomb, 6.5 mm across each cell with 1.2 mm walls, on the same lattice as the cards' holes, so a card lies flat on it with every hole in front of its own cell. No screws. The cell tops are 3.75 mm bridges and the slot ends 6.5 mm ones: no supports, no brim. Check both faces with the 3/8" dowel. |
 | tfan120_guard | 1 | 3 | **100 %** | none | strap down, as `tfan_guard` | 115 × 45 × 121 | 32.5 (PLA+ 2.0) | 1 h 45 (PLA+ 2.0) | `tfan_guard` for the 120 mm fan (Ø116 scallops). Print it only with `tfan120_cradle_low`. |
-| tfan_cards | 1 batch (four) | 3 | **100 %** | none | lying flat, head up, numbers up | 214 × 198 × 8 | 83.3 (four, ~21 each; PLA+ 2.0) | 2 h 41 (PLA+ 2.0) | **The swiss-cheese throttle cards, print these four first**: 34, 39, 47, 65 (`TF_CARD_SET`: the number is the hole size in tenths of a millimetre). Every card has the same 90 round holes over the fan's blades, one in front of each cell of the guard's honeycomb; only the hole size changes, and bigger holes are faster. The number is engraved big on the face (it faces the front with the card in) and small on top of the head, both the right way round. **Same settings and orientation for every card**: 0.1 mm of hole is ~0.2–1 s, and the slicer's hole compensation has to be the same on all of them. After calibration, set the sizes you want and reprint. Most of the time is the 360 small holes. |
-| tfan_cards_b | 1 batch (four) | 3 | **100 %** | none | as `tfan_cards` | 214 × 198 × 8 | 86.6 (four; PLA+ 2.0) | 2 h 46 (PLA+ 2.0) | The four in between: 32, 36, 42, 54 (`TF_CARD_SET_B`). With `tfan_cards` they are eight even ~1.8 s steps in the model, ~19 s down to ~6 s. Print them once the first four have been timed, with the sizes moved to where the track says the gaps are. |
+| tfan_cards | 1 batch (cards 1–4) | 3 | **100 %** | none | lying flat, head up, numbers up | 214 × 198 × 8 | 90.5 (four, ~23 each; PLA+ 2.0) | 2 h 44 (PLA+ 2.0) | **The swiss-cheese throttle cards, numbered 1 to 10** over three plates: 1 is the slowest, 10 the fastest, and each number up takes the same time off the run (~1.3 s in the model, 18 s down to ~6 s). Every card has the same 90 round holes over the fan's blades, one in front of each cell of the guard's honeycomb; only the hole size changes (`TF_CARD_SET`: 3.28 mm on card 1 to 6.5 mm on card 10). The number is engraved big on the face (it faces the front with the card in) and small on top of the head, both the right way round; the 6 and the 9 have a bar under them. **Same settings and orientation for every card**: 0.1 mm of hole is ~0.2–1 s, and the slicer's hole compensation has to be the same on all of them. Most of the time is the 360 small holes. After the first track test, `node tools/tfan_model.js --fit` re-spaces the sizes from your times: reprint all three plates then. |
+| tfan_cards_b | 1 batch (cards 5–8) | 3 | **100 %** | none | as `tfan_cards` | 214 × 198 × 8 | 84.9 (four; PLA+ 2.0) | 2 h 42 (PLA+ 2.0) | Cards 5, 6, 7, 8. |
+| tfan_cards_c | 1 batch (cards 9, 10) | 3 | **100 %** | none | as `tfan_cards` | 214 × 96 × 8 | 36.6 (two; PLA+ 2.0) | 1 h 20 (PLA+ 2.0) | Cards 9 and 10, the fastest two. |
 | tfan_zero | 1 | 3 | 100 % | none | flat | 104 × 96 × 8 | 24.5 (PLA+ 2.0) | 0 h 30 (PLA+ 2.0) | No holes: shuts the inlet for the drift test. Its label is "0". |
 
 **Do not print** `mockup_assembly.stl`: it is the whole craft as one view-only
@@ -92,8 +93,8 @@ They still render from the .scad, and `export_stl.ps1` writes them to
   fan_cage instead of the bdeck quarters and cradle.  Foam-board craft
   instead: fan_tube and fan_guard are separate glued-on parts (≈ 348 g printed).
 - Whole race set (bdeck quarters, both low cradles and their two guards,
-  eight cards + tfan_zero, trays + bars, bin + lids, stand, skirt_pad + spare,
-  skirt_gauge) ≈ **664 g** sliced, plus
+  ten cards + tfan_zero, trays + bars, bin + lids, stand, skirt_pad + spare,
+  skirt_gauge) ≈ **706 g** sliced, plus
   bdeck_fit_test (24 g in PLA+); ~467 g of it rides on the craft (the
   tall cradles, guards built in, were 45 g more than the low ones with theirs; the
   backup's four wear pads are another 37 g).  With the
@@ -121,13 +122,13 @@ They still render from the .scad, and `export_stl.ps1` writes them to
   if you make the cap of ENGINEERING_CHECK §9.1b instead).
   Every other part sits on the skin as on the race deck.
 - Thrust fan instead of the nozzle: tfan_cradle_low 40.5 g + tfan_guard
-  20.5 g (the 120's 54.0 + 32.5 g) + one card ~21 g on the craft replace the 70 g nozzle and its
+  20.5 g (the 120's 54.0 + 32.5 g) + one card ~21 g (18–23) on the craft replace the 70 g nozzle and its
   5 g card; the 92 fan itself is 140 g by Wathai's listing (weigh it) and the four M4 × 10
   base screws ~6 g, so about **+155 g on the craft** (ENGINEERING_CHECK §8.8: the bag needs
   ~12 % more lift: the blower deck has that margin to spare, the RS-550
   deck on tired cells may not; drop loose nickels first if it will not
   float).  The
-  eight cards and the zero card ≈ 194 g in the impound box, under a
+  ten cards and the zero card ≈ 237 g in the impound box, under a
   rubber band; the nozzle's cards and test cards are not printed.
 - Bed: everything fits 220 × 220 (the card plates are 214 × 198).  The deck quarters are 170 × 165 × 10.8; the 160 mm cage and the
   156 mm duct need at least 180.
