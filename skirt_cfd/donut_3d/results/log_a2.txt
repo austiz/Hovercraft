@@ -1,0 +1,2 @@
+running ['rect_11.0_2641', 'valB3_rect_11.0_2641', 'trimT35_11.0_2641', 'trimK73r110_11.0_2641'] jobs 4
+DONE valB3_rect_11.0_2641 at 277s: F_c 2.441132871480292 Q 12.857099942659701 p_b 514.3295162313037 worst corner 0.0

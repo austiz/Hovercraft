@@ -1,0 +1,94 @@
+case                          build   fan p0   p_b  p_b/p0   Q L/s    I A  Fc_loc  min gap um  lip mm  plan      conv  r_Pa
+blw_P50_11.0V_1700g           blower     857   492   0.57   13.39   2.16   0.066         1.1    88.1  340x331   F    +6.4
+blw_P50_12.2V_1700g           ERROR wall cap 1620 s hit; killed
+blw_P50_11.0V_2200g           blower     857   611   0.71    9.40   1.97   0.207         1.0    87.2  340x331   T    +3.7
+blw_P50_12.2V_2200g           blower    1054   631   0.60   13.59   2.60   0.134         1.0    88.0  340x331   F   +25.0
+blw_R12_11.0V_1700g           blower     857   191   0.22    0.00   1.53   4.369         0.9    53.2  362x352   F  +666.5
+blw_R12_12.2V_1700g           blower    1054   196   0.19    0.00   1.88   4.253         0.9    54.8  361x351   F  +858.6
+blw_P50_11.0V_2730g_h50       blower     857   712   0.83    4.18   1.72   1.017         0.9    85.7  341x332   F   +40.0
+blw_P50_11.0V_2730g_h100      blower     857   712   0.83    4.59   1.74   1.275         1.0    85.7  341x332   F   +29.7
+blw_R12_11.0V_2730g_h50       blower     857   577   0.67   10.74   2.04   1.548         0.9    80.0  344x334   T    +0.1
+blw_P50_9.9V_2730g_fan90      blower     625   619   0.99    0.29   1.12   2.613         0.9    81.8  343x333   T    -0.4
+blw_R12_9.9V_2730g_fan90      blower     625   533   0.85    4.48   1.29   1.834         0.9    77.4  345x335   T    +0.7
+blw_P50_11.0V_2730g_t150      ERROR wall cap 1620 s hit; killed
+blw_P50_11.0V_2730g_com3      blower     857   709   0.83    5.81   1.80   0.914         0.9    85.7  341x332   T    +1.5
+blw_P50_11.0V_2730g_float     blower     857   712   0.83    3.87   1.71   0.590         0.9    85.7  341x332   F   +48.0
+rs_W6_nominal_2710g           rs550      361   359   0.99    0.00   5.40  11.000         1.3    64.0  358x347   T    +2.6
+rs_W6_fresh_2710g             rs550      428   426   0.99    0.00   6.30  10.396         1.8    71.3  356x346   T    +2.4
+rs_W6_tired_2710g             rs550      291   290   0.99    0.00   4.60  11.893         1.0    51.8  363x352   T    +1.8
+rs_W6d32_nominal_2710g        rs550      361   359   0.99    0.00   5.40   9.825         0.9    64.0  358x347   T    +2.6
+rs_P50_nominal_2710g          rs550      361   359   0.99    0.00   5.40   7.825         0.9    62.3  355x345   T    +2.6
+blw_tieS4_6d25r95_11.0V_2730g blower     857   401   0.47   43.47   2.77   2.176         1.0    53.7  358x349   F  -2156.9  plen 0 gap c/s 0.00/0.00 ties [2.0, 2.0, 1.6, 1.6]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 401 Pa  Q 16.46 L/s  r -3.5 Pa  Fc loc/glob 0.1/0.4 N  plen 1
+blw_tieS4_6d32r100_11.0V_2730g blower     857   333   0.39   16.89   2.33   0.013         1.6    48.8  363x353   F   +48.8  plen 1 gap c/s 0.00/0.28 ties [1.1, 1.1, 0.8, 0.8]
+blw_tieS4_12d17r80_11.0V_2730g blower     857   386   0.45   16.77   2.33   0.783         1.1    51.6  360x350   T    +0.1  plen 1 gap c/s 0.00/0.05 ties [1.8, 1.9, 1.5, 1.4]
+blw_tieS4L40_6d25r95_11.0V_2730g ERROR wall cap 1620 s hit; killed
+blw_tieE1_6d25r95_11.0V_2730g ERROR IndexError('index 0 is out of bounds for axis 0 with size 0')
+blw_tieS4_6d25r95_9.9V_2730g  blower     694   356   0.51   13.66   1.82   0.126         1.0    50.2  361x352   T    +1.7  plen 1 gap c/s 0.00/0.29 ties [1.4, 1.4, 1.1, 1.1]
+blw_tieS4_6d25r95_12.2V_2730g blower    1054   389   0.37   17.89   2.82   0.484         1.1    52.6  359x349   F  +113.3  plen 1 gap c/s 0.00/0.16 ties [1.9, 1.9, 1.4, 1.4]
+blw_tieS4_6d25r95_11.0V_2730g_h50 blower     857   377   0.44   16.27   2.30   0.436         0.9    51.5  360x351   F   +27.0  plen 1 gap c/s 0.00/0.19 ties [1.7, 1.7, 1.3, 1.3]
+blw_tieS4_6d25r95_11.0V_1700g blower     857   251   0.29   34.47   2.77   1.290         1.0    53.7  358x349   F  -912.5  plen 0 gap c/s 0.00/0.00 ties [1.3, 1.3, 1.0, 1.0]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 251 Pa  Q 14.74 L/s  r +204.2 Pa  Fc loc/glob 0.4/0.1 N  plen 1
+rs_tieG45_W6_nominal_2710g    rs550      361   331   0.91    9.62   5.40   0.016         1.3    51.5  362x351   T    -0.1  plen 1 gap c/s 0.00/0.35 ties [0.9, 0.9, 0.8, 0.8]
+rs_tieG45_W6_tired_2710g      rs550      291   241   0.83   21.59   4.60   5.868         0.9    34.4  373x363   F   -14.3  plen 1 gap c/s 0.00/0.00 ties [0.7, 0.7, 0.3, 2.6]
+rs_tieG45_W6_fresh_2710g      rs550      428   376   0.88   14.34   6.30   0.230         0.9    55.0  359x350   T    +1.6  plen 1 gap c/s 0.00/0.43 ties [1.4, 1.4, 1.4, 1.4]
+rs_tieG45_6d32r100_nominal_2710g rs550      361   322   0.89   12.26   5.40   0.004         2.1    51.1  363x352   F    -0.8  plen 1 gap c/s 0.00/0.36 ties [0.7, 0.7, 0.7, 0.7]
+rs_tieG45_W6_tired_2710g_s440 ERROR wall cap 1620 s hit; killed
+rs_tieG45L20_W6_tired_2710g_s440 rs550      291   284   0.97    2.89   4.60   0.027         1.1    33.5  354x343   T    -1.0  plen 1 gap c/s 0.00/0.17 ties [0.3, 0.3, 0.3, 0.3]
+rs_tieG45L20_W6_tired_2710g_s410 ERROR FloatingPointError('dynamic relaxation diverged at iteration 50 (p_b 262 Pa)')
+rs_tieG45L20_W6_nominal_2710g_s440 rs550      361   335   0.93    8.14   5.40   0.027         1.6    40.2  348x338   T    +0.1  plen 1 gap c/s 0.00/0.35 ties [0.7, 0.7, 0.7, 0.7]
+rs_tieG45L20_W6_fresh_2710g_s440 rs550      428   383   0.89   12.70   6.30   0.180         0.9    43.6  345x336   T    +0.4  plen 1 gap c/s 0.00/0.44 ties [1.2, 1.1, 1.2, 1.2]
+rs_tieG45L20_W6_tired_2710g   rs550      291   281   0.96    6.51   4.60   0.019         1.3    42.1  368x357   F    -8.2  plen 1 gap c/s 0.00/0.31 ties [0.5, 0.5, 0.5, 0.5]
+blw_tieS4_6d28r95_11.0V_2730g ERROR wall cap 1620 s hit; killed
+blw_tieS4_6d28r95_9.9V_2730g  blower     694   339   0.49   14.34   1.85   0.026         1.3    49.3  362x353   T    -2.2  plen 1 gap c/s 0.00/0.31 ties [1.2, 1.2, 0.9, 0.9]
+blw_tieS4_6d32r100_9.9V_2730g blower     694   591   0.85   43.80   2.25   0.322         1.0    60.5  355x346   F  -2750.4  plen 3 gap c/s 0.00/0.00 ties [6.1, 6.1, 4.7, 4.7]
+blw_tieS4_6d32r100_12.2V_2730g blower    1054   381   0.36   23.31   3.11   0.014         1.3    52.0  360x351   F  -111.7  plen 1 gap c/s 0.00/0.51 ties [1.6, 1.6, 1.2, 1.2]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 381 Pa  Q 23.13 L/s  r -102.9 Pa  Fc loc/glob 0.0/0.8 N  plen 1
+blw_tieN4_6d25r95_11.0V_2730g ERROR wall cap 1620 s hit; killed
+blw_tieN4_6d25r95_9.9V_2730g  ERROR wall cap 1620 s hit; killed
+blw_tieN4_6d28r95_9.9V_2730g  ERROR IndexError('index 0 is out of bounds for axis 0 with size 0')
+blw_pil_6d25r95_9.9V_2600g    blower     694   370   0.53   40.98   2.25   4.294         0.9    52.6  359x350   F  -2063.4  plen 0 gap c/s 0.00/0.00 ties [1.6, 1.6, 1.6, 1.6]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 370 Pa  Q 13.63 L/s  r -12.0 Pa  Fc loc/glob 0.2/3.2 N  plen 1
+blw_pil_6d25r95_11.0V_2600g   blower     857   370   0.43   40.98   2.77   4.290         0.9    52.5  359x350   F  -1769.0  plen 0 gap c/s 0.00/0.00 ties [1.6, 1.6, 1.6, 1.6]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 370 Pa  Q 17.96 L/s  r -27.0 Pa  Fc loc/glob 1.0/0.4 N  plen 1
+blw_pil_6d25r95_12.2V_2600g   blower    1054   406   0.39   17.13   2.78   0.303         1.0    55.6  356x346   F  +125.3  plen 1 gap c/s 0.00/0.03 ties [2.5, 2.5, 2.5, 2.5]
+blw_pil_6d25r95_11.0V_2600g_bal blower     857   374   0.44   17.10   2.34   0.773         0.9    53.0  358x349   F    +0.7  plen 1 gap c/s 0.00/0.00 ties [1.5, 1.9, 1.6, 2.0]
+blw_pil_6d28r95_9.9V_2600g    blower     694   340   0.49   17.79   2.00   0.522         1.0    50.0  361x352   F  -119.7  plen 1 gap c/s 0.00/0.04 ties [1.2, 1.2, 1.2, 1.2]
+blw_pil_6d28r95_11.0V_2600g   blower     857   360   0.42   17.46   2.36   0.099         0.9    52.8  359x349   F    +1.7  plen 1 gap c/s 0.00/0.18 ties [1.5, 1.5, 1.5, 1.5]
+blw_pil_6d28r95_12.2V_2600g   blower    1054   370   0.35   19.39   2.90   0.256         1.0    53.5  358x349   F   +73.8  plen 1 gap c/s 0.00/0.12 ties [1.7, 1.7, 1.7, 1.7]
+blw_pil_6d28r95_11.0V_2600g_bal blower     857   735   0.86   48.20   2.77   1.355         1.0    62.4  351x341   F  -3310.3  plen 1 gap c/s 0.00/0.00 ties [7.1, 7.5, 7.3, 7.5]
+blw_pil_6d32r95_9.9V_2600g    blower     694   310   0.45   15.26   1.89   0.019         1.4    48.0  364x354   T    -2.0  plen 1 gap c/s 0.00/0.24 ties [0.8, 0.8, 0.8, 0.8]
+blw_pil_6d32r95_11.0V_2600g   blower     857   322   0.38   19.53   2.46   0.373         0.9    48.5  363x354   F   -39.9  plen 1 gap c/s 0.00/0.03 ties [1.0, 1.0, 1.0, 1.0]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 322 Pa  Q 18.71 L/s  r -7.7 Pa  Fc loc/glob 0.2/0.3 N  plen 1
+blw_pil_6d32r95_12.2V_2600g   blower    1054   329   0.31   19.65   2.92   0.051         1.1    50.3  361x352   F  +103.4  plen 1 gap c/s 0.00/0.22 ties [1.0, 1.0, 1.0, 1.0]
+blw_pil_6d32r95_11.0V_2600g_bal blower     857   842   0.98   90.45   2.77   9.863         0.9    61.7  347x343   F  -24996.7  plen 0 gap c/s 0.00/0.00 ties [8.1, 8.4, 8.4, 8.4]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 842 Pa  Q 0.91 L/s  r -7.5 Pa  Fc loc/glob 14.6/28.8 N  plen 1
+blw_pil_6d25r95_11.0V_2730g   blower     857   375   0.44   17.07   2.34   1.300         1.0    50.7  361x351   T    +0.7  plen 1 gap c/s 0.00/0.00 ties [1.5, 1.5, 1.5, 1.5]
+blw_pil_6d28r95_11.0V_2730g   blower     857   372   0.43   20.48   2.50   1.042         0.9    50.7  361x352   F  -129.9  plen 1 gap c/s 0.00/0.00 ties [1.5, 1.5, 1.5, 1.5]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 372 Pa  Q 19.60 L/s  r -93.1 Pa  Fc loc/glob 0.3/0.3 N  plen 1
+blw_pil_6d25r95_9.9V_2600g_rr blower     694   338   0.49   14.17   1.84   0.539         0.9    49.7  362x352   F    +3.4  plen 1 gap c/s 0.00/0.05 ties [1.2, 1.2, 1.2, 1.2]
+blw_pil_6d25r95_11.0V_2600g_rr blower     857   372   0.43   17.22   2.35   0.609         0.9    51.6  360x351   F    -2.0  plen 1 gap c/s 0.00/0.03 ties [1.5, 1.5, 1.5, 1.5]
+blw_pil_6d25r95_12.2V_2600g_rr blower    1054   418   0.40   19.80   2.92   0.505         0.9    54.4  359x348   F    +9.2  plen 1 gap c/s 0.00/0.00 ties [2.2, 2.2, 2.2, 2.2]
+blw_pil_6d28r95_9.9V_2600g_rr blower     694   331   0.48   16.58   1.95   0.459         0.9    49.3  362x353   F   -67.8  plen 1 gap c/s 0.00/0.05 ties [1.1, 1.1, 1.1, 1.1]
+blw_pil_6d28r95_12.2V_2600g_rr blower    1054   418   0.40   19.34   2.90   0.307         0.9    55.4  361x351   F   +28.0  plen 1 gap c/s 0.00/0.00 ties [3.1, 3.1, 3.1, 3.1]
+blw_pil_6d28r95_11.0V_2730g_rr blower     857   393   0.46   16.64   2.32   0.110         1.2    54.5  358x347   F    -2.3  plen 1 gap c/s 0.00/0.05 ties [2.2, 2.2, 2.2, 2.2]
+blw_pil_6d28r95_11.0V_2600g_bal_rr blower     857   408   0.48    8.49   1.93   0.130         0.9    52.8  361x351   F  +231.1  plen 3 gap c/s 0.00/0.00 ties [2.7, 3.0, 2.8, 3.1]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 408 Pa  Q 19.10 L/s  r -109.8 Pa  Fc loc/glob 0.6/25.7 N  plen 1
+blw_pil_6d32r95_11.0V_2600g_bal_rr blower     857   347   0.40   61.75   2.77   4.117         1.0    50.2  361x352   F  -6571.6  plen 0 gap c/s 0.00/0.00 ties [1.0, 1.3, 1.1, 1.4]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 347 Pa  Q 21.40 L/s  r -145.2 Pa  Fc loc/glob 0.1/0.8 N  plen 1
+blw_pil_6d32r95_12.2V_2600g_rr blower    1054   340   0.32   62.78   3.41   2.100         0.9    51.6  360x352   F  -5972.1  plen 0 gap c/s 0.00/0.00 ties [1.2, 1.2, 1.2, 1.2]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 340 Pa  Q 20.48 L/s  r +57.9 Pa  Fc loc/glob 0.0/0.1 N  plen 1
+blw_pil_6d32r95_11.0V_2600g_rr blower     857   323   0.38   20.04   2.48   0.479         0.9    48.5  363x354   F   -62.6  plen 1 gap c/s 0.00/0.02 ties [1.0, 1.0, 1.0, 1.0]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 323 Pa  Q 19.35 L/s  r -34.4 Pa  Fc loc/glob 0.3/0.5 N  plen 1
+blw_pil_6d25r95_9.9V_2466g    blower     694   327   0.47   14.81   1.87   0.793         1.0    50.0  361x352   F    -5.4  plen 1 gap c/s 0.00/0.00 ties [1.2, 1.2, 1.2, 1.2]
+blw_pil_6d25r95_11.0V_2466g   blower     857   352   0.41   39.93   2.77   4.408         0.9    52.4  359x350   F  -1614.1  plen 0 gap c/s 0.00/0.00 ties [1.6, 1.6, 1.6, 1.6]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 352 Pa  Q 18.09 L/s  r -14.1 Pa  Fc loc/glob 1.4/0.4 N  plen 1
+blw_pil_6d25r95_12.2V_2466g   blower    1054   391   0.37   18.59   2.86   0.447         0.9    54.3  359x348   F   +85.0  plen 1 gap c/s 0.00/0.00 ties [2.1, 2.1, 2.1, 2.1]
+blw_pil_6d25r95_11.0V_2366g_shed blower     857   309   0.36   37.49   2.77   3.326         1.0    50.5  361x352   F  -1279.8  plen 0 gap c/s 0.00/0.00 ties [1.2, 1.2, 1.0, 1.0]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 309 Pa  Q 13.43 L/s  r +188.0 Pa  Fc loc/glob 0.4/0.5 N  plen 1
+blw_pil_6d28r95_9.9V_2466g    blower     694   343   0.49   15.87   1.92   0.190         1.0    52.1  362x351   F   -55.4  plen 1 gap c/s 0.00/0.06 ties [1.6, 1.6, 1.6, 1.6]
+blw_pil_6d28r95_11.0V_2466g   blower     857   352   0.41    8.37   1.93   0.096         0.9    51.1  364x354   F  +290.8  plen 2 gap c/s 0.00/0.00 ties [2.4, 2.4, 2.4, 2.4]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 352 Pa  Q 16.43 L/s  r +46.2 Pa  Fc loc/glob 0.2/3.0 N  plen 1
+blw_pil_6d28r95_12.2V_2466g   blower    1054   359   0.34   12.49   2.54   0.130         1.1    52.7  364x353   F  +332.7  plen 1 gap c/s 0.00/0.00 ties [2.5, 2.5, 2.5, 2.5]
+    ^ saved iterate is off balance; best-balanced final iterate: p_b 359 Pa  Q 20.69 L/s  r +30.4 Pa  Fc loc/glob 0.5/0.6 N  plen 1
+blw_pil_6d28r95_11.0V_2366g_shed blower     857   339   0.40   16.84   2.33   0.284         0.9    53.1  360x350   F   +44.4  plen 1 gap c/s 0.00/0.09 ties [1.8, 1.8, 1.6, 1.6]

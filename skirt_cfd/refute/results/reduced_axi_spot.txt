@@ -1,0 +1,9 @@
+reduced_axi.py spot run (2026-12-05), V 11.0, W 2730 g, r_h 100 mm, A_h 2700 mm^2, continuous slot.
+Columns: T (N/m), law, floats, max weight carried with h0 > 0 (N)  [W = 26.78 N]
+30.0 deadend False 0.216
+30.0 series  False 0.0006
+100.0 deadend False 3.99
+100.0 series  False 0.020
+Reading: no airborne equilibrium in this independent model under either law. Note W/(pi r_h^2) = 853 Pa,
+which equals the 11 V shut-off (857 Pa): a dead-end interior inside r_h = 100 mm cannot carry the craft alone,
+so the land (and contact) outside r_h must carry part of it. Crude shooting model, coarse grids; not a proof.

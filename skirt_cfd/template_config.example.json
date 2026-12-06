@@ -1,0 +1,30 @@
+{
+  "_about": "Example config for tools/skirt_cut_template.js: node tools/skirt_cut_template.js --config skirt_cfd/template_config.example.json. Keys starting with _ are comments. Copy it to skirt_cfd/template_config.json and put the optimised hole layout in.",
+  "_frame": "Deck frame, mm, seen from above: +x the craft's right, +y its front, origin the deck centre. The template itself is drawn seen from below.",
+  "name": "Example: 6 x Ø14 at R105 (same open area as 2 x Ø24)",
+  "sheet": {
+    "_corner_r": "auto = the largest radius that keeps every point of the edge as far past the ridge as the middle of each side; or a number in mm, 0 = square",
+    "x": 480,
+    "y": 470,
+    "corner_r": "auto"
+  },
+  "holes": [
+    { "x": 105,   "y": 0,     "d": 14, "later": [16, 18] },
+    { "x": 52.5,  "y": 90.9,  "d": 14, "later": [16, 18] },
+    { "x": -52.5, "y": 90.9,  "d": 14, "later": [16, 18] },
+    { "x": -105,  "y": 0,     "d": 14, "later": [16, 18] },
+    { "x": -52.5, "y": -90.9, "d": 14, "later": [16, 18] },
+    { "x": 52.5,  "y": -90.9, "d": 14, "later": [16, 18] }
+  ],
+  "_patch": "side of the square tape patch put on before each hole is cut, mm",
+  "patch": 40,
+  "_pad_d": "null = WEAR_PAD_D from hovercraft_parts.scad",
+  "pad_d": null,
+  "material": {
+    "film": "LDPE contractor-bag film",
+    "gauge": "3 mil (~76 µm)",
+    "tape": "clear packing tape"
+  },
+  "_more_keys": "sheet.outline 'deck_offset' + sheet.offset N cuts the deck edge grown N mm instead of a rounded rectangle (template_tied_blower.json); patch 0 / pad_d 0 draw no patches / no pad; pad_fix 'screws' = the pad is skirt_pad, screwed into the bdeck quarters' pillars: its four screw points are drawn from skp_nodes() and the holes are checked against SK_HOLE_* ('tape', the default, is a taped-on wear_pad); port 'blower' draws the deck's blower port for reference; material.lip_tape names the lip tape",
+  "notes": ["Example layout only: not tested on the craft. The real configs: skirt_cfd/template_tied_blower.json (race build, tied centre) and rs550/skirt_template_rs550.json (backup). template_p50_blower.json is the superseded untied pillow."]
+}

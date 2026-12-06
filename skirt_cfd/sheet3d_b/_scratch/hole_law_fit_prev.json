@@ -1,0 +1,73 @@
+{
+ "Co": 0.6122779472841617,
+ "hd_knots": [
+  0.01,
+  0.02,
+  0.04,
+  0.08,
+  0.16,
+  0.32,
+  1.0
+ ],
+ "Cc_knots": [
+  0.784713815490168,
+  0.784713815490168,
+  0.8883848109321622,
+  0.7889098971293936,
+  0.6610623576613469,
+  0.6284862379308588,
+  0.7351734013646495
+ ],
+ "n_points": 35,
+ "rms_logQ": 0.027429283287066612,
+ "max_abs_logQ": 0.0704476512754102,
+ "excluded_h_lt_0p02d_err_pct": [
+  {
+   "case": "d16_h0.25_dp150_kOmegaSST_L24",
+   "err_pct": 36.66790188242055
+  },
+  {
+   "case": "d16_h0.25_dp300_kOmegaSST_L24",
+   "err_pct": 30.585688931069434
+  },
+  {
+   "case": "d16_h0.25_dp550_kOmegaSST_L24",
+   "err_pct": 22.702930257031205
+  },
+  {
+   "case": "d24_h0.25_dp150_kOmegaSST_L24",
+   "err_pct": 39.01109868086161
+  },
+  {
+   "case": "d24_h0.25_dp300_kOmegaSST_L24",
+   "err_pct": 34.62304000027767
+  },
+  {
+   "case": "d24_h0.25_dp550_kOmegaSST_L24",
+   "err_pct": 28.285974591471508
+  }
+ ],
+ "worst": [
+  {
+   "case": "d24_h0.5_dp150_kOmegaSST_L24",
+   "err_pct": 7.298839838632931
+  },
+  {
+   "case": "d16_h1_dp150_kOmegaSST_L24",
+   "err_pct": -5.821720894828286
+  },
+  {
+   "case": "d16_h1_dp300_kOmegaSST_L24",
+   "err_pct": -5.33503212535077
+  },
+  {
+   "case": "d16_h1_dp550_kOmegaSST_L24",
+   "err_pct": -4.947617197843368
+  },
+  {
+   "case": "d16_h0.5_dp550_kOmegaSST_L24",
+   "err_pct": -4.590746725505667
+  }
+ ],
+ "note": "CFD: steady kOmegaSST, axisymmetric wedge, t_sheet 0.15 mm, not converged to machine level (3000 it); laminar duplicates excluded from the fit."
+}

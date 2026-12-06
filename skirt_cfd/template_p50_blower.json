@@ -1,0 +1,48 @@
+{
+  "_about": "SUPERSEDED 2026-12-05 by template_tied_blower.json (the tied centre). Kept as the record of the untied P50 pillow (SKIRT_SPEC.md section 6). Do not cut a race skirt from it. To redraw it: node tools/skirt_cut_template.js --config skirt_cfd/template_p50_blower.json --out <some other pdf>, so skirt_cut_template.pdf stays the tied skirt.",
+  "_frame": "Deck frame, mm, seen from above: +x the craft's right, +y its front. SKIRT_SPEC.md's frame is x forward, y left: deck x = -y_spec, deck y = x_spec.",
+  "name": "SUPERSEDED: blower, untied pillow P50: 19 x Ø32, no pad",
+  "sheet": {
+    "_outline": "the deck edge grown 75 mm all round (SKIRT_SPEC.md 'Cut shape: trimmed corners'); x and y follow from it",
+    "outline": "deck_offset",
+    "offset": 75,
+    "x": 480,
+    "y": 470
+  },
+  "_holes": "50 mm hexagonal grid, rows across the craft; front row first, each row from the craft's right to its left",
+  "holes": [
+    { "x": 50,  "y": 86.603, "d": 32 },
+    { "x": 0,   "y": 86.603, "d": 32 },
+    { "x": -50, "y": 86.603, "d": 32 },
+    { "x": 75,  "y": 43.301, "d": 32 },
+    { "x": 25,  "y": 43.301, "d": 32 },
+    { "x": -25, "y": 43.301, "d": 32 },
+    { "x": -75, "y": 43.301, "d": 32 },
+    { "x": 100, "y": 0, "d": 32 },
+    { "x": 50,  "y": 0, "d": 32 },
+    { "x": 0,   "y": 0, "d": 32 },
+    { "x": -50, "y": 0, "d": 32 },
+    { "x": -100, "y": 0, "d": 32 },
+    { "x": 75,  "y": -43.301, "d": 32 },
+    { "x": 25,  "y": -43.301, "d": 32 },
+    { "x": -25, "y": -43.301, "d": 32 },
+    { "x": -75, "y": -43.301, "d": 32 },
+    { "x": 50,  "y": -86.603, "d": 32 },
+    { "x": 0,   "y": -86.603, "d": 32 },
+    { "x": -50, "y": -86.603, "d": 32 }
+  ],
+  "patch": 0,
+  "pad_d": 0,
+  "port": "blower",
+  "material": {
+    "film": "clear virgin LLDPE (Uline S-12949C contractor bag panel, ~70 g/m2)",
+    "gauge": "3 mil (0.076 mm)",
+    "tape": "none",
+    "lip_tape": "30 mm strips: the 1.88 in DuPont Tyvek tape slit to 30 mm, or blue Tuck Tape 21908"
+  },
+  "notes": [
+    "Measure the film first: a 100 x 100 mm piece should weigh 0.70 g (3 mil). Thicker film was not modelled.",
+    "Holes Ø32 +/- 0.5, centres within +/- 1 mm, 18 mm webs. If a nicked test hole tears, put a ring of tesa 4646 tape (OD 44, ID 32) round each hole on the INSIDE face only.",
+    "Let the taped skirt sit 24 h, ideally 72 h, before impound. Then slide the packs until the assembly BAL line reads (0, 0) +/- 1 mm and run SKIRT_SPEC.md's bench tests."
+  ]
+}

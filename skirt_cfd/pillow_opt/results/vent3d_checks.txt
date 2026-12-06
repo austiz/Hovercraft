@@ -1,0 +1,8 @@
+  return float(np.trapz(psi * 2 * math.pi * s, s))
+B1 2xD24 @100, r_c 110.5 (9.9 V sealed)    A_c= 383.9 cm2  psi_mean=0.180 psi_centre=0.223  smeared psi_mean=0.999  -> F_c relief at 694 Pa: 3-D 4.8 N, smeared 26.6 N
+B1 2xD24 @100, r_c 97.8 (11 V)             A_c= 300.4 cm2  psi_mean=0.122 psi_centre=0.136  smeared psi_mean=1.000  -> F_c relief at 694 Pa: 3-D 2.5 N, smeared 20.9 N
+B1 2xD24 @100, r_c 89.9 (12.2 V)           A_c= 253.9 cm2  psi_mean=0.042 psi_centre=0.043  smeared psi_mean=1.000  -> F_c relief at 694 Pa: 3-D 0.7 N, smeared 17.6 N
+4xD24 @100, r_c 110.5                      A_c= 383.9 cm2  psi_mean=0.346 psi_centre=0.429  smeared psi_mean=0.999  -> F_c relief at 694 Pa: 3-D 9.2 N, smeared 26.6 N
+8xD24 @90, r_c 110.5                       A_c= 383.9 cm2  psi_mean=0.642 psi_centre=0.869  smeared psi_mean=0.924  -> F_c relief at 694 Pa: 3-D 17.1 N, smeared 24.6 N
+20-50-90 D20 x~11 each                     A_c= 383.9 cm2  psi_mean=0.530 psi_centre=1.000  smeared psi_mean=0.907  -> F_c relief at 694 Pa: 3-D 14.1 N, smeared 24.2 N
+20-50-90 D8 x~66 each (A 10000)            A_c= 383.9 cm2  psi_mean=0.705 psi_centre=1.000  smeared psi_mean=0.857  -> F_c relief at 694 Pa: 3-D 18.8 N, smeared 22.8 N

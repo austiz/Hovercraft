@@ -1,0 +1,49 @@
+
+=== 11.0V_2600g  (race skirt: pad on the pillars, 6 x D25 on r 95; SIMULATED ONLY) ===
+case    what                        p_b  resid      Q     I   lip    F_c  d F_c  corners FR/FL/BL/BR N       sides  cm2       plan mm   pad clip push N     s
+ctrl    no clip (control)         372.0   -2.0  17.22  2.35  51.6   0.61  +0.00  0.15/0.16/0.15/0.15          0.00   32  360.3x350.8  19.4               274
+S28     inside, short, a 28      -- not run / still running
+S32     inside, short, a 32      -- not run / still running
+E30     inside, tall, a 30        376.2   +1.1  17.02  2.34  49.2   0.55  -0.06  0.08/0.08/0.11/0.10          0.18   29  362.3x351.8  16.6   3.32 each   961
+                                 film nodes on each clip: [57, 53, 58, 57]   clip bottoms above the floor mm: 7.4 7.2 7.0 7.2
+E34     inside, tall, a 34        365.3   +1.9  17.30  2.35  42.6   0.36  -0.25  0.00/0.00/0.00/0.00          0.36   20  368.3x357.7  11.1  48.55 each   453
+                                 film nodes on each clip: [81, 81, 81, 82]   clip bottoms above the floor mm: 0.8 0.4 0.4 0.8
+E38     inside, tall, a 38        373.3  -10.3  17.42  2.36  40.0   0.31  -0.30  0.00/0.00/0.00/0.00          0.31   16  371.8x360.9   9.1 151.45 each   659
+                                 film nodes on each clip: [107, 108, 108, 108]   clip bottoms above the floor mm: -2.0 -2.1 -2.1 -2.0
+O4h12   outside guard, 12 deep   -- not run / still running
+O4h25   outside guard, 25 deep   -- not run / still running
+O4h40   outside guard, 40 deep   -- not run / still running
+C5      no clip, corners cut -5  -- not run / still running
+                                 last: eval0 fb0: p_b 372.0 Pa  Q 0.2808 L/s  r +478.1  H_lip 40.67 mm  DR 25650 it res 1.2e-03 (32s)  PTC 150 it conv=False res 3.0e+03 (74s)  Fc loc/glob 1
+T48     corner tether 48          372.3  -23.9  17.81  2.38  51.1   1.36  +0.75  0.30/0.30/0.25/0.26          0.24   68  360.0x350.8  18.5               540
+                                 corner tether tension N: 0.19 0.18 0.20 0.20   pillar ties: 1.61 1.61 1.60 1.60
+T44     corner tether 44          401.6   -1.3  16.37  2.31  46.2   2.26  +1.65  0.62/0.57/0.90/0.17          0.00   37  364.5x353.9  14.6               726
+                                 corner tether tension N: 0.47 0.44 0.02 0.00   pillar ties: 1.43 1.43 1.41 1.44
+
+=== 9.9V_2466g  (race skirt: pad on the pillars, 6 x D25 on r 95; SIMULATED ONLY) ===
+case    what                        p_b  resid      Q     I   lip    F_c  d F_c  corners FR/FL/BL/BR N       sides  cm2       plan mm   pad clip push N     s
+ctrl    no clip (control)         327.8   -6.7  14.83  1.87  50.1   0.81  +0.00  0.22/0.22/0.19/0.18          0.01   47  361.2x351.7  18.6               531
+S28     inside, short, a 28      -- not run / still running
+S32     inside, short, a 32      -- not run / still running
+E30     inside, tall, a 30        338.1   -1.0  14.32  1.85  48.7   0.20  -0.61  0.06/0.05/0.04/0.04          0.00   11  362.9x352.4  17.1   2.66 each   519
+                                 film nodes on each clip: [51, 51, 55, 56]   clip bottoms above the floor mm: 6.7 6.6 6.6 6.7
+E34     inside, tall, a 34        327.3   -0.7  14.66  1.87  41.8   0.24  -0.57  0.00/0.00/0.00/0.00          0.24   17  368.9x358.3  10.9  48.37 each   417
+                                 film nodes on each clip: [84, 84, 81, 82]   clip bottoms above the floor mm: -0.2 -0.4 -0.2 -0.0
+E38     inside, tall, a 38        352.6  -94.8  16.74  1.96  39.7   0.31  -0.51  0.00/0.00/0.00/0.00          0.31   19  371.8x361.0   9.0 154.17 each   871
+                                 film nodes on each clip: [109, 109, 109, 109]   clip bottoms above the floor mm: -2.3 -2.4 -2.3 -2.2
+O4h12   outside guard, 12 deep   -- not run / still running
+O4h25   outside guard, 25 deep   -- not run / still running
+O4h40   outside guard, 40 deep   -- not run / still running
+C5      no clip, corners cut -5  -- not run / still running
+T48     corner tether 48          329.2   +3.3  14.47  1.86  50.2   0.78  -0.03  0.09/0.51/0.08/0.10          0.00   24  361.3x351.8  18.9               831
+                                 corner tether tension N: 0.12 0.10 0.13 0.12   pillar ties: 1.21 1.21 1.19 1.20
+T44     corner tether 44          339.4   -0.1  14.25  1.85  50.3   0.59  -0.23  0.17/0.15/0.13/0.14          0.00   29  361.0x351.6  19.1               506
+                                 corner tether tension N: 0.33 0.34 0.35 0.34   pillar ties: 1.21 1.21 1.22 1.22
+
+=== a clip long enough to be a FOOT (estimate from ride heights, not a film-solver run) ===
+lip height in flight at 2600 g, D25 (stress batch, balanced runs): 9.9 V 49.7 mm, 11.0 V 51.6 mm, 12.2 V 54.4 mm
+a foot that 'just touches' has to be 49.7 mm long on a tired pack and 54.4 mm on a fresh one: 4.7 mm apart.
+  foot 1.0 mm too long: carries 0.9-1.2 N of the weight, drag 0.09-0.36 N (mu 0.1-0.3)
+  foot 2.0 mm too long: carries 1.8-2.4 N of the weight, drag 0.18-0.72 N (mu 0.1-0.3)
+  foot 4.7 mm too long: carries 4.2-5.6 N of the weight, drag 0.42-1.68 N (mu 0.1-0.3)
+  today's film contact for comparison: 0.5-0.8 N, drag 0.05-0.24 N at the same mu

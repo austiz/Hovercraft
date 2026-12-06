@@ -1,0 +1,94 @@
+{
+ "case": "pair_flat_d24_h1",
+ "params": {
+  "keep": false,
+  "np": 1,
+  "model": "kOmegaSST",
+  "d": 0.024,
+  "holes": [
+   [
+    0.0,
+    0.015
+   ]
+  ],
+  "t": 0.00015,
+  "profile": "flat",
+  "h": 0.001,
+  "hc": 5e-05,
+  "h1": 0.001,
+  "peel_l": 0.0075,
+  "hcap": 0.008,
+  "pb": 300,
+  "pin": 0,
+  "pout": 0,
+  "x0": -0.06,
+  "x1": 0.06,
+  "Ly": 0.06,
+  "dx_fine": 0.0005,
+  "dx_coarse": 0.003,
+  "nzg": 8,
+  "nzp": 10,
+  "Hp": 0.016,
+  "plen_margin": 0.004,
+  "iters": 450,
+  "T": 0.0,
+  "fsi_iters": 12,
+  "fsi_cfd_iters": 400,
+  "omega": 0.5,
+  "fsi_maxstep": 0.0003,
+  "fsi_tol_mm": 0.01,
+  "outlet_r": null,
+  "name": "pair_flat_d24_h1"
+ },
+ "cells": 150760,
+ "mesh_ok": true,
+ "history": [
+  {
+   "it": 0,
+   "Q": 0.80282102344,
+   "Qin": 0.40110428775999996,
+   "blister": 0.0
+  }
+ ],
+ "label": "final",
+ "Q_hole_Ls": 0.80282102344,
+ "Q_inward_Ls": 0.40110428775999996,
+ "Q_outward_Ls": 0.40171673364000005,
+ "Q_outlet_Ls": 0.0,
+ "Q_drift_pct": 0.4955496286025379,
+ "inward_fraction": 0.4996185650960062,
+ "Cd_hole_vs_pout": 0.07936360188228271,
+ "p_film_min_Pa": -55.2411906,
+ "p_floor_min_Pa": 1.8470815199999997,
+ "p_floor_max_Pa": 300.4627716,
+ "area_film_subambient_mm2": 92.50000000000006,
+ "area_film_below_pout_minus10_mm2": 69.50000000000004,
+ "film_force_lift_N": 0.8385932899030066,
+ "p_seat_mean_Pa": 90.38435579701392,
+ "p_seat_min_Pa": -55.2411906,
+ "p_seat_inner_mean_Pa": 90.47191840903129,
+ "p_seat_inner_min_Pa": -54.317750999999994,
+ "p_seat_outer_mean_Pa": 90.29679318499657,
+ "p_seat_outer_min_Pa": -55.2411906,
+ "rim": [
+  {
+   "hole": [
+    0.0,
+    15.0
+   ],
+   "h_rim_min_mm": 0.9999999999999998,
+   "h_rim_max_mm": 1.0000000000000002,
+   "h_rim_mean_mm": 1.0000000000000002,
+   "A_curtain_mm2": 76.1321346366178,
+   "A_curtain_inner_mm2": 38.01327110843608,
+   "A_curtain_outer_mm2": 38.11886352818173,
+   "h_rim_inner_mid_mm": 1.0,
+   "h_rim_outer_mid_mm": 1.0
+  }
+ ],
+ "Cd_curtain": 0.47618161129369624,
+ "Re_d": 2820.594576127381,
+ "blister_max_mm": 0.0,
+ "blister_min_mm": 0.0,
+ "wall_s": 821.6975152492523
+}

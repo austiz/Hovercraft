@@ -1,0 +1,112 @@
+﻿== tie anchors (clearances in mm; drill_room = 1.73 x distance to nearest rib junction)
+-- E1 r49.6 (0-deg ribs y=+-47.63, midway seam-node)
+   E1-1     (  13.75,  47.63) r  49.6  on rib (0.9)                      port  31.5 ear  24.0 tf 144.8 key  22.2 junction  13.8 room  23.8
+   E1-2     (  13.75, -47.63) r  49.6  on rib (0.9)                      port  31.5 ear  28.3 tf  59.3 key  22.2 junction  13.8 room  23.8
+   E1-3     ( -13.75,  47.63) r  49.6  on rib (0.9)                      port  33.0 ear  24.0 tf 144.8 key  22.2 junction  13.8 room  23.8
+   E1-4     ( -13.75, -47.63) r  49.6  on rib (0.9)                      port  33.0 ear  28.3 tf  59.3 key  22.2 junction  13.8 room  23.8
+-- N55 r55.0 (lattice nodes)
+   N55-1    (  27.50,  47.63) r  55.0  on rib (0.9)                      port  31.5 ear  15.4 tf 141.5 key  30.4 junction   0.0 room   0.0
+   N55-2    (  27.50, -47.63) r  55.0  on rib (0.9)                      port  31.5 ear  21.2 tf  51.2 key  30.4 junction   0.0 room   0.0
+   N55-3    ( -27.50,  47.63) r  55.0  on rib (0.9)                      port  39.3 ear  15.4 tf 141.5 key  30.4 junction   0.0 room   0.0
+   N55-4    ( -27.50, -47.63) r  55.0  on rib (0.9)                      port  39.3 ear  21.2 tf  51.2 key  30.4 junction   0.0 room   0.0
+-- N55-3 r55 (3 at 120 deg: two nodes + seam)
+   N55-3-1  (  27.50,  47.63) r  55.0  on rib (0.9)                      port  31.5 ear  15.4 tf 141.5 key  30.4 junction   0.0 room   0.0
+   N55-3-2  (  27.50, -47.63) r  55.0  on rib (0.9)                      port  31.5 ear  21.2 tf  51.2 key  30.4 junction   0.0 room   0.0
+   N55-3-3  ( -55.00,   0.00) r  55.0  on seam rib pair (3.2, glued)     port  50.9 ear  24.8 tf  91.0 key  13.0 junction   0.0 room   0.0
+-- K73 r73.0 (dovetail key blocks, '+')
+   K73-1    (  73.00,   0.00) r  73.0  on key block (10x10, bed to skin) port  12.9 ear  38.5 tf  92.5 key   0.0 junction  18.0 room  31.2
+   K73-2    ( -73.00,   0.00) r  73.0  on key block (10x10, bed to skin) port  68.9 ear  38.5 tf  92.5 key   0.0 junction  18.0 room  31.2
+   K73-3    (   0.00,  73.00) r  73.0  on key block (10x10, bed to skin) port  56.9 ear  51.8 tf 173.1 key   0.0 junction  22.3 room  38.6
+   K73-4    (   0.00, -73.00) r  73.0  on key block (10x10, bed to skin) port  56.9 ear  56.7 tf  55.7 key   0.0 junction  22.3 room  38.6
+-- E2 r72.8 (0-deg ribs y=+-47.63, mid-span x=+-55)
+   E2-1     (  55.00,  47.63) r  72.8  on rib (0.9)                      port  31.5 ear  21.5 tf 138.6 key  44.6 junction  27.5 room  47.6
+   E2-2     (  55.00, -47.63) r  72.8  on rib (0.9)                      port  31.5 ear  26.2 tf  43.4 key  44.6 junction  27.5 room  47.6
+   E2-3     ( -55.00,  47.63) r  72.8  on rib (0.9)                      port  59.9 ear  21.5 tf 138.6 key  44.6 junction  27.5 room  47.6
+   E2-4     ( -55.00, -47.63) r  72.8  on rib (0.9)                      port  59.9 ear  26.2 tf  43.4 key  44.6 junction  27.5 room  47.6
+-- B3 r49.5 (+-35,+-35) [flagged: 1 mm from front ear columns]
+   B3-1     (  35.00,  35.00) r  49.5  on rib (0.9)                      port  18.9 ear   1.0 tf 127.7 key  44.6 junction  14.7 room  25.4
+   B3-2     (  35.00, -35.00) r  49.5  on rib (0.9)                      port  18.9 ear   7.1 tf  59.6 key  44.6 junction  14.7 room  25.4
+   B3-3     ( -35.00,  35.00) r  49.5  on rib (0.9)                      port  36.2 ear   1.0 tf 127.7 key  44.6 junction  14.7 room  25.4
+   B3-4     ( -35.00, -35.00) r  49.5  on rib (0.9)                      port  36.2 ear   7.1 tf  59.6 key  44.6 junction  14.7 room  25.4
+
+== tie load: (p_b - p_c) x pi r_eff^2, split over n cords
+   dp   50 Pa  r_eff  80  total  1.01 N  per cord (4) 0.25 N
+   dp   50 Pa  r_eff 100  total  1.57 N  per cord (4) 0.39 N
+   dp  100 Pa  r_eff  80  total  2.01 N  per cord (4) 0.50 N
+   dp  100 Pa  r_eff 100  total  3.14 N  per cord (4) 0.79 N
+   dp  250 Pa  r_eff  80  total  5.03 N  per cord (4) 1.26 N
+   dp  250 Pa  r_eff 100  total  7.85 N  per cord (4) 1.96 N
+   dp  500 Pa  r_eff  80  total 10.05 N  per cord (4) 2.51 N
+   dp  500 Pa  r_eff 100  total 15.71 N  per cord (4) 3.93 N
+
+== hole layouts on R100 and at each layout's smallest allowed radius (pad Ø140)
+   2 x Ø24         r 100.0 area   905  edge-pad  17.5  patch-pad   7.5  spacing 200.0  overlap False letter True  ok True
+   2 x Ø24         r  94.5 area   905  edge-pad  12.0  patch-pad   2.0  spacing 189.0  overlap False letter True  ok True
+   2 x Ø28         r 100.0 area  1232  edge-pad  15.5  patch-pad   5.5  spacing 200.0  overlap False letter True  ok True
+   2 x Ø28         r  96.5 area  1232  edge-pad  12.0  patch-pad   2.0  spacing 193.0  overlap False letter True  ok True
+   4 x Ø17         r 100.0 area   908  edge-pad  21.0  patch-pad  11.0  spacing 141.4  overlap False letter False ok True
+   4 x Ø17         r  91.0 area   908  edge-pad  12.0  patch-pad   2.0  spacing 128.7  overlap False letter True  ok True
+   4 x Ø20         r 100.0 area  1257  edge-pad  19.5  patch-pad   9.5  spacing 141.4  overlap False letter False ok True
+   4 x Ø20         r  92.5 area  1257  edge-pad  12.0  patch-pad   2.0  spacing 130.8  overlap False letter False ok True
+   6 x Ø14         r 100.0 area   924  edge-pad  22.5  patch-pad  12.5  spacing 100.0  overlap False letter True  ok True
+   6 x Ø14         r  89.5 area   924  edge-pad  12.0  patch-pad   2.0  spacing  89.5  overlap False letter True  ok True
+   6 x Ø16         r 100.0 area  1206  edge-pad  21.5  patch-pad  11.5  spacing 100.0  overlap False letter True  ok True
+   6 x Ø16         r  90.5 area  1206  edge-pad  12.0  patch-pad   2.0  spacing  90.5  overlap False letter True  ok True
+   8 x Ø12         r 100.0 area   905  edge-pad  23.5  patch-pad  13.5  spacing  76.5  overlap False letter False ok True
+   8 x Ø12         r  88.5 area   905  edge-pad  12.0  patch-pad   2.0  spacing  67.7  overlap False letter True  ok True
+   8 x Ø14         r 100.0 area  1232  edge-pad  22.5  patch-pad  12.5  spacing  76.5  overlap False letter False ok True
+   8 x Ø14         r  89.5 area  1232  edge-pad  12.0  patch-pad   2.0  spacing  68.5  overlap False letter True  ok True
+   4 x 14x20 obl   r 100.0 area   952  edge-pad  22.5  patch-pad  12.5  spacing 141.4  overlap False letter False ok True
+   4 x 14x20 obl   r  89.5 area   952  edge-pad  12.0  patch-pad   2.0  spacing 126.6  overlap False letter True  ok True
+   6 x 12x18 obl   r 100.0 area  1111  edge-pad  23.5  patch-pad  13.5  spacing 100.0  overlap False letter True  ok True
+   6 x 12x18 obl   r  88.5 area  1111  edge-pad  12.0  patch-pad   2.0  spacing  88.5  overlap False letter True  ok True
+
+== pillow footprint radius r_f = sqrt(W / pi p_b), mm (p_b = shut-off)
+    9.9 V  p   694 Pa  r_f 110.8 (2.73 kg)   87.4 (1.70 kg)
+   11.0 V  p   857 Pa  r_f  99.7 (2.73 kg)   78.7 (1.70 kg)
+   12.2 V  p  1054 Pa  r_f  89.9 (2.73 kg)   70.9 (1.70 kg)
+
+== slack S (free sheet below the ridge per side); worst-arc factor 0.370
+   S  30  sheet 419x409  puff semi  9.5 worst 11.1  box margin x  22.3 y  27.3  rail gap  44.8
+   S  35  sheet 429x419  puff semi 11.1 worst 12.9  box margin x  20.5 y  25.5  rail gap  43.0
+   S  40  sheet 439x429  puff semi 12.7 worst 14.8  box margin x  18.6 y  23.6  rail gap  41.1
+   S  45  sheet 449x439  puff semi 14.3 worst 16.6  box margin x  16.8 y  21.8  rail gap  39.3
+   S  50  sheet 459x449  puff semi 15.9 worst 18.5  box margin x  14.9 y  19.9  rail gap  37.4
+   S  55  sheet 469x459  puff semi 17.5 worst 20.3  box margin x  13.1 y  18.1  rail gap  35.6
+   S  60  sheet 479x469  puff semi 19.1 worst 22.2  box margin x  11.2 y  16.2  rail gap  33.7
+   S  65  sheet 489x479  puff semi 20.7 worst 24.0  box margin x   9.4 y  14.4  rail gap  31.9
+   S  70  sheet 499x489  puff semi 22.3 worst 25.9  box margin x   7.5 y  12.5  rail gap  30.0
+   S  75  sheet 509x499  puff semi 23.9 worst 27.7  box margin x   5.7 y  10.7  rail gap  28.2
+   S  80  sheet 519x509  puff semi 25.5 worst 29.6  box margin x   3.8 y   8.8  rail gap  26.3
+   S  85  sheet 529x519  puff semi 27.1 worst 31.4  box margin x   2.0 y   7.0  rail gap  24.5
+   S  90  sheet 539x529  puff semi 28.6 worst 33.3  box margin x   0.1 y   5.1  rail gap  22.6
+   S  95  sheet 549x539  puff semi 30.2 worst 35.1  box margin x  -1.7 y   3.3  rail gap  20.8
+
+== slope that equals a resisting force F (theta = F / W)
+-- W = 26.8 N (2.73kg)
+   F 0.010 N   0.0214 deg    0.37 mm/m  =   0.4 cents (2.5 g)
+   F 0.025 N   0.0535 deg    0.93 mm/m  =   1.0 cents (2.5 g)
+   F 0.050 N   0.1070 deg    1.87 mm/m  =   2.0 cents (2.5 g)
+   F 0.100 N   0.2140 deg    3.74 mm/m  =   4.1 cents (2.5 g)
+   F 0.200 N   0.4280 deg    7.47 mm/m  =   8.2 cents (2.5 g)
+   F 0.500 N   1.0701 deg   18.68 mm/m  =  20.4 cents (2.5 g)
+-- W = 16.7 N (1.70kg)
+   F 0.010 N   0.0344 deg    0.60 mm/m  =   0.4 cents (2.5 g)
+   F 0.025 N   0.0859 deg    1.50 mm/m  =   1.0 cents (2.5 g)
+   F 0.050 N   0.1718 deg    3.00 mm/m  =   2.0 cents (2.5 g)
+   F 0.100 N   0.3437 deg    6.00 mm/m  =   4.1 cents (2.5 g)
+   F 0.200 N   0.6874 deg   12.00 mm/m  =   8.2 cents (2.5 g)
+   F 0.500 N   1.7184 deg   29.99 mm/m  =  20.4 cents (2.5 g)
+   1 m from rest, 2.73 kg: 1 mm/m F 0.0: 14.3 s, 1 mm/m F 0.025: 55.5 s, 1 mm/m F 0.05: stays s, 2 mm/m F 0.0: 10.1 s, 2 mm/m F 0.025: 13.8 s, 2 mm/m F 0.05: 39.2 s, 3 mm/m F 0.0: 8.2 s, 3 mm/m F 0.025: 9.9 s, 3 mm/m F 0.05: 13.4 s, 5 mm/m F 0.0: 6.4 s, 5 mm/m F 0.025: 7.1 s, 5 mm/m F 0.05: 8.1 s
+
+== manometer: 10 Pa = 1.0 mm (5 along a 1:5 tube), 25 Pa = 2.5 mm (13 along a 1:5 tube), 50 Pa = 5.1 mm (25 along a 1:5 tube), 100 Pa = 10.2 mm (51 along a 1:5 tube), 250 Pa = 25.5 mm (127 along a 1:5 tube), 500 Pa = 51.0 mm (255 along a 1:5 tube), 700 Pa = 71.4 mm (357 along a 1:5 tube), 850 Pa = 86.6 mm (433 along a 1:5 tube), 1050 Pa = 107.0 mm (535 along a 1:5 tube)
+
+== pads (Ø140): mass g, mu, film tent width beside the pad edge at dp 1000 Pa, T 50/100 N/m
+   PLA disc (printed, as built)     t 0.48  [9.1, 9.1] g  mu [0.25, 0.35]  tent [6.9, 9.8] mm  [mass sliced (PRINT_SETTINGS); mu unverified estimate]
+   Milk-jug HDPE                    t 0.50  [5.8, 8.8] g  mu [0.2, 0.31]  tent [7.1, 10.0] mm  [mu: SAE 2002-01-3104 HDPE/hardwood mu_k 0.20, mu_s 0.31; thickness 0.4-0.6 unverified]
+   Foam board 5 mm (paper faced)    t 5.00  [6.2, 9.2] g  mu [0.3, 0.5]  tent [22.4, 31.6] mm  [areal mass and mu unverified estimates]
+   Corrugated PP 4 mm               t 4.00  [7.7, 12.3] g  mu [0.2, 0.3]  tent [20.0, 28.3] mm  [areal mass and mu unverified estimates]
+
+== pillow heave stiffness ~ p_b 2 pi r_f |dr_f/dH| = 1.23 N/mm (126 g/mm) at 12.2 V; 200 g on the deck -> 1.6 mm drop
+
+wrote skirt_cfd/build/build_options.json

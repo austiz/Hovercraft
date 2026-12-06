@@ -1,0 +1,94 @@
+{
+ "case": "val_d24_h2_laminar",
+ "params": {
+  "keep": false,
+  "np": 1,
+  "model": "laminar",
+  "d": 0.024,
+  "holes": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "t": 0.00015,
+  "profile": "flat",
+  "h": 0.002,
+  "hc": 5e-05,
+  "h1": 0.001,
+  "peel_l": 0.0075,
+  "hcap": 0.008,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "x0": -0.037000000000000005,
+  "x1": 0.037000000000000005,
+  "Ly": 0.037000000000000005,
+  "dx_fine": 0.0005,
+  "dx_coarse": 0.003,
+  "nzg": 8,
+  "nzp": 10,
+  "Hp": 0.016,
+  "plen_margin": 0.004,
+  "iters": 450,
+  "T": 0.0,
+  "fsi_iters": 12,
+  "fsi_cfd_iters": 400,
+  "omega": 0.5,
+  "fsi_maxstep": 0.0003,
+  "fsi_tol_mm": 0.01,
+  "outlet_r": 0.036000000000000004,
+  "name": "val_d24_h2_laminar"
+ },
+ "cells": 99740,
+ "mesh_ok": true,
+ "history": [
+  {
+   "it": 0,
+   "Q": 91.93044059319999,
+   "Qin": 0.0,
+   "blister": 0.0
+  }
+ ],
+ "label": "final",
+ "Q_hole_Ls": 91.93044059319999,
+ "Q_inward_Ls": 0.0,
+ "Q_outward_Ls": 0.0,
+ "Q_outlet_Ls": 91.9503588594,
+ "Q_drift_pct": 6748.9113979194035,
+ "inward_fraction": 0.0,
+ "Cd_hole_vs_pout": 9.08786725195524,
+ "p_film_min_Pa": -36110304.239999995,
+ "p_floor_min_Pa": -38458235.4,
+ "p_floor_max_Pa": 22512297.84,
+ "area_film_subambient_mm2": 2795.500000000002,
+ "area_film_below_pout_minus10_mm2": 2795.500000000002,
+ "film_force_lift_N": -3908.7366676240954,
+ "p_seat_mean_Pa": -4416827.755471594,
+ "p_seat_min_Pa": -36110304.239999995,
+ "p_seat_inner_mean_Pa": -5999006.151531912,
+ "p_seat_inner_min_Pa": -36110304.239999995,
+ "p_seat_outer_mean_Pa": -2834649.359411276,
+ "p_seat_outer_min_Pa": -25946665.92,
+ "rim": [
+  {
+   "hole": [
+    0.0,
+    0.0
+   ],
+   "h_rim_min_mm": 1.9999999999999996,
+   "h_rim_max_mm": 2.0000000000000004,
+   "h_rim_mean_mm": 2.0000000000000004,
+   "A_curtain_mm2": 152.2642692732356,
+   "A_curtain_inner_mm2": 76.02654221687216,
+   "A_curtain_outer_mm2": 76.23772705636345,
+   "h_rim_inner_mid_mm": 2.0,
+   "h_rim_outer_mid_mm": 2.0
+  }
+ ],
+ "Cd_curtain": 27.263601755865718,
+ "Re_d": 322984.1951660841,
+ "blister_max_mm": 0.0,
+ "blister_min_mm": 0.0,
+ "wall_s": 300.8750193119049
+}

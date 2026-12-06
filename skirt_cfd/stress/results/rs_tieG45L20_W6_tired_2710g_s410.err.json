@@ -1,0 +1,13 @@
+{
+ "name": "rs_tieG45L20_W6_tired_2710g_s410",
+ "build": "rs550",
+ "fan": {
+  "model": "RS-550 + 5030 prop, line",
+  "rpm": 15210.0,
+  "stall_Pa": 291.38149619377157,
+  "free_Ls": 102.89117647058823,
+  "amps": 4.6
+ },
+ "error": "FloatingPointError('dynamic relaxation diverged at iteration 50 (p_b 262 Pa)')",
+ "run_s": 2.2067716121673584
+}

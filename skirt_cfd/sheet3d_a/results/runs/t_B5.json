@@ -1,0 +1,28 @@
+{
+ "model": "skirt3d_a",
+ "assumptions": [
+  "W (2641 g etc.) is the whole craft incl. sheet and pad; the deck system carries W - free sheet - pad.",
+  "COM height 20.1 mm above the deck top face (estimate from geometry_spec.json, not measured).",
+  "Free sheet = 480 x 470 minus a 13.0 mm wrap per side (taped up the 10.84 mm lip and round the ridge): 60.4 mm free past the ridge at mid-side.",
+  "Sheet edge pinned on the ridge outline (edge + 1.6 mm) at z = -10.84; the corners are a crammed parcel fold (last 92/97 mm of each side onto the ~35 mm corner arc). No self-contact.",
+  "LDPE 76 um, E 180 MPa, nu 0.45, 70 g/m^2, linear (SVK) up to any strain; tension-field wrinkling; no bending.",
+  "Wear pad Dia 140 x 0.48 PLA, E 3.5 GPa, nu 0.35, 9.15 g, bonded to the sheet centre (laminate, no wrinkling).",
+  "Floor flat, frictionless, rigid; film conductance floor h_min = 10 um (sheet-on-floor roughness; assumed, it only sets how sealed patches equilibrate, leak < 1e-4 L/s).",
+  "Rigid deck: height, roll, pitch free; x, y, yaw held (horizontal forces assumed reacted / symmetric).",
+  "Bag pressure uniform (no jet impingement from the port on the sheet); port loss 8 Pa at 13 L/s ~ Q^2.",
+  "Fan (real): p/pmax = 1 - 0.757x - 0.251x^3.74, x = Q/Qmax, pmax 1020 (V/12)^2 Pa, Qmax 28.5 (V/12) L/s (blower_curve.md digitised).",
+  "Fan current I = 3.30 (V/12)^2 (0.55 + 0.45 x) A: the free-air figure is from the datasheet; the shape vs flow is an UNVERIFIED assumption (no power curve found).",
+  "Hole law: orifice C_o + curtain C_c(h/d, Re_g) + near-field viscous excess, fitted to the 2-D axisymmetric OpenFOAM sweep (k-omega SST, parallel land); the film grid then supplies the land itself.",
+  "Film inertia: alpha_e = 1.1 on accelerating faces only, no pressure recovery (eta_r = 0), per CFD (no recovery at small gaps).",
+  "Near-hole sub-ambient suction ring (CFD: -1.36 x 1/2 rho v_rim^2 for Re_g > ~730) is NOT applied to the sheet (reported only).",
+  "Quasi-static: no flutter, no dynamic skirt modes, no surface roughness, no air compressibility.",
+  "Contact: softplus penalty k_c = 5e8 Pa/m (local), 2e8 Pa/m (global)."
+ ],
+ "wall_s": 85.82242679595947,
+ "results": [
+  {
+   "name": "B5@11.0V",
+   "error": "ValueError('zero-size array to reduction operation maximum which has no identity')"
+  }
+ ]
+}

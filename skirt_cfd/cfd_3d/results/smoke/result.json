@@ -1,0 +1,88 @@
+{
+ "case": "smoke",
+ "params": {
+  "keep": false,
+  "np": 1,
+  "model": "kOmegaSST",
+  "d": 0.024,
+  "holes": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "t": 0.00015,
+  "profile": "flat",
+  "h": 0.002,
+  "hc": 5e-05,
+  "h1": 0.001,
+  "peel_l": 0.0075,
+  "hcap": 0.008,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "x0": -0.037,
+  "x1": 0.037,
+  "Ly": 0.037,
+  "dx_fine": 0.0004,
+  "dx_coarse": 0.003,
+  "nzg": 8,
+  "nzp": 12,
+  "Hp": 0.02,
+  "plen_margin": 0.005,
+  "iters": 200,
+  "T": 0.0,
+  "fsi_iters": 12,
+  "fsi_cfd_iters": 400,
+  "omega": 0.5,
+  "fsi_maxstep": 0.0003,
+  "fsi_tol_mm": 0.01,
+  "outlet_r": 0.036,
+  "name": "smoke"
+ },
+ "cells": 121372,
+ "mesh_ok": true,
+ "history": [
+  {
+   "it": 0,
+   "Q": 2.0777582618099997,
+   "Qin": 0.08496462926800001,
+   "blister": 0.0
+  }
+ ],
+ "label": "final",
+ "Q_hole_Ls": 2.0777582618099997,
+ "Q_inward_Ls": 0.08496462926800001,
+ "Q_outward_Ls": 0.084046008764,
+ "Q_outlet_Ls": 1.9087517476399998,
+ "Q_drift_pct": 42.936067462576574,
+ "inward_fraction": 0.04089245165315077,
+ "Cd_hole_vs_pout": 0.2053986812544359,
+ "p_film_min_Pa": -187.71503639999997,
+ "p_floor_min_Pa": -154.4364972,
+ "p_floor_max_Pa": 300.8305572,
+ "area_film_subambient_mm2": 3303.955383774388,
+ "area_film_below_pout_minus10_mm2": 2033.6807895084503,
+ "film_force_lift_N": -0.16205240620434413,
+ "rim": [
+  {
+   "hole": [
+    0.0,
+    0.0
+   ],
+   "h_rim_min_mm": 1.9999999999999996,
+   "h_rim_max_mm": 2.0000000000000004,
+   "h_rim_mean_mm": 2.0000000000000004,
+   "A_curtain_mm2": 152.2642692732356,
+   "A_curtain_inner_mm2": 76.02654221687216,
+   "A_curtain_outer_mm2": 76.23772705636345,
+   "h_rim_inner_mid_mm": 2.0000000000000004,
+   "h_rim_outer_mid_mm": 2.0
+  }
+ ],
+ "Cd_curtain": 0.6161960437633076,
+ "Re_d": 7299.900616271213,
+ "blister_max_mm": 0.0,
+ "blister_min_mm": 0.0,
+ "wall_s": 337.0580532550812
+}

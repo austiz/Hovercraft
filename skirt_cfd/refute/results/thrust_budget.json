@@ -1,0 +1,78 @@
+{
+ "runin": 0.8904864440772172,
+ "rows": [
+  {
+   "TT": 6.0,
+   "F_need_N": 0.2225,
+   "Dmax_pmax150_N": 0.018,
+   "Fc_max_mu0.3_pmax150_N": 0.06,
+   "Dmax_pmax250_N": 0.118,
+   "Fc_max_mu0.3_pmax250_N": 0.39,
+   "Dmax_pmax400_N": 0.218,
+   "Fc_max_mu0.3_pmax400_N": 0.73
+  },
+  {
+   "TT": 9.0,
+   "F_need_N": 0.0989,
+   "Dmax_pmax150_N": 0.141,
+   "Fc_max_mu0.3_pmax150_N": 0.47,
+   "Dmax_pmax250_N": 0.241,
+   "Fc_max_mu0.3_pmax250_N": 0.8,
+   "Dmax_pmax400_N": 0.341,
+   "Fc_max_mu0.3_pmax400_N": 1.14
+  },
+  {
+   "TT": 12.0,
+   "F_need_N": 0.0556,
+   "Dmax_pmax150_N": 0.184,
+   "Fc_max_mu0.3_pmax150_N": 0.61,
+   "Dmax_pmax250_N": 0.284,
+   "Fc_max_mu0.3_pmax250_N": 0.95,
+   "Dmax_pmax400_N": 0.384,
+   "Fc_max_mu0.3_pmax400_N": 1.28
+  },
+  {
+   "TT": 15.0,
+   "F_need_N": 0.0356,
+   "Dmax_pmax150_N": 0.204,
+   "Fc_max_mu0.3_pmax150_N": 0.68,
+   "Dmax_pmax250_N": 0.304,
+   "Fc_max_mu0.3_pmax250_N": 1.01,
+   "Dmax_pmax400_N": 0.404,
+   "Fc_max_mu0.3_pmax400_N": 1.35
+  },
+  {
+   "TT": 18.0,
+   "F_need_N": 0.0247,
+   "Dmax_pmax150_N": 0.215,
+   "Fc_max_mu0.3_pmax150_N": 0.72,
+   "Dmax_pmax250_N": 0.315,
+   "Fc_max_mu0.3_pmax250_N": 1.05,
+   "Dmax_pmax400_N": 0.415,
+   "Fc_max_mu0.3_pmax400_N": 1.38
+  }
+ ],
+ "pillow_drag_N": {
+  "B1_axisym2": {
+   "mu0.2": 5.18,
+   "mu0.3": 7.77,
+   "mu0.4": 10.36
+  },
+  "B1_sheet3d_a_11V": {
+   "mu0.2": 3.61,
+   "mu0.3": 5.42,
+   "mu0.4": 7.22
+  },
+  "B2_sheet3d_a_11V": {
+   "mu0.2": 2.63,
+   "mu0.3": 3.95,
+   "mu0.4": 5.26
+  },
+  "B3_donut_3d_11V": {
+   "mu0.2": 0.49,
+   "mu0.3": 0.74,
+   "mu0.4": 0.98
+  }
+ },
+ "note": "'thrust margin 0.025 N' is the thrust a TT-18 run NEEDS (0.02-0.03 N), not the spare thrust. The spare thrust (largest constant drag the fan can still beat) is 0.12 N at TT 6 to 0.31 N at TT 18 (pmax 250), 0.02-0.21 at pmax 150, 0.22-0.41 at pmax 400, i.e. F_c <= ~0.06-1.4 N at mu 0.3. Any contact drag also has to be repeatable to within ~10% of F_need for the run time to be calibratable."
+}

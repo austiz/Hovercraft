@@ -1,0 +1,116 @@
+{
+ "name": "mesh_B1_h3.5",
+ "V": 12.2,
+ "W_g": 2641.0,
+ "mesh_h_mm": 3.5,
+ "converged": false,
+ "why": "outer Newton 2-cycles: the field solve at fixed globals stalls (inner maxit/stalled) because the near-sealed ring is a degenerate state; numbers are the bracket of the iterates, not an equilibrium",
+ "n_outer": 30,
+ "iterates_used": 15,
+ "p_b_Pa_range": [
+  892.15,
+  915.82
+ ],
+ "p_b_Pa_weighted": 895.8311171142468,
+ "H_mm_range": [
+  90.358,
+  90.781
+ ],
+ "H_mm_weighted": 90.52889063107145,
+ "pitch_deg_range": [
+  -1.0214,
+  0.1245
+ ],
+ "pitch_deg_weighted": -0.5389967196980102,
+ "roll_deg_range": [
+  -1.117,
+  0.0289
+ ],
+ "roll_deg_weighted": -1.074662711239409,
+ "Q_Ls_range_from_fan_curve": [
+  4.971316298537624,
+  5.8048827341637255
+ ],
+ "Q_Ls_weighted": 5.675685654420255,
+ "fan_current_A_unverified_range": [
+  2.139353106376041,
+  2.183510191505392
+ ],
+ "best_iterate": {
+  "k": 28,
+  "p_b_Pa": 895.57,
+  "H_mm": 90.533,
+  "pitch_deg": -0.541,
+  "roll_deg": -1.117,
+  "fan_residual_Pa": -0.77077,
+  "Fz_residual_N": 0.01937,
+  "inner": "maxit"
+ },
+ "Q_Ls_holes_range": [
+  5.557941566843172,
+  5.904382691333175
+ ],
+ "Q_Ls_holes_weighted": 5.6574313710381885,
+ "fan_current_A_unverified_at_Q_holes_weighted": 2.1756991495587683,
+ "Fz_residual_N_range": [
+  -0.61828,
+  3.00949
+ ],
+ "last_iterate_NOT_equilibrium": {
+  "p_b_Pa": 895.8251787989748,
+  "Q_Ls": 5.6128751435403235,
+  "Q_per_hole_Ls": [
+   3.0906467479918858,
+   2.5222283955484386
+  ],
+  "lip_bottom_height_mm": {
+   "centre": 90.5163152506958,
+   "min": 86.12334949300664,
+   "max": 94.90928100838495
+  },
+  "contact_force_N": 27.915466577592788,
+  "contact_area_cm2": 267.4840738663463,
+  "footprint_area_cm2_gap_lt_0p5mm": 331.9190268823987,
+  "film_lift_N": 3.368818576611667,
+  "min_gap_mm": -0.11786872535877474,
+  "min_gap_at_mm": [
+   -85.61172407835099,
+   -34.727382447661746
+  ],
+  "gap_at_holes": [
+   {
+    "min_mm": 0.01526947487326558,
+    "mean_mm": 1.8462136542309144,
+    "max_mm": 4.160955019188528,
+    "p_f_rim_mean_Pa": 219.39814357484886,
+    "Q_Ls": 3.0906467479918858
+   },
+   {
+    "min_mm": -0.013874604963260893,
+    "mean_mm": 1.3452246027804715,
+    "max_mm": 3.0710251317304023,
+    "p_f_rim_mean_Pa": 256.5344150939609,
+    "Q_Ls": 2.5222283955484386
+   }
+  ],
+  "tie_tension_N": [],
+  "centre": {
+   "gap_mm": 0.0024490430954995164,
+   "p_f_Pa": 133.05757539534434,
+   "contact_p_Pa": 770.090220659083,
+   "p_f_mean_r_lt_30mm_Pa": 132.85313226744321
+  },
+  "p_f_max_Pa": 954.8489405856064,
+  "plan_size_mm": [
+   354.6117229230567,
+   347.2098660492777
+  ],
+  "rule3a_margin_mm": 45.388277076943325,
+  "pad": {
+   "min_clearance_mm": -0.038092196320017035,
+   "mean_clearance_mm": 0.00047649964495085755,
+   "contact_force_N": 15.256812241276426
+  },
+  "vertical_balance_floor_over_W": 1.2387891205444819
+ }
+}

@@ -1,0 +1,90 @@
+
+== BLOWER build, tied centre, 2730 g
+  cushion/deck  holes     fan state     cushion    bag   bag/cushion   flow   gap mm  amps
+  1.00          6xD16.6   12.2 V         254 Pa   528 Pa   2.08    17.2 L/s   1.04   2.8
+  1.00          6xD16.6   11.0 V         254 Pa   455 Pa   1.79    14.8 L/s   0.89   2.2
+  1.00          6xD16.6   9.9 V          254 Pa   395 Pa   1.56    12.4 L/s   0.75   1.8
+  1.00          6xD16.6   9.9 V -10 %    254 Pa   376 Pa   1.48    11.5 L/s   0.69   1.6
+  1.00          6xD25     12.2 V         254 Pa   339 Pa   1.34    21.8 L/s   1.32   3.0
+  1.00          6xD25     11.0 V         254 Pa   316 Pa   1.25    18.7 L/s   1.13   2.4
+  1.00          6xD25     9.9 V          254 Pa   297 Pa   1.17    15.6 L/s   0.94   1.9
+  1.00          6xD25     9.9 V -10 %    254 Pa   292 Pa   1.15    14.7 L/s   0.89   1.7
+  1.00          6xD32     12.2 V         254 Pa   289 Pa   1.14    22.9 L/s   1.38   3.1
+  1.00          6xD32     11.0 V         254 Pa   279 Pa   1.10    19.6 L/s   1.18   2.5
+  1.00          6xD32     9.9 V          254 Pa   272 Pa   1.07    16.3 L/s   0.99   1.9
+  1.00          6xD32     9.9 V -10 %    254 Pa   270 Pa   1.06    15.5 L/s   0.93   1.7
+  1.00          8xD32     12.2 V         254 Pa   274 Pa   1.08    23.2 L/s   1.40   3.1
+  1.00          8xD32     11.0 V         254 Pa   268 Pa   1.06    19.8 L/s   1.20   2.5
+  1.00          8xD32     9.9 V          254 Pa   264 Pa   1.04    16.6 L/s   1.00   1.9
+  1.00          8xD32     9.9 V -10 %    254 Pa   263 Pa   1.04    15.7 L/s   0.95   1.7
+  0.85          6xD16.6   12.2 V         298 Pa   552 Pa   1.85    16.6 L/s   1.00   2.8
+  0.85          6xD16.6   11.0 V         298 Pa   480 Pa   1.61    14.0 L/s   0.84   2.2
+  0.85          6xD16.6   9.9 V          298 Pa   420 Pa   1.41    11.5 L/s   0.69   1.7
+  0.85          6xD16.6   9.9 V -10 %    298 Pa   401 Pa   1.34    10.5 L/s   0.63   1.5
+  0.85          6xD25     12.2 V         298 Pa   377 Pa   1.26    21.0 L/s   1.26   3.0
+  0.85          6xD25     11.0 V         298 Pa   354 Pa   1.19    17.6 L/s   1.07   2.4
+  0.85          6xD25     9.9 V          298 Pa   336 Pa   1.12    14.4 L/s   0.87   1.9
+  0.85          6xD25     9.9 V -10 %    298 Pa   330 Pa   1.11    13.3 L/s   0.80   1.6
+  0.85          6xD32     12.2 V         298 Pa   331 Pa   1.11    22.0 L/s   1.33   3.0
+  0.85          6xD32     11.0 V         298 Pa   321 Pa   1.08    18.5 L/s   1.12   2.4
+  0.85          6xD32     9.9 V          298 Pa   314 Pa   1.05    15.1 L/s   0.91   1.9
+  0.85          6xD32     9.9 V -10 %    298 Pa   311 Pa   1.04    14.0 L/s   0.84   1.7
+  0.85          8xD32     12.2 V         298 Pa   317 Pa   1.06    22.3 L/s   1.35   3.1
+  0.85          8xD32     11.0 V         298 Pa   312 Pa   1.04    18.8 L/s   1.13   2.4
+  0.85          8xD32     9.9 V          298 Pa   307 Pa   1.03    15.3 L/s   0.92   1.9
+  0.85          8xD32     9.9 V -10 %    298 Pa   306 Pa   1.03    14.2 L/s   0.86   1.7
+  0.70          6xD16.6   12.2 V         362 Pa   587 Pa   1.62    15.6 L/s   0.94   2.7
+  0.70          6xD16.6   11.0 V         362 Pa   515 Pa   1.42    12.8 L/s   0.78   2.1
+  0.70          6xD16.6   9.9 V          362 Pa   457 Pa   1.26    10.1 L/s   0.61   1.7
+  0.70          6xD16.6   9.9 V -10 %    362 Pa   437 Pa   1.21     9.0 L/s   0.54   1.5
+  0.70          6xD25     12.2 V         362 Pa   432 Pa   1.19    19.7 L/s   1.19   2.9
+  0.70          6xD25     11.0 V         362 Pa   409 Pa   1.13    16.1 L/s   0.97   2.3
+  0.70          6xD25     9.9 V          362 Pa   391 Pa   1.08    12.5 L/s   0.76   1.8
+  0.70          6xD25     9.9 V -10 %    362 Pa   385 Pa   1.06    11.2 L/s   0.67   1.5
+  0.70          6xD32     12.2 V         362 Pa   391 Pa   1.08    20.6 L/s   1.25   3.0
+  0.70          6xD32     11.0 V         362 Pa   381 Pa   1.05    16.9 L/s   1.02   2.3
+  0.70          6xD32     9.9 V          362 Pa   374 Pa   1.03    13.1 L/s   0.79   1.8
+  0.70          6xD32     9.9 V -10 %    362 Pa   371 Pa   1.03    11.7 L/s   0.71   1.6
+  0.70          8xD32     12.2 V         362 Pa   379 Pa   1.05    20.9 L/s   1.26   3.0
+  0.70          8xD32     11.0 V         362 Pa   373 Pa   1.03    17.1 L/s   1.03   2.3
+  0.70          8xD32     9.9 V          362 Pa   369 Pa   1.02    13.3 L/s   0.80   1.8
+  0.70          8xD32     9.9 V -10 %    362 Pa   368 Pa   1.01    11.9 L/s   0.72   1.6
+
+== RS-550 build, tied centre, 2710 g
+  cushion/deck  holes     fan state     cushion    bag   bag/cushion   flow   gap mm  amps
+  1.00          6xD16.6   fresh          252 Pa   386 Pa   1.53    12.0 L/s   0.73   6.3
+  1.00          6xD16.6   nominal        252 Pa   331 Pa   1.32     9.3 L/s   0.56   5.4
+  1.00          6xD16.6   tired          252 Pa   277 Pa   1.10     5.2 L/s   0.31   4.6
+  1.00          6xD25     fresh          252 Pa   346 Pa   1.37    22.9 L/s   1.39   6.3
+  1.00          6xD25     nominal        252 Pa   305 Pa   1.21    17.2 L/s   1.04   5.4
+  1.00          6xD25     tired          252 Pa   266 Pa   1.06     8.8 L/s   0.54   4.6
+  1.00          6xD32     fresh          252 Pa   316 Pa   1.25    30.9 L/s   1.87   6.3
+  1.00          6xD32     nominal        252 Pa   286 Pa   1.14    22.7 L/s   1.37   5.4
+  1.00          6xD32     tired          252 Pa   260 Pa   1.03    10.9 L/s   0.66   4.6
+  1.00          8xD32     fresh          252 Pa   299 Pa   1.19    35.3 L/s   2.14   6.3
+  1.00          8xD32     nominal        252 Pa   276 Pa   1.10    25.5 L/s   1.55   5.4
+  1.00          8xD32     tired          252 Pa   257 Pa   1.02    11.8 L/s   0.71   4.6
+  0.85          6xD16.6   fresh          296 Pa   393 Pa   1.33    10.2 L/s   0.62   6.3
+  0.85          6xD16.6   nominal        296 Pa   339 Pa   1.15     6.8 L/s   0.41   5.4
+  0.85          6xD16.6   tired         cannot hold the cushion (296 Pa > shut-off 291 Pa)
+  0.85          6xD25     fresh          296 Pa   361 Pa   1.22    18.9 L/s   1.15   6.3
+  0.85          6xD25     nominal        296 Pa   322 Pa   1.09    12.1 L/s   0.73   5.4
+  0.85          6xD25     tired         cannot hold the cushion (296 Pa > shut-off 291 Pa)
+  0.85          6xD32     fresh          296 Pa   338 Pa   1.14    25.0 L/s   1.51   6.3
+  0.85          6xD32     nominal        296 Pa   312 Pa   1.05    15.2 L/s   0.92   5.4
+  0.85          6xD32     tired         cannot hold the cushion (296 Pa > shut-off 291 Pa)
+  0.85          8xD32     fresh          296 Pa   326 Pa   1.10    28.2 L/s   1.71   6.3
+  0.85          8xD32     nominal        296 Pa   307 Pa   1.04    16.7 L/s   1.01   5.4
+  0.85          8xD32     tired         cannot hold the cushion (296 Pa > shut-off 291 Pa)
+  0.70          6xD16.6   fresh          360 Pa   404 Pa   1.12     6.9 L/s   0.42   6.3
+  0.70          6xD16.6   nominal        360 Pa   360 Pa   1.00     0.5 L/s   0.03   5.4
+  0.70          6xD16.6   tired         cannot hold the cushion (360 Pa > shut-off 291 Pa)
+  0.70          6xD25     fresh          360 Pa   386 Pa   1.07    12.1 L/s   0.73   6.3
+  0.70          6xD25     nominal        360 Pa   360 Pa   1.00     0.5 L/s   0.03   5.4
+  0.70          6xD25     tired         cannot hold the cushion (360 Pa > shut-off 291 Pa)
+  0.70          6xD32     fresh          360 Pa   375 Pa   1.04    15.1 L/s   0.91   6.3
+  0.70          6xD32     nominal        360 Pa   360 Pa   1.00     0.5 L/s   0.03   5.4
+  0.70          6xD32     tired         cannot hold the cushion (360 Pa > shut-off 291 Pa)
+  0.70          8xD32     fresh          360 Pa   370 Pa   1.03    16.5 L/s   1.00   6.3
+  0.70          8xD32     nominal        360 Pa   360 Pa   1.00     0.5 L/s   0.03   5.4
+  0.70          8xD32     tired         cannot hold the cushion (360 Pa > shut-off 291 Pa)

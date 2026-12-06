@@ -1,0 +1,220 @@
+chamferS4_9.9_2730         Fc   2.00 N drag 0.40-0.80  Q 10.94  p_b   434  I 1.71  corner gap 0.0  side 0.0  plen 1  plan 357x348  lip 53.8  ties [2.42, 2.76, 2.04, 2.22]  conv True r 0.2
+rectS4_9.9_2730            Fc   2.95 N drag 0.59-1.18  Q 11.13  p_b   432  I 1.71  corner gap 0.0  side 0.0  plen 1  plan 357x351  lip 54.1  ties [2.41, 2.81, 2.02, 2.2]  conv True r -2.8
+rect_9.9_2730              ERROR IndexError('index 0 is out of bounds for axis 0 with size 0')
+trimS4_11.0_2641           Fc   1.64 N drag 0.33-0.66  Q 10.84  p_b   430  I 2.04  corner gap 0.0  side 0.0  plen 1  plan 357x348  lip 53.7  ties [2.4, 2.79, 2.03, 2.22]  conv False r 144.6
+trimS4_9.9_2730            Fc   1.63 N drag 0.33-0.65  Q 10.81  p_b   438  I 1.70  corner gap 0.0  side 0.0  plen 1  plan 357x348  lip 53.5  ties [2.39, 2.79, 2.03, 2.22]  conv True r -1.0
+valB3_rect_11.0_2641       Fc   2.44 N drag 0.49-0.98  Q 12.86  p_b   514  I 2.14  corner gap 0.0  side 0.0  plen 1  plan 353x350  lip 57.8  ties [3.51, 3.2, 3.68, 3.58]  conv True r 0.4
+
+ties
+{
+ "S4": [
+  {
+   "x": 34.87,
+   "y": -34.87,
+   "L_mm": 25.0,
+   "r_mm": 49.3,
+   "angle_deg": -45.0,
+   "ear_centre_mm": 12.0,
+   "ear_surface_mm": 7.0,
+   "port_mm": 20.4
+  },
+  {
+   "x": -34.87,
+   "y": -34.87,
+   "L_mm": 25.0,
+   "r_mm": 49.3,
+   "angle_deg": -135.0,
+   "ear_centre_mm": 12.0,
+   "ear_surface_mm": 7.0,
+   "port_mm": 38.2
+  },
+  {
+   "x": 34.87,
+   "y": 47.63,
+   "L_mm": 25.0,
+   "r_mm": 59.0,
+   "angle_deg": 53.8,
+   "ear_centre_mm": 18.6,
+   "ear_surface_mm": 13.6,
+   "port_mm": 33.1
+  },
+  {
+   "x": -34.87,
+   "y": 47.63,
+   "L_mm": 25.0,
+   "r_mm": 59.0,
+   "angle_deg": 126.2,
+   "ear_centre_mm": 18.6,
+   "ear_surface_mm": 13.6,
+   "port_mm": 46.3
+  }
+ ],
+ "E1": [
+  {
+   "x": 13.75,
+   "y": 47.63,
+   "L_mm": 25.0,
+   "r_mm": 49.6,
+   "angle_deg": 73.9,
+   "ear_centre_mm": 29.0,
+   "ear_surface_mm": 24.0,
+   "port_mm": 33.1
+  },
+  {
+   "x": 13.75,
+   "y": -47.63,
+   "L_mm": 25.0,
+   "r_mm": 49.6,
+   "angle_deg": -73.9,
+   "ear_centre_mm": 33.3,
+   "ear_surface_mm": 28.3,
+   "port_mm": 33.1
+  },
+  {
+   "x": -13.75,
+   "y": 47.63,
+   "L_mm": 25.0,
+   "r_mm": 49.6,
+   "angle_deg": 106.1,
+   "ear_centre_mm": 29.0,
+   "ear_surface_mm": 24.0,
+   "port_mm": 35.0
+  },
+  {
+   "x": -13.75,
+   "y": -47.63,
+   "L_mm": 25.0,
+   "r_mm": 49.6,
+   "angle_deg": -106.1,
+   "ear_centre_mm": 33.3,
+   "ear_surface_mm": 28.3,
+   "port_mm": 35.0
+  }
+ ],
+ "D67": [
+  {
+   "x": 47.63,
+   "y": 47.63,
+   "L_mm": 25.0,
+   "r_mm": 67.4,
+   "angle_deg": 45.0,
+   "ear_centre_mm": 21.9,
+   "ear_surface_mm": 16.9,
+   "port_mm": 33.1
+  },
+  {
+   "x": 47.63,
+   "y": -47.63,
+   "L_mm": 25.0,
+   "r_mm": 67.4,
+   "angle_deg": -45.0,
+   "ear_centre_mm": 27.3,
+   "ear_surface_mm": 22.3,
+   "port_mm": 33.1
+  },
+  {
+   "x": -47.63,
+   "y": 47.63,
+   "L_mm": 25.0,
+   "r_mm": 67.4,
+   "angle_deg": 135.0,
+   "ear_centre_mm": 21.9,
+   "ear_surface_mm": 16.9,
+   "port_mm": 56.0
+  },
+  {
+   "x": -47.63,
+   "y": -47.63,
+   "L_mm": 25.0,
+   "r_mm": 67.4,
+   "angle_deg": -135.0,
+   "ear_centre_mm": 27.3,
+   "ear_surface_mm": 22.3,
+   "port_mm": 56.0
+  }
+ ],
+ "K73": [
+  {
+   "x": 73.0,
+   "y": 0.0,
+   "L_mm": 25.0,
+   "r_mm": 73.0,
+   "angle_deg": 0.0,
+   "ear_centre_mm": 43.5,
+   "ear_surface_mm": 38.5,
+   "port_mm": 14.5
+  },
+  {
+   "x": -73.0,
+   "y": 0.0,
+   "L_mm": 25.0,
+   "r_mm": 73.0,
+   "angle_deg": 180.0,
+   "ear_centre_mm": 43.5,
+   "ear_surface_mm": 38.5,
+   "port_mm": 70.5
+  },
+  {
+   "x": 0.0,
+   "y": 73.0,
+   "L_mm": 25.0,
+   "r_mm": 73.0,
+   "angle_deg": 90.0,
+   "ear_centre_mm": 56.8,
+   "ear_surface_mm": 51.8,
+   "port_mm": 58.5
+  },
+  {
+   "x": 0.0,
+   "y": -73.0,
+   "L_mm": 25.0,
+   "r_mm": 73.0,
+   "angle_deg": -90.0,
+   "ear_centre_mm": 61.7,
+   "ear_surface_mm": 56.7,
+   "port_mm": 58.5
+  }
+ ],
+ "T35": [
+  {
+   "x": 35.0,
+   "y": 35.0,
+   "L_mm": 25.0,
+   "r_mm": 49.5,
+   "angle_deg": 45.0,
+   "ear_centre_mm": 6.0,
+   "ear_surface_mm": 1.0,
+   "port_mm": 20.5
+  },
+  {
+   "x": 35.0,
+   "y": -35.0,
+   "L_mm": 25.0,
+   "r_mm": 49.5,
+   "angle_deg": -45.0,
+   "ear_centre_mm": 12.1,
+   "ear_surface_mm": 7.1,
+   "port_mm": 20.5
+  },
+  {
+   "x": -35.0,
+   "y": 35.0,
+   "L_mm": 25.0,
+   "r_mm": 49.5,
+   "angle_deg": 135.0,
+   "ear_centre_mm": 6.0,
+   "ear_surface_mm": 1.0,
+   "port_mm": 38.4
+  },
+  {
+   "x": -35.0,
+   "y": -35.0,
+   "L_mm": 25.0,
+   "r_mm": 49.5,
+   "angle_deg": -135.0,
+   "ear_centre_mm": 12.1,
+   "ear_surface_mm": 7.1,
+   "port_mm": 38.4
+  }
+ ]
+}

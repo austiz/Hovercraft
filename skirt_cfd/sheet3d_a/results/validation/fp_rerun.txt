@@ -1,0 +1,102 @@
+R_a=181.4 mm  L=246.4 mm  w_pad=5.84 Pa  w_film=0.69 Pa  A_h=905 mm^2  R_s=79 mm
+  SEALED (start-from-rest) states, Q ~ 0, p_b = shut-off:
+    V=12.2 p_b(shut-off)= 1054 Pa  contact r_c=  89.8 mm  sqrt(W/pi p_b)=  90.0 mm  hole spans 88-112 mm  T_f=113.6 N/m  H_a=98.3 mm  F_c=26.80 N  cost=3.3e-26  -> holes PARTLY covered (3-D question)
+    V=11.0 p_b(shut-off)=  857 Pa  contact r_c=  99.6 mm  sqrt(W/pi p_b)=  99.8 mm  hole spans 88-112 mm  T_f=83.3 N/m  H_a=94.3 mm  F_c=26.80 N  cost=7.4e-22  -> holes PARTLY covered (3-D question)
+    V= 9.9 p_b(shut-off)=  694 Pa  contact r_c= 110.6 mm  sqrt(W/pi p_b)= 110.9 mm  hole spans 88-112 mm  T_f=59.2 N/m  H_a=89.5 mm  F_c=26.80 N  cost=1.3e-20  -> holes PARTLY covered (3-D question)
+  skirt branch at 12.2 V (r_h=100 mm): Q[L/s] p_b p_c(req) dp_req F_c[N] h_ring[mm] T_f H_a[mm]
+    Q=  0.15 p_b= 1049 p_c=    1 dp_req= 1047.7 F_c= 26.76 h_ring=0.451 T=112.8 H_a= 98.2
+    Q=  0.19 p_b= 1047 p_c=    1 dp_req= 1045.8 F_c= 26.75 h_ring=0.445 T=112.5 H_a= 98.2
+    Q=  0.25 p_b= 1045 p_c=    2 dp_req= 1043.4 F_c= 26.74 h_ring=0.439 T=112.2 H_a= 98.1
+    Q=  0.31 p_b= 1043 p_c=    3 dp_req= 1040.2 F_c= 26.71 h_ring=0.430 T=111.8 H_a= 98.1
+    Q=  0.40 p_b= 1040 p_c=    4 dp_req= 1036.1 F_c= 26.68 h_ring=0.420 T=111.4 H_a= 98.0
+    Q=  0.51 p_b= 1036 p_c=    5 dp_req= 1030.6 F_c= 26.64 h_ring=0.406 T=110.7 H_a= 98.0
+    Q=  0.65 p_b= 1030 p_c=    7 dp_req= 1023.3 F_c= 26.57 h_ring=0.389 T=109.9 H_a= 97.9
+    Q=  0.84 p_b= 1024 p_c=   10 dp_req= 1013.4 F_c= 26.46 h_ring=0.368 T=108.9 H_a= 97.8
+    Q=  1.07 p_b= 1015 p_c=   16 dp_req=  999.3 F_c= 26.28 h_ring=0.342 T=107.6 H_a= 97.6
+    Q=  1.37 p_b= 1004 p_c=   26 dp_req=  978.3 F_c= 25.95 h_ring=0.311 T=105.9 H_a= 97.4
+    Q=  1.75 p_b=  990 p_c=   46 dp_req=  944.7 F_c= 25.31 h_ring=0.274 T=103.8 H_a= 97.2
+    Q=  2.24 p_b=  973 p_c=   88 dp_req=  885.1 F_c= 23.95 h_ring=0.235 T=101.0 H_a= 96.8
+    Q=  2.86 p_b=  950 p_c=  179 dp_req=  771.1 F_c= 20.99 h_ring=0.198 T= 97.5 H_a= 96.4
+    Q=  3.65 p_b=  921 p_c=  354 dp_req=  567.1 F_c= 15.31 h_ring=0.174 T= 93.1 H_a= 95.9
+    Q=  4.67 p_b=  883 p_c=  590 dp_req=  293.7 F_c=  7.54 h_ring=0.171 T= 87.4 H_a= 95.1
+    Q=  5.97  no skirt equilibrium (cost 3.3e-06)
+    Q=  7.64  no skirt equilibrium (cost 5.8e-05)
+    -> no contact-free state on this branch
+  V=12.2 law=orifice: no equilibrium on the branch
+  V=12.2 hole_law=ring N_h=2 r_h=100mm eta=0.0  -> PAD+FILM ON FLOOR   (resid 6.6e-07)
+    p_b=952 Pa  p_c=168 Pa  hole loss=783.7 Pa  Q=2.80 L/s  T_f=97.9 N/m
+    centre gap h0=0.000 mm  gap at hole ring=0.201 mm  gap where p=p_c/2: 0.265 mm @ r=101.1 mm
+    contact force F_c=21.33 N  (x mu 0.3 = 6.398 N drag)  p_min under film=-0 Pa
+    footprint: r(p=p_c/2)=101.1 mm, r(z=1mm)=109.0 mm, sqrt(W/pi p_b)=94.7 mm
+    deck edge height H_a=96.5 mm, bulge max r=184.5 mm (R_a 181.4), deck balance 26.65 N vs W 26.8 N
+    Re_h(ring)=295  U_ring=22.2 m/s  U_curtain=92.5 m/s
+    strip: H=102 mm R_c=88 mm dr_f/dH=-2.07 GM above lip=376 mm
+    profile r[mm]: gap[mm], p[Pa]: 0:0.000,168; 35:0.000,168; 70:0.000,168; 85:0.000,168; 95:0.019,168; 100:0.201,168; 102:0.328,47; 105:0.583,11; 110:1.185,2; 115:2.008,0; 120:3.056,0; 130:5.877,0; 140:9.881,0
+  V=12.2 hole_law=curtain N_h=2 r_h=100mm eta=0.0  -> PAD+FILM ON FLOOR   (resid 2.1e-07)
+    p_b=1009 Pa  p_c=21 Pa  hole loss=988.5 Pa  Q=1.23 L/s  T_f=106.7 N/m
+    centre gap h0=0.000 mm  gap at hole ring=0.325 mm  gap where p=p_c/2: 0.438 mm @ r=101.4 mm
+    contact force F_c=26.11 N  (x mu 0.3 = 7.834 N drag)  p_min under film=-0 Pa
+    footprint: r(p=p_c/2)=101.4 mm, r(z=1mm)=106.8 mm, sqrt(W/pi p_b)=91.9 mm
+    deck edge height H_a=97.5 mm, bulge max r=184.3 mm (R_a 181.4), deck balance 26.65 N vs W 26.8 N
+    Re_h(ring)=130  U_ring=6.0 m/s  U_curtain=25.1 m/s
+    strip: H=103 mm R_c=90 mm dr_f/dH=-2.10 GM above lip=381 mm
+    profile r[mm]: gap[mm], p[Pa]: 0:0.000,21; 35:0.000,21; 70:0.000,21; 85:0.000,21; 95:0.056,21; 100:0.325,21; 102:0.493,7; 105:0.811,2; 110:1.511,0; 115:2.426,0; 120:3.560,0; 130:6.549,0; 140:10.720,0
+  V=12.2 hole_law=full N_h=2 r_h=100mm eta=0.0  -> PAD+FILM ON FLOOR   (resid 3.1e-09)
+    p_b=1022 Pa  p_c=11 Pa  hole loss=1010.7 Pa  Q=0.88 L/s  T_f=108.6 N/m
+    centre gap h0=0.000 mm  gap at hole ring=0.363 mm  gap where p=p_c/2: 0.478 mm @ r=101.3 mm
+    contact force F_c=26.43 N  (x mu 0.3 = 7.928 N drag)  p_min under film=-0 Pa
+    footprint: r(p=p_c/2)=101.3 mm, r(z=1mm)=106.4 mm, sqrt(W/pi p_b)=91.4 mm
+    deck edge height H_a=97.7 mm, bulge max r=184.2 mm (R_a 181.4), deck balance 26.65 N vs W 26.8 N
+    Re_h(ring)=93  U_ring=3.9 m/s  U_curtain=16.2 m/s
+    strip: H=103 mm R_c=91 mm dr_f/dH=-2.11 GM above lip=382 mm
+    profile r[mm]: gap[mm], p[Pa]: 0:0.000,11; 35:0.000,11; 70:0.000,11; 85:0.000,11; 95:0.072,11; 100:0.363,11; 102:0.540,4; 105:0.870,1; 110:1.590,0; 115:2.523,0; 120:3.675,0; 130:6.698,0; 140:10.909,0
+  skirt branch at 11.0 V (r_h=100 mm): Q[L/s] p_b p_c(req) dp_req F_c[N] h_ring[mm] T_f H_a[mm]
+    Q=  0.15  no skirt equilibrium (cost 4.7e-05)
+    Q=  0.19  no skirt equilibrium (cost 5.7e-05)
+    Q=  0.24  no skirt equilibrium (cost 7.1e-05)
+    Q=  0.31  no skirt equilibrium (cost 5.4e-06)
+    Q=  0.39  no skirt equilibrium (cost 2.7e-07)
+    Q=  0.50  no skirt equilibrium (cost 1.9e-07)
+    Q=  0.64  no skirt equilibrium (cost 1.1e-04)
+    Q=  0.81  no skirt equilibrium (cost 1.3e-05)
+    Q=  1.03  no skirt equilibrium (cost 1.5e-06)
+    Q=  1.31 p_b=  814 p_c=  808 dp_req=    6.2 F_c=  0.07 h_ring=0.126 T= 76.9 H_a= 93.4
+    Q=  1.67  no skirt equilibrium (cost 3.9e-06)
+    Q=  2.12  no skirt equilibrium (cost 7.3e-05)
+    -> no contact-free state on this branch
+  V=11.0 law=orifice: no equilibrium on the branch
+  V=11.0 law=ring: no equilibrium on the branch
+  V=11.0 law=curtain: no equilibrium on the branch
+  V=11.0 law=full: no equilibrium on the branch
+  skirt branch at 9.9 V (r_h=100 mm): Q[L/s] p_b p_c(req) dp_req F_c[N] h_ring[mm] T_f H_a[mm]
+    Q=  0.15  no skirt equilibrium (cost 7.4e-03)
+    Q=  0.19  no skirt equilibrium (cost 7.0e-03)
+    Q=  0.24  no skirt equilibrium (cost 7.6e-03)
+    Q=  0.30  no skirt equilibrium (cost 5.9e-03)
+    Q=  0.39  no skirt equilibrium (cost 6.6e-03)
+    Q=  0.49  no skirt equilibrium (cost 6.2e-03)
+    Q=  0.62  no skirt equilibrium (cost 6.5e-03)
+    Q=  0.78  no skirt equilibrium (cost 6.8e-03)
+    Q=  0.99  no skirt equilibrium (cost 7.3e-03)
+    Q=  1.25  no skirt equilibrium (cost 7.9e-03)
+    Q=  1.58  no skirt equilibrium (cost 8.9e-03)
+    Q=  2.00  no skirt equilibrium (cost 1.0e-02)
+    Q=  2.54  no skirt equilibrium (cost 1.2e-02)
+    Q=  3.21  no skirt equilibrium (cost 1.5e-02)
+    Q=  4.06  no skirt equilibrium (cost 2.0e-02)
+    Q=  5.15  no skirt equilibrium (cost 2.7e-02)
+    Q=  6.51  no skirt equilibrium (cost 3.8e-02)
+    Q=  8.24  no skirt equilibrium (cost 5.9e-02)
+    Q= 10.43  no skirt equilibrium (cost 9.0e-02)
+    Q= 13.21  no skirt equilibrium (cost 1.5e-01)
+    Q= 16.72  no skirt equilibrium (cost 2.6e-01)
+    Q= 21.16  no skirt equilibrium (cost 4.4e-01)
+    -> no contact-free state on this branch
+  V=9.9 law=orifice: no equilibrium on the branch
+  V=9.9 law=ring: no equilibrium on the branch
+  V=9.9 law=curtain: no equilibrium on the branch
+  V=9.9 law=full: no equilibrium on the branch
+
+real	7m35.889s
+user	0m0.015s
+sys	0m0.016s

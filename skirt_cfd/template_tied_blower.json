@@ -1,0 +1,37 @@
+{
+  "_about": "Race build (blower) skirt: the TIED CENTRE, from skirt_cfd/SKIRT_SPEC.md and final_skirt.json. node tools/skirt_cut_template.js --config skirt_cfd/template_tied_blower.json writes skirt_cut_template.pdf.",
+  "_frame": "Deck frame, mm, seen from above: +x the craft's right, +y its front. SKIRT_SPEC.md's frame is x forward, y left: deck x = -y_spec, deck y = x_spec.",
+  "name": "Race build (blower), tied centre: 6 x Ø28 round skirt_pad",
+  "sheet": {
+    "_outline": "the deck edge grown 75 mm all round (SKIRT_SPEC.md 'Sheet'); x and y follow from it",
+    "outline": "deck_offset",
+    "offset": 75,
+    "x": 480,
+    "y": 470
+  },
+  "_holes": "SK_HOLE_N 6 x SK_HOLE_D 28 on SK_HOLE_R 95, the first on +x (the craft's right), 60 degrees apart: the ring skirt_gauge traces. The tool checks them against the .scad. Ø28 because in the 3-D runs Ø25 left the corners dragging at every weight and pack voltage. later 30: only if it still drags (the runs floated at Ø28 and Ø32, but Ø32 would come 9 mm from the pad, under the tool's 10 mm, so Ø30 is the largest that keeps it).",
+  "holes": [
+    { "x": 95,    "y": 0,       "d": 28, "later": [30] },
+    { "x": 47.5,  "y": 82.27242,  "d": 28, "later": [30] },
+    { "x": -47.5, "y": 82.27242,  "d": 28, "later": [30] },
+    { "x": -95,   "y": 0,       "d": 28, "later": [30] },
+    { "x": -47.5, "y": -82.27242, "d": 28, "later": [30] },
+    { "x": 47.5,  "y": -82.27242, "d": 28, "later": [30] }
+  ],
+  "patch": 0,
+  "_pad": "pad_d null = WEAR_PAD_D (skirt_pad's disc); pad_fix screws = skirt_pad on 4 x M4 x 10 into the bdeck quarters' pillars, screw points from skp_nodes()",
+  "pad_d": null,
+  "pad_fix": "screws",
+  "port": "blower",
+  "material": {
+    "film": "clear virgin LLDPE (Uline S-12949C contractor bag panel, ~70 g/m2)",
+    "gauge": "3 mil (0.076 mm)",
+    "tape": "clear packing tape",
+    "lip_tape": "30 mm strips: the 1.88 in DuPont Tyvek tape slit to 30 mm, or blue Tuck Tape 21908"
+  },
+  "notes": [
+    "Measure the film first: a 100 x 100 mm piece should weigh 0.70 g (3 mil). Thicker film was not modelled.",
+    "Holes Ø28 +/- 0.5, centres within +/- 1 mm. With the film already on the craft, skirt_gauge on the pad's centre peg traces the same six Ø28 circles.",
+    "Let the taped skirt sit 24 h, ideally 72 h, before impound. Then slide the packs until the assembly BAL line reads (0, 0) +/- 1 mm and run SKIRT_SPEC.md's bench tests. Simulated only: nothing here is bench-tested yet."
+  ]
+}

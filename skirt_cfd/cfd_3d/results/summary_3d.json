@@ -1,0 +1,2481 @@
+[
+ {
+  "case": "fsi_contact_d24_dp200_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.00028890466600000475,
+  "Q_inward_Ls": 0.00014326506256800002,
+  "Q_outward_Ls": 0.000145640666464,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 2003.3556951966664,
+  "inward_fraction": 0.49589044217097433,
+  "Cd_hole_vs_pout": 3.4978631856406074e-05,
+  "p_film_min_Pa": 699.1588536,
+  "p_floor_min_Pa": 699.1588536,
+  "p_floor_max_Pa": 900.0067164,
+  "area_film_subambient_mm2": 0.0,
+  "area_film_below_pout_minus10_mm2": 0.0,
+  "film_force_lift_N": 10.84423621683886,
+  "p_seat_mean_Pa": 878.3360316987696,
+  "p_seat_min_Pa": 855.4972428,
+  "p_seat_inner_mean_Pa": 878.4266890262552,
+  "p_seat_inner_min_Pa": 855.4972428,
+  "p_seat_outer_mean_Pa": 878.2453743712837,
+  "p_seat_outer_min_Pa": 855.5540448,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.04999999999999999,
+    "h_rim_max_mm": 0.05000000000000002,
+    "h_rim_mean_mm": 0.05000000000000002,
+    "A_curtain_mm2": 3.80660673183089,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 1.9059431764090866,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 0.05
+   }
+  ],
+  "Cd_curtain": 0.004197435822768729,
+  "Re_d": 1.0150244078634392,
+  "blister_max_mm": 4.743384504624082e-17,
+  "blister_min_mm": 0.0,
+  "fsi_converged_dh_mm": 2.0328790734103208e-17,
+  "contact_area_mm2": 7388.0,
+  "wall_s": 1037.046472787857,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 700,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.000288866420000003,
+    "Qin": 0.000143249409346,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 0.00028887653999999484,
+    "Qin": 0.00014325261883399998,
+    "blister": 2.0328790734103208e-17,
+    "max_dh_mm": 4.743384504624082e-17,
+    "Ac": 3.80660673183089
+   },
+   {
+    "it": 2,
+    "Q": 0.000288889992,
+    "Qin": 0.000143258797176,
+    "blister": 3.3881317890172014e-17,
+    "max_dh_mm": 2.710505431213761e-17,
+    "Ac": 3.80660673183089
+   },
+   {
+    "it": 3,
+    "Q": 0.000288899271999993,
+    "Qin": 0.000143262661544,
+    "blister": 4.0657581468206416e-17,
+    "max_dh_mm": 2.0328790734103208e-17,
+    "Ac": 3.80660673183089
+   },
+   {
+    "it": 4,
+    "Q": 0.00028890466600000475,
+    "Qin": 0.00014326506256800002,
+    "blister": 4.743384504624082e-17,
+    "max_dh_mm": 2.0328790734103208e-17,
+    "Ac": 3.80660673183089
+   }
+  ]
+ },
+ {
+  "case": "fsi_contact_d24_dp200_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 0.000288866420000003,
+  "Q_inward_Ls": 0.000143249409346,
+  "Q_outward_Ls": 0.000145623100568,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 5983.971761065141,
+  "inward_fraction": 0.49590190976853077,
+  "Cd_hole_vs_pout": 3.497400128822397e-05,
+  "p_film_min_Pa": 699.1589892,
+  "p_floor_min_Pa": 699.1589903999999,
+  "p_floor_max_Pa": 900.0035028,
+  "area_film_subambient_mm2": 0.0,
+  "area_film_below_pout_minus10_mm2": 0.0,
+  "film_force_lift_N": 10.844079338462564,
+  "p_seat_mean_Pa": 878.3117821086787,
+  "p_seat_min_Pa": 855.5024244,
+  "p_seat_inner_mean_Pa": 878.4026186270171,
+  "p_seat_inner_min_Pa": 855.5024244,
+  "p_seat_outer_mean_Pa": 878.2209455903402,
+  "p_seat_outer_min_Pa": 855.5519976,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.04999999999999999,
+    "h_rim_max_mm": 0.05000000000000002,
+    "h_rim_mean_mm": 0.05000000000000002,
+    "A_curtain_mm2": 3.80660673183089,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 1.9059431764090866,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 0.05
+   }
+  ],
+  "Cd_curtain": 0.004196880154586876,
+  "Re_d": 1.0148900361205302,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 700,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d16_x+0_dp200_T80",
+  "cells": 73068,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.332839156926,
+  "Q_inward_Ls": -0.00038014922414000005,
+  "Q_outward_Ls": 0.3332211833,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.018017008741953312,
+  "inward_fraction": -0.0011421409297239582,
+  "Cd_hole_vs_pout": 0.042742403226431115,
+  "p_film_min_Pa": -424.8705372,
+  "p_floor_min_Pa": -368.66157000000004,
+  "p_floor_max_Pa": 900.0960168,
+  "area_film_subambient_mm2": 6815.740758632122,
+  "area_film_below_pout_minus10_mm2": 395.36698295611643,
+  "film_force_lift_N": 3.2942983428742902,
+  "p_seat_mean_Pa": 312.52852174421145,
+  "p_seat_min_Pa": -424.8705372,
+  "p_seat_inner_mean_Pa": 656.0182356835891,
+  "p_seat_inner_min_Pa": 132.66088919999999,
+  "p_seat_outer_mean_Pa": -30.96119219516629,
+  "p_seat_outer_min_Pa": -424.8705372,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 1.1438018339197311,
+    "h_rim_mean_mm": 0.3180325503835378,
+    "A_curtain_mm2": 16.20836572326232,
+    "A_curtain_inner_mm2": 1.2730351736152627,
+    "A_curtain_outer_mm2": 14.935330549647057,
+    "h_rim_inner_mid_mm": 0.05,
+    "h_rim_outer_mid_mm": 1.1438018339197311
+   }
+  ],
+  "Re_d": 1754.0727509705948,
+  "blister_max_mm": 0.0016058740618915927,
+  "blister_min_mm": -0.06506453854211355,
+  "fsi_converged_dh_mm": 0.006893618947534505,
+  "contact_area_mm2": 3138.0,
+  "wall_s": 850.7025315761566,
+  "d_mm": 16.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.358320768448,
+    "Qin": -0.00038171271365999995,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 0.34303571316,
+    "Qin": -0.0003806873465,
+    "blister": 0.000843458353900765,
+    "max_dh_mm": 0.07710825750498347,
+    "Ac": 16.664552002499498
+   },
+   {
+    "it": 2,
+    "Q": 0.336756566548,
+    "Qin": -0.00038031608635999994,
+    "blister": 0.0012781055048784716,
+    "max_dh_mm": 0.03190053960160696,
+    "Ac": 16.387037793130784
+   },
+   {
+    "it": 3,
+    "Q": 0.33407670303599996,
+    "Qin": -0.0003801850578,
+    "blister": 0.0014969977982057952,
+    "max_dh_mm": 0.014226661030102613,
+    "Ac": 16.265933326482894
+   },
+   {
+    "it": 4,
+    "Q": 0.332839156926,
+    "Qin": -0.00038014922414000005,
+    "blister": 0.0016058740618915927,
+    "max_dh_mm": 0.006893618947534505,
+    "Ac": 16.20836572326232
+   }
+  ]
+ },
+ {
+  "case": "fsi_d16_x+0_dp200_T80",
+  "cells": 73068,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 0.358320768448,
+  "Q_inward_Ls": -0.00038171271365999995,
+  "Q_outward_Ls": 0.35870486244,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 2.615535476939586,
+  "inward_fraction": -0.0010652821362080625,
+  "Cd_hole_vs_pout": 0.046014690431433095,
+  "p_film_min_Pa": -436.9746852,
+  "p_floor_min_Pa": -365.0443284,
+  "p_floor_max_Pa": 900.075126,
+  "area_film_subambient_mm2": 6789.239413434379,
+  "area_film_below_pout_minus10_mm2": 464.561144870718,
+  "film_force_lift_N": 3.2784672154233543,
+  "p_seat_mean_Pa": 306.54816691909787,
+  "p_seat_min_Pa": -436.9746852,
+  "p_seat_inner_mean_Pa": 651.2877306103838,
+  "p_seat_inner_min_Pa": 118.66958808,
+  "p_seat_outer_mean_Pa": -38.191396772188114,
+  "p_seat_outer_min_Pa": -436.9746852,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 1.2088384494328497,
+    "h_rim_mean_mm": 0.3402571860288414,
+    "A_curtain_mm2": 17.341032873750258,
+    "A_curtain_inner_mm2": 1.2723450247038521,
+    "A_curtain_outer_mm2": 16.068687849046405,
+    "h_rim_inner_mid_mm": 0.05,
+    "h_rim_outer_mid_mm": 1.2088384494328497
+   }
+  ],
+  "Re_d": 1888.3616394366109,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 16.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d24_x+0_dp200_T115",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 1.0038859445,
+  "Q_inward_Ls": -0.00028846137832,
+  "Q_outward_Ls": 1.0042032233600002,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.6703871527309736,
+  "inward_fraction": -0.00028734477248177075,
+  "Cd_hole_vs_pout": 0.05729627384450704,
+  "p_film_min_Pa": -479.7891732,
+  "p_floor_min_Pa": -394.6040112,
+  "p_floor_max_Pa": 900.0573588000001,
+  "area_film_subambient_mm2": 6704.396470259019,
+  "area_film_below_pout_minus10_mm2": 4657.830035626352,
+  "film_force_lift_N": 3.4402755014994186,
+  "p_seat_mean_Pa": 327.26980108852524,
+  "p_seat_min_Pa": -479.7891732,
+  "p_seat_inner_mean_Pa": 714.4301066169792,
+  "p_seat_inner_min_Pa": 141.0543768,
+  "p_seat_outer_mean_Pa": -59.89050443992862,
+  "p_seat_outer_min_Pa": -479.7891732,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.4437484515993906,
+    "h_rim_mean_mm": 0.6426625371663784,
+    "A_curtain_mm2": 48.927270805461106,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 47.026607250039305,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.4437484515993906
+   }
+  ],
+  "Re_d": 3527.0068513830265,
+  "blister_max_mm": 0.002339932861899055,
+  "blister_min_mm": -0.1213647505478462,
+  "fsi_converged_dh_mm": 0.009841022013892461,
+  "contact_area_mm2": 3817.0,
+  "wall_s": 668.7743811607361,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 115.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.0717365083800001,
+    "Qin": -0.0002920945925,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 1.0319420689,
+    "Qin": -0.0002904630484400001,
+    "blister": 0.0013149447354138968,
+    "max_dh_mm": 0.13977828844089152,
+    "Ac": 50.342033408676286
+   },
+   {
+    "it": 2,
+    "Q": 1.01463445262,
+    "Qin": -0.00029009582673999995,
+    "blister": 0.0019268657230597154,
+    "max_dh_mm": 0.0642134523699241,
+    "Ac": 49.46741051949526
+   },
+   {
+    "it": 3,
+    "Q": 1.0059840838199998,
+    "Qin": -0.00028904676904,
+    "blister": 0.002214837891196729,
+    "max_dh_mm": 0.02897516101769363,
+    "Ac": 49.07036290928335
+   },
+   {
+    "it": 4,
+    "Q": 1.0038859445,
+    "Qin": -0.00028846137832,
+    "blister": 0.002339932861899055,
+    "max_dh_mm": 0.009841022013892461,
+    "Ac": 48.927270805461106
+   }
+  ]
+ },
+ {
+  "case": "fsi_d24_x+0_dp200_T115",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 1.0717365083800001,
+  "Q_inward_Ls": -0.0002920945925,
+  "Q_outward_Ls": 1.07202541744,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.715595974965215,
+  "inward_fraction": -0.00027254328859387285,
+  "Cd_hole_vs_pout": 0.061168809872998796,
+  "p_film_min_Pa": -486.9745896,
+  "p_floor_min_Pa": -376.394652,
+  "p_floor_max_Pa": 900.025278,
+  "area_film_subambient_mm2": 6210.658002176221,
+  "area_film_below_pout_minus10_mm2": 4552.552457554053,
+  "film_force_lift_N": 3.4212633789133235,
+  "p_seat_mean_Pa": 321.86787721327295,
+  "p_seat_min_Pa": -486.9745896,
+  "p_seat_inner_mean_Pa": 708.1450856675826,
+  "p_seat_inner_min_Pa": 114.48285696,
+  "p_seat_outer_mean_Pa": -64.40933124103661,
+  "p_seat_outer_min_Pa": -486.9745896,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.244594845829795,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.343931290407994,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3765.3899117157966,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 115.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d24_x+0_dp200_T60",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.9434986539200001,
+  "Q_inward_Ls": -0.00028474082232,
+  "Q_outward_Ls": 0.9438239361599999,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.38231586076071394,
+  "inward_fraction": -0.0003017925050947061,
+  "Cd_hole_vs_pout": 0.05384970030021584,
+  "p_film_min_Pa": -455.6153532,
+  "p_floor_min_Pa": -392.5351692,
+  "p_floor_max_Pa": 900.0599447999999,
+  "area_film_subambient_mm2": 6621.621437127362,
+  "area_film_below_pout_minus10_mm2": 4269.815905294787,
+  "film_force_lift_N": 3.4736537382790993,
+  "p_seat_mean_Pa": 333.176702539142,
+  "p_seat_min_Pa": -455.6153532,
+  "p_seat_inner_mean_Pa": 718.7886376992152,
+  "p_seat_inner_min_Pa": 159.7077528,
+  "p_seat_outer_mean_Pa": -52.435232620931174,
+  "p_seat_outer_min_Pa": -455.6153532,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.341194928587309,
+    "h_rim_mean_mm": 0.6065405724396089,
+    "A_curtain_mm2": 46.17722852354353,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 44.27656496812173,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.341194928587309
+   }
+  ],
+  "Re_d": 3314.844913287361,
+  "blister_max_mm": 0.00046237438240678635,
+  "blister_min_mm": -0.2239335390431651,
+  "fsi_converged_dh_mm": 0.007182288772094019,
+  "contact_area_mm2": 3972.0,
+  "wall_s": 1523.5944130420685,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 60.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.0717365083800001,
+    "Qin": -0.0002920945925,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 0.99642585792,
+    "Qin": -0.00028896016915999997,
+    "blister": 0.0002973744583271599,
+    "max_dh_mm": 0.26647678226044724,
+    "Ac": 48.64098373785845
+   },
+   {
+    "it": 2,
+    "Q": 0.9624175325800001,
+    "Qin": -0.00028676142138,
+    "blister": 0.00040506532803497416,
+    "max_dh_mm": 0.11988203522359875,
+    "Ac": 47.02602803284204
+   },
+   {
+    "it": 3,
+    "Q": 0.9502557944000001,
+    "Qin": -0.0002856853724,
+    "blister": 0.00045325629367994736,
+    "max_dh_mm": 0.03965890028733918,
+    "Ac": 46.483222820113106
+   },
+   {
+    "it": 4,
+    "Q": 0.9457968304599998,
+    "Qin": -0.00028519234342000004,
+    "blister": 0.0004689227231928459,
+    "max_dh_mm": 0.014695561111764156,
+    "Ac": 46.278128909899955
+   },
+   {
+    "it": 5,
+    "Q": 0.9434986539200001,
+    "Qin": -0.00028474082232,
+    "blister": 0.00046237438240678635,
+    "max_dh_mm": 0.007182288772094019,
+    "Ac": 46.17722852354353
+   }
+  ]
+ },
+ {
+  "case": "fsi_d24_x+0_dp200_T60",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 1.0717365083800001,
+  "Q_inward_Ls": -0.0002920945925,
+  "Q_outward_Ls": 1.07202541744,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.715595974965215,
+  "inward_fraction": -0.00027254328859387285,
+  "Cd_hole_vs_pout": 0.061168809872998796,
+  "p_film_min_Pa": -486.9745896,
+  "p_floor_min_Pa": -376.394652,
+  "p_floor_max_Pa": 900.025278,
+  "area_film_subambient_mm2": 6210.658002176221,
+  "area_film_below_pout_minus10_mm2": 4552.552457554053,
+  "film_force_lift_N": 3.4212633789133235,
+  "p_seat_mean_Pa": 321.86787721327295,
+  "p_seat_min_Pa": -486.9745896,
+  "p_seat_inner_mean_Pa": 708.1450856675826,
+  "p_seat_inner_min_Pa": 114.48285696,
+  "p_seat_outer_mean_Pa": -64.40933124103661,
+  "p_seat_outer_min_Pa": -486.9745896,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.244594845829795,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.343931290407994,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3765.3899117157966,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 60.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d24_x+0_dp200_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.9753645308400001,
+  "Q_inward_Ls": -0.00028671080340000003,
+  "Q_outward_Ls": 0.9756737534000002,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.5107718645160755,
+  "inward_fraction": -0.00029395246016694903,
+  "Cd_hole_vs_pout": 0.055668428832382946,
+  "p_film_min_Pa": -469.1862888,
+  "p_floor_min_Pa": -394.53345599999994,
+  "p_floor_max_Pa": 900.0592044,
+  "area_film_subambient_mm2": 6690.035165768961,
+  "area_film_below_pout_minus10_mm2": 4465.882232138206,
+  "film_force_lift_N": 3.4582578495992626,
+  "p_seat_mean_Pa": 330.3078421368304,
+  "p_seat_min_Pa": -469.1862888,
+  "p_seat_inner_mean_Pa": 716.5305670609384,
+  "p_seat_inner_min_Pa": 149.94073799999998,
+  "p_seat_outer_mean_Pa": -55.91488278727765,
+  "p_seat_outer_min_Pa": -469.1862888,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.3960452091277764,
+    "h_rim_mean_mm": 0.6257997881780288,
+    "A_curtain_mm2": 47.643473729136595,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 45.742810173714794,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.3960452091277764
+   }
+  ],
+  "Re_d": 3426.8010242757928,
+  "blister_max_mm": 0.0014172708045218022,
+  "blister_min_mm": -0.16907447769203432,
+  "fsi_converged_dh_mm": 0.009794403677159443,
+  "contact_area_mm2": 3783.0,
+  "wall_s": 1737.7543740272522,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.0717365083800001,
+    "Qin": -0.0002920945925,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 1.01499240414,
+    "Qin": -0.00028942016238,
+    "blister": 0.000802070886272211,
+    "max_dh_mm": 0.20036478084168316,
+    "Ac": 49.52784373223186
+   },
+   {
+    "it": 2,
+    "Q": 0.9895750022399997,
+    "Qin": -0.00028818487042,
+    "blister": 0.001169274800465303,
+    "max_dh_mm": 0.09186020448420998,
+    "Ac": 48.28396605729107
+   },
+   {
+    "it": 3,
+    "Q": 0.9783523852,
+    "Qin": -0.00028724196547999997,
+    "blister": 0.0013395098964020127,
+    "max_dh_mm": 0.03639181939210992,
+    "Ac": 47.78529692007785
+   },
+   {
+    "it": 4,
+    "Q": 0.9753645308400001,
+    "Qin": -0.00028671080340000003,
+    "blister": 0.0014172708045218022,
+    "max_dh_mm": 0.009794403677159443,
+    "Ac": 47.643473729136595
+   }
+  ]
+ },
+ {
+  "case": "fsi_d24_x+0_dp200_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 1.0717365083800001,
+  "Q_inward_Ls": -0.0002920945925,
+  "Q_outward_Ls": 1.07202541744,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.715595974965215,
+  "inward_fraction": -0.00027254328859387285,
+  "Cd_hole_vs_pout": 0.061168809872998796,
+  "p_film_min_Pa": -486.9745896,
+  "p_floor_min_Pa": -376.394652,
+  "p_floor_max_Pa": 900.025278,
+  "area_film_subambient_mm2": 6210.658002176221,
+  "area_film_below_pout_minus10_mm2": 4552.552457554053,
+  "film_force_lift_N": 3.4212633789133235,
+  "p_seat_mean_Pa": 321.86787721327295,
+  "p_seat_min_Pa": -486.9745896,
+  "p_seat_inner_mean_Pa": 708.1450856675826,
+  "p_seat_inner_min_Pa": 114.48285696,
+  "p_seat_outer_mean_Pa": -64.40933124103661,
+  "p_seat_outer_min_Pa": -486.9745896,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.244594845829795,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.343931290407994,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3765.3899117157966,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d24_x+0_dp50_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.9753018843399999,
+  "Q_inward_Ls": -0.00042460587576,
+  "Q_outward_Ls": 0.9757472455199998,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.5097169686454784,
+  "inward_fraction": -0.00043535840807622,
+  "Cd_hole_vs_pout": 0.05566485331562323,
+  "p_film_min_Pa": -469.22222039999997,
+  "p_floor_min_Pa": -394.567242,
+  "p_floor_max_Pa": 900.0530147999999,
+  "area_film_subambient_mm2": 6678.987554527957,
+  "area_film_below_pout_minus10_mm2": 4460.778623206935,
+  "film_force_lift_N": 3.964814040725854,
+  "p_seat_mean_Pa": 335.10175616962505,
+  "p_seat_min_Pa": -469.22222039999997,
+  "p_seat_inner_mean_Pa": 726.1045263904562,
+  "p_seat_inner_min_Pa": 151.68681239999998,
+  "p_seat_outer_mean_Pa": -55.901014051206054,
+  "p_seat_outer_min_Pa": -469.22222039999997,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.396050152919558,
+    "h_rim_mean_mm": 0.6258005846053211,
+    "A_curtain_mm2": 47.64353436284643,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 45.74287080742462,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.396050152919558
+   }
+  ],
+  "Re_d": 3426.5809249349004,
+  "blister_max_mm": 0.0014284468189468531,
+  "blister_min_mm": -0.16906953475194367,
+  "fsi_converged_dh_mm": 0.0098035776809678,
+  "contact_area_mm2": 3783.0,
+  "wall_s": 1557.439260005951,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 850,
+  "pout": 0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.07167512688,
+    "Qin": -0.00043009644090000003,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 1.0149474273999999,
+    "Qin": -0.0004272984363,
+    "blister": 0.0008081359335967522,
+    "max_dh_mm": 0.20030346932392845,
+    "Ac": 49.52858917152298
+   },
+   {
+    "it": 2,
+    "Q": 0.98953642826,
+    "Qin": -0.00042619407219999996,
+    "blister": 0.001178302602315365,
+    "max_dh_mm": 0.09184120154619993,
+    "Ac": 48.28491205861704
+   },
+   {
+    "it": 3,
+    "Q": 0.9782937204400001,
+    "Qin": -0.00042503837094,
+    "blister": 0.001349963325361033,
+    "max_dh_mm": 0.036452842253727885,
+    "Ac": 47.785489629226014
+   },
+   {
+    "it": 4,
+    "Q": 0.9753018843399999,
+    "Qin": -0.00042460587576,
+    "blister": 0.0014284468189468531,
+    "max_dh_mm": 0.0098035776809678,
+    "Ac": 47.64353436284643
+   }
+  ]
+ },
+ {
+  "case": "fsi_d24_x+0_dp50_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 1.07167512688,
+  "Q_inward_Ls": -0.00043009644090000003,
+  "Q_outward_Ls": 1.07210188688,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.7170682363014729,
+  "inward_fraction": -0.00040133099118587614,
+  "Cd_hole_vs_pout": 0.06116530655546331,
+  "p_film_min_Pa": -486.9667536,
+  "p_floor_min_Pa": -376.387764,
+  "p_floor_max_Pa": 900.0194651999999,
+  "area_film_subambient_mm2": 6195.614569753696,
+  "area_film_below_pout_minus10_mm2": 4552.552457554053,
+  "film_force_lift_N": 3.9274244997355257,
+  "p_seat_mean_Pa": 326.63886431279445,
+  "p_seat_min_Pa": -486.9667536,
+  "p_seat_inner_mean_Pa": 717.6609400819372,
+  "p_seat_inner_min_Pa": 115.93842527999999,
+  "p_seat_outer_mean_Pa": -64.38321145634822,
+  "p_seat_outer_min_Pa": -486.9667536,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.244594845829795,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.343931290407994,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3765.174256767906,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 850,
+  "pout": 0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d24_x+0_dp600_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.97551074804,
+  "Q_inward_Ls": 8.0984916168e-05,
+  "Q_outward_Ls": 0.97545396856,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.5088906513817876,
+  "inward_fraction": 8.301796400574283e-05,
+  "Cd_hole_vs_pout": 0.055676774103853154,
+  "p_film_min_Pa": -469.1056824,
+  "p_floor_min_Pa": -394.462416,
+  "p_floor_max_Pa": 900.07623,
+  "area_film_subambient_mm2": 6704.636108464916,
+  "area_film_below_pout_minus10_mm2": 4470.19686098025,
+  "film_force_lift_N": 2.107320142884004,
+  "p_seat_mean_Pa": 317.50170804949335,
+  "p_seat_min_Pa": -469.1056824,
+  "p_seat_inner_mean_Pa": 690.9716750160981,
+  "p_seat_inner_min_Pa": 145.2785244,
+  "p_seat_outer_mean_Pa": -55.96825891711127,
+  "p_seat_outer_min_Pa": -469.1056824,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.396021917697082,
+    "h_rim_mean_mm": 0.6257926314091581,
+    "A_curtain_mm2": 47.64292886904535,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 45.74226531362355,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.396021917697082
+   }
+  ],
+  "Re_d": 3427.3147370825272,
+  "blister_max_mm": 0.0013869593339798734,
+  "blister_min_mm": -0.1690977691787194,
+  "fsi_converged_dh_mm": 0.00987356721016434,
+  "contact_area_mm2": 3783.0,
+  "wall_s": 2039.516330242157,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 300,
+  "pout": 0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.07190047592,
+    "Qin": 7.589926008000002e-05,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 1.0151374237400002,
+    "Qin": 7.803710852199999e-05,
+    "blister": 0.0007861923696198087,
+    "max_dh_mm": 0.20045739317796482,
+    "Ac": 49.52675263556619
+   },
+   {
+    "it": 2,
+    "Q": 0.9896653662199999,
+    "Qin": 7.948153048200001e-05,
+    "blister": 0.0011453433623326563,
+    "max_dh_mm": 0.09197458039253815,
+    "Ac": 48.281556356535006
+   },
+   {
+    "it": 3,
+    "Q": 0.9785445307399999,
+    "Qin": 8.0653384702e-05,
+    "blister": 0.0013117164543317017,
+    "max_dh_mm": 0.03614596105205306,
+    "Ac": 47.785902713240596
+   },
+   {
+    "it": 4,
+    "Q": 0.97551074804,
+    "Qin": 8.0984916168e-05,
+    "blister": 0.0013869593339798734,
+    "max_dh_mm": 0.00987356721016434,
+    "Ac": 47.64292886904535
+   }
+  ]
+ },
+ {
+  "case": "fsi_d24_x+0_dp600_T80",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 1.07190047592,
+  "Q_inward_Ls": 7.589926008000002e-05,
+  "Q_outward_Ls": 1.07181600188,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.7166707370109748,
+  "inward_fraction": 7.080812238175054e-05,
+  "Cd_hole_vs_pout": 0.06117816823599303,
+  "p_film_min_Pa": -486.993018,
+  "p_floor_min_Pa": -376.41219,
+  "p_floor_max_Pa": 900.0413627999999,
+  "area_film_subambient_mm2": 6236.447496997128,
+  "area_film_below_pout_minus10_mm2": 4558.750844005923,
+  "film_force_lift_N": 2.07160624038395,
+  "p_seat_mean_Pa": 309.13728804149906,
+  "p_seat_min_Pa": -486.993018,
+  "p_seat_inner_mean_Pa": 682.7460705742432,
+  "p_seat_inner_min_Pa": 110.61285276,
+  "p_seat_outer_mean_Pa": -64.47149449124502,
+  "p_seat_outer_min_Pa": -486.993018,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.244594845829795,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.343931290407994,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3765.9659877532704,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 300,
+  "pout": 0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d24_x+6_dp200_T80",
+  "cells": 98580,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 2.3837955334,
+  "Q_inward_Ls": -0.00035285490448000006,
+  "Q_outward_Ls": 2.3841465553999996,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.0015090639904211576,
+  "inward_fraction": -0.00014802230289303556,
+  "Cd_hole_vs_pout": 0.13605390375201049,
+  "p_film_min_Pa": -412.4686032,
+  "p_floor_min_Pa": -281.3664708,
+  "p_floor_max_Pa": 899.6093543999999,
+  "area_film_subambient_mm2": 6342.197955302485,
+  "area_film_below_pout_minus10_mm2": 5334.393881267707,
+  "film_force_lift_N": 3.1756735323642515,
+  "p_seat_mean_Pa": 206.66771371103292,
+  "p_seat_min_Pa": -412.4686032,
+  "p_seat_inner_mean_Pa": 528.8059501908474,
+  "p_seat_inner_min_Pa": -412.4686032,
+  "p_seat_outer_mean_Pa": -116.04517969670513,
+  "p_seat_outer_min_Pa": -370.2044196,
+  "rim": [
+   {
+    "hole": [
+     6.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 4.654079107343404,
+    "h_rim_mean_mm": 1.5390255700736681,
+    "A_curtain_mm2": 117.169301910046,
+    "A_curtain_inner_mm2": 3.762995754971648,
+    "A_curtain_outer_mm2": 113.40630615507435,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 4.654079107343404
+   }
+  ],
+  "Re_d": 8375.117935121221,
+  "blister_max_mm": 0.0027907810211872503,
+  "blister_min_mm": -0.3704046238005194,
+  "fsi_converged_dh_mm": 0.0047689716673746455,
+  "contact_area_mm2": 3389.0,
+  "wall_s": 2107.4887392520905,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    6.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 2.62455736422,
+    "Qin": -0.00036395621124,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 2.50092046814,
+    "Qin": -0.00035985150791999996,
+    "blister": 0.0007318788909702187,
+    "max_dh_mm": 0.38073290868030024,
+    "Ac": 123.21385368200052
+   },
+   {
+    "it": 2,
+    "Q": 2.44026520622,
+    "Qin": -0.00035626413002000005,
+    "blister": 0.0013796039955024859,
+    "max_dh_mm": 0.18803289476004934,
+    "Ac": 120.03247894358206
+   },
+   {
+    "it": 3,
+    "Q": 2.41029444406,
+    "Qin": -0.00035426590989999995,
+    "blister": 0.0019010634166928574,
+    "max_dh_mm": 0.09034886882118998,
+    "Ac": 118.50321645640904
+   },
+   {
+    "it": 4,
+    "Q": 2.3959849703,
+    "Qin": -0.00035341567605999996,
+    "blister": 0.0022896875599531293,
+    "max_dh_mm": 0.04482764989081119,
+    "Ac": 117.76349248838643
+   },
+   {
+    "it": 5,
+    "Q": 2.3887442497399998,
+    "Qin": -0.00035310823552,
+    "blister": 0.0025380341137564923,
+    "max_dh_mm": 0.02199072310010014,
+    "Ac": 117.40478218947327
+   },
+   {
+    "it": 6,
+    "Q": 2.38534871544,
+    "Qin": -0.00035293675022000004,
+    "blister": 0.0026962384715472063,
+    "max_dh_mm": 0.010107230681215967,
+    "Ac": 117.24327245164939
+   },
+   {
+    "it": 7,
+    "Q": 2.3837955334,
+    "Qin": -0.00035285490448000006,
+    "blister": 0.0027907810211872503,
+    "max_dh_mm": 0.0047689716673746455,
+    "Ac": 117.169301910046
+   }
+  ]
+ },
+ {
+  "case": "fsi_d24_x+6_dp200_T80",
+  "cells": 98580,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 2.62455736422,
+  "Q_inward_Ls": -0.00036395621124,
+  "Q_outward_Ls": 2.6249253580000005,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.5065376044448203,
+  "inward_fraction": -0.000138673368775144,
+  "Cd_hole_vs_pout": 0.14979526138884672,
+  "p_film_min_Pa": -460.2548388,
+  "p_floor_min_Pa": -311.15973959999997,
+  "p_floor_max_Pa": 899.4238439999999,
+  "area_film_subambient_mm2": 6274.175070580304,
+  "area_film_below_pout_minus10_mm2": 5305.999451513912,
+  "film_force_lift_N": 3.1198691747065435,
+  "p_seat_mean_Pa": 193.59471735378685,
+  "p_seat_min_Pa": -460.2548388,
+  "p_seat_inner_mean_Pa": 500.50840408806636,
+  "p_seat_inner_min_Pa": -460.2548388,
+  "p_seat_outer_mean_Pa": -113.86646749274314,
+  "p_seat_outer_min_Pa": -312.2727948,
+  "rim": [
+   {
+    "hole": [
+     6.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 5.024466063476082,
+    "h_rim_mean_mm": 1.7037751948147573,
+    "A_curtain_mm2": 129.71204252216683,
+    "A_curtain_inner_mm2": 4.433816178227241,
+    "A_curtain_outer_mm2": 125.27822634393956,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 5.024466063476082
+   }
+  ],
+  "Re_d": 9220.99951310925,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    6.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "fsi_d24_x-6_dp200_T80",
+  "cells": 99588,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.209096109514,
+  "Q_inward_Ls": -0.00019629404782199998,
+  "Q_outward_Ls": 0.20929333147999998,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.5166606506983714,
+  "inward_fraction": -0.0009387742712107091,
+  "Cd_hole_vs_pout": 0.01193405288337034,
+  "p_film_min_Pa": -506.93616599999996,
+  "p_floor_min_Pa": -423.6828324,
+  "p_floor_max_Pa": 900.1979519999999,
+  "area_film_subambient_mm2": 6531.244064271533,
+  "area_film_below_pout_minus10_mm2": 295.5754156126276,
+  "film_force_lift_N": 3.6829233881458174,
+  "p_seat_mean_Pa": 451.04129055855395,
+  "p_seat_min_Pa": -506.93616599999996,
+  "p_seat_inner_mean_Pa": 788.2749882294021,
+  "p_seat_inner_min_Pa": 518.2075512,
+  "p_seat_outer_mean_Pa": 113.78009810898172,
+  "p_seat_outer_min_Pa": -506.93616599999996,
+  "rim": [
+   {
+    "hole": [
+     -6.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.04999999999999999,
+    "h_rim_max_mm": 0.6449676650246208,
+    "h_rim_mean_mm": 0.1494699984326871,
+    "A_curtain_mm2": 11.379470044812384,
+    "A_curtain_inner_mm2": 1.9006640534075412,
+    "A_curtain_outer_mm2": 9.478805991404842,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 0.6449676650246208
+   }
+  ],
+  "Re_d": 734.6286845571167,
+  "blister_max_mm": 0.0016872741379961502,
+  "blister_min_mm": -0.06577991893737874,
+  "fsi_converged_dh_mm": 0.006640930226668187,
+  "contact_area_mm2": 3724.0,
+  "wall_s": 1865.856190919876,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    -6.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.23860640352999998,
+    "Qin": -0.000195806953296,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 0.220775522194,
+    "Qin": -0.000195973262408,
+    "blister": 0.0008992623157005866,
+    "max_dh_mm": 0.07777573034057673,
+    "Ac": 11.84671709289406
+   },
+   {
+    "it": 2,
+    "Q": 0.213486678962,
+    "Qin": -0.000196128499416,
+    "blister": 0.0013494760233210995,
+    "max_dh_mm": 0.03269262297498374,
+    "Ac": 11.556426025134781
+   },
+   {
+    "it": 3,
+    "Q": 0.21044819082400001,
+    "Qin": -0.00019623369722200005,
+    "blister": 0.0015747232620109397,
+    "max_dh_mm": 0.014450554332528717,
+    "Ac": 11.43354906165533
+   },
+   {
+    "it": 4,
+    "Q": 0.209096109514,
+    "Qin": -0.00019629404782199998,
+    "blister": 0.0016872741379961502,
+    "max_dh_mm": 0.006640930226668187,
+    "Ac": 11.379470044812384
+   }
+  ]
+ },
+ {
+  "case": "fsi_d24_x-6_dp200_T80",
+  "cells": 99588,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 0.23860640352999998,
+  "Q_inward_Ls": -0.000195806953296,
+  "Q_outward_Ls": 0.23880310982,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 7.939654317625266,
+  "inward_fraction": -0.0008206274031173736,
+  "Cd_hole_vs_pout": 0.013618337733094772,
+  "p_film_min_Pa": -520.9581671999999,
+  "p_floor_min_Pa": -405.8661708,
+  "p_floor_max_Pa": 900.17997,
+  "area_film_subambient_mm2": 6405.500015025117,
+  "area_film_below_pout_minus10_mm2": 308.400539543679,
+  "film_force_lift_N": 3.681136780933496,
+  "p_seat_mean_Pa": 446.5849645375025,
+  "p_seat_min_Pa": -520.9581671999999,
+  "p_seat_inner_mean_Pa": 788.1912001251117,
+  "p_seat_inner_min_Pa": 517.4354867999999,
+  "p_seat_outer_mean_Pa": 104.9508776766571,
+  "p_seat_outer_min_Pa": -520.9581671999999,
+  "rim": [
+   {
+    "hole": [
+     -6.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.04999999999999999,
+    "h_rim_max_mm": 0.7106928862853409,
+    "h_rim_mean_mm": 0.16484565699278608,
+    "A_curtain_mm2": 12.550051752436502,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 10.6493881970147,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 0.7106928862853409
+   }
+  ],
+  "Re_d": 838.3087985690721,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    -6.0,
+    0.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "pair_flat_d24_h1",
+  "cells": 150760,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.80282102344,
+  "Q_inward_Ls": 0.40110428775999996,
+  "Q_outward_Ls": 0.40171673364000005,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.4955496286025379,
+  "inward_fraction": 0.4996185650960062,
+  "Cd_hole_vs_pout": 0.07936360188228271,
+  "p_film_min_Pa": -55.2411906,
+  "p_floor_min_Pa": 1.8470815199999997,
+  "p_floor_max_Pa": 300.4627716,
+  "area_film_subambient_mm2": 92.50000000000006,
+  "area_film_below_pout_minus10_mm2": 69.50000000000004,
+  "film_force_lift_N": 0.8385932899030066,
+  "p_seat_mean_Pa": 90.38435579701392,
+  "p_seat_min_Pa": -55.2411906,
+  "p_seat_inner_mean_Pa": 90.47191840903129,
+  "p_seat_inner_min_Pa": -54.317750999999994,
+  "p_seat_outer_mean_Pa": 90.29679318499657,
+  "p_seat_outer_min_Pa": -55.2411906,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     15.0
+    ],
+    "h_rim_min_mm": 0.9999999999999998,
+    "h_rim_max_mm": 1.0000000000000002,
+    "h_rim_mean_mm": 1.0000000000000002,
+    "A_curtain_mm2": 76.1321346366178,
+    "A_curtain_inner_mm2": 38.01327110843608,
+    "A_curtain_outer_mm2": 38.11886352818173,
+    "h_rim_inner_mid_mm": 1.0,
+    "h_rim_outer_mid_mm": 1.0
+   }
+  ],
+  "Cd_curtain": 0.47618161129369624,
+  "Re_d": 2820.594576127381,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 821.6975152492523,
+  "d_mm": 24.0,
+  "pb": 300,
+  "pin": 0,
+  "pout": 0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.80282102344,
+    "Qin": 0.40110428775999996,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "pair_fsi_d24_x+0_dp200_T80",
+  "cells": 150760,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.91572632404,
+  "Q_inward_Ls": -4.0204920513999996e-05,
+  "Q_outward_Ls": 0.9157841711999999,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.2965182968663257,
+  "inward_fraction": -4.3904952231387205e-05,
+  "Cd_hole_vs_pout": 0.05226460885947751,
+  "p_film_min_Pa": -846.9413627999999,
+  "p_floor_min_Pa": -705.9127043999999,
+  "p_floor_max_Pa": 900.125502,
+  "area_film_subambient_mm2": 5750.035568791375,
+  "area_film_below_pout_minus10_mm2": 4194.873342656875,
+  "film_force_lift_N": 4.029529542365472,
+  "p_seat_mean_Pa": 345.1993031054041,
+  "p_seat_min_Pa": -846.9413627999999,
+  "p_seat_inner_mean_Pa": 795.846802069054,
+  "p_seat_inner_min_Pa": 178.8523224,
+  "p_seat_outer_mean_Pa": -105.44819585824575,
+  "p_seat_outer_min_Pa": -846.9413627999999,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     15.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.1938001022653935,
+    "h_rim_mean_mm": 0.5599500360504633,
+    "A_curtain_mm2": 42.630191534372855,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 40.729527978951054,
+    "h_rim_inner_mid_mm": 0.05,
+    "h_rim_outer_mid_mm": 2.193452513888771
+   }
+  ],
+  "Re_d": 3217.2708827888905,
+  "blister_max_mm": 0.0013049879581306218,
+  "blister_min_mm": -0.3796316402977927,
+  "fsi_converged_dh_mm": 0.00451369715668312,
+  "contact_area_mm2": 4915.0,
+  "wall_s": 1772.46542429924,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.12876670806,
+    "Qin": -4.400181323399999e-05,
+    "blister": 0.0
+   },
+   {
+    "it": 1,
+    "Q": 1.00596116258,
+    "Qin": -4.2287350214e-05,
+    "blister": 0.00053041504826563,
+    "max_dh_mm": 0.4241739268699002,
+    "Ac": 46.705453763344316
+   },
+   {
+    "it": 2,
+    "Q": 0.95358185285,
+    "Qin": -4.0999966783e-05,
+    "blister": 0.0007966954520677774,
+    "max_dh_mm": 0.19383579308439575,
+    "Ac": 44.216151601191925
+   },
+   {
+    "it": 3,
+    "Q": 0.93202973684,
+    "Qin": -4.045044530199999e-05,
+    "blister": 0.0010335268186840087,
+    "max_dh_mm": 0.07967323853531731,
+    "Ac": 43.272211501375196
+   },
+   {
+    "it": 4,
+    "Q": 0.9208575396599998,
+    "Qin": -4.0312373171000004e-05,
+    "blister": 0.001175094944409168,
+    "max_dh_mm": 0.04299418332799252,
+    "Ac": 42.80102864393093
+   },
+   {
+    "it": 5,
+    "Q": 0.9166577631999999,
+    "Qin": -4.0159371884e-05,
+    "blister": 0.0012841935727352705,
+    "max_dh_mm": 0.0161267421739655,
+    "Ac": 42.64928551427657
+   },
+   {
+    "it": 6,
+    "Q": 0.91572632404,
+    "Qin": -4.0204920513999996e-05,
+    "blister": 0.0013049879581306218,
+    "max_dh_mm": 0.00451369715668312,
+    "Ac": 42.630191534372855
+   }
+  ]
+ },
+ {
+  "case": "pair_fsi_d24_x+0_dp200_T80",
+  "cells": 150760,
+  "mesh_ok": true,
+  "label": "rigid",
+  "Q_hole_Ls": 1.12876670806,
+  "Q_inward_Ls": -4.400181323399999e-05,
+  "Q_outward_Ls": 1.1288035250000001,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.213236127732432,
+  "inward_fraction": -3.89822032487346e-05,
+  "Cd_hole_vs_pout": 0.06442377918119015,
+  "p_film_min_Pa": -954.7952435999999,
+  "p_floor_min_Pa": -741.1932312,
+  "p_floor_max_Pa": 899.9923032,
+  "area_film_subambient_mm2": 5961.987125221667,
+  "area_film_below_pout_minus10_mm2": 4492.787265879183,
+  "film_force_lift_N": 3.948584267127425,
+  "p_seat_mean_Pa": 326.4836862833582,
+  "p_seat_min_Pa": -954.7952435999999,
+  "p_seat_inner_mean_Pa": 784.8719685581518,
+  "p_seat_inner_min_Pa": 116.70965964,
+  "p_seat_outer_mean_Pa": -131.90459599143531,
+  "p_seat_outer_min_Pa": -954.7952435999999,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     15.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.24459484582979,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.34393129040799,
+    "h_rim_inner_mid_mm": 0.05,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3965.7572005588377,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0.0,
+  "T": 80.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "history": []
+ },
+ {
+  "case": "pair_str_d24_x+0",
+  "cells": 150760,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 1.12876670806,
+  "Q_inward_Ls": -4.400181323399999e-05,
+  "Q_outward_Ls": 1.1288035250000001,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.213236127732432,
+  "inward_fraction": -3.89822032487346e-05,
+  "Cd_hole_vs_pout": 0.06442377918119015,
+  "p_film_min_Pa": -954.7952435999999,
+  "p_floor_min_Pa": -741.1932312,
+  "p_floor_max_Pa": 899.9923032,
+  "area_film_subambient_mm2": 5961.987125221667,
+  "area_film_below_pout_minus10_mm2": 4492.787265879183,
+  "film_force_lift_N": 3.948584267127425,
+  "p_seat_mean_Pa": 326.4836862833582,
+  "p_seat_min_Pa": -954.7952435999999,
+  "p_seat_inner_mean_Pa": 784.8719685581518,
+  "p_seat_inner_min_Pa": 116.70965964,
+  "p_seat_outer_mean_Pa": -131.90459599143531,
+  "p_seat_outer_min_Pa": -954.7952435999999,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     15.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.24459484582979,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.34393129040799,
+    "h_rim_inner_mid_mm": 0.05,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3965.7572005588377,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 756.3620641231537,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.12876670806,
+    "Qin": -4.400181323399999e-05,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "single_flat_d24_h1",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 1.0568179684999999,
+  "Q_inward_Ls": 0.52775684408,
+  "Q_outward_Ls": 0.5290611250800001,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 0.4628241140659606,
+  "inward_fraction": 0.4993829210049054,
+  "Cd_hole_vs_pout": 0.10447270072062974,
+  "p_film_min_Pa": -148.47702479999998,
+  "p_floor_min_Pa": -70.00816692,
+  "p_floor_max_Pa": 300.5738088,
+  "area_film_subambient_mm2": 320.00000000000006,
+  "area_film_below_pout_minus10_mm2": 278.5,
+  "film_force_lift_N": 0.4955126604466741,
+  "p_seat_mean_Pa": -19.306387198035697,
+  "p_seat_min_Pa": -148.47702479999998,
+  "p_seat_inner_mean_Pa": -19.13438246679796,
+  "p_seat_inner_min_Pa": -144.16614479999998,
+  "p_seat_outer_mean_Pa": -19.47839192927343,
+  "p_seat_outer_min_Pa": -148.47702479999998,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.9999999999999998,
+    "h_rim_max_mm": 1.0000000000000002,
+    "h_rim_mean_mm": 1.0000000000000002,
+    "A_curtain_mm2": 76.1321346366178,
+    "A_curtain_inner_mm2": 38.01327110843608,
+    "A_curtain_outer_mm2": 38.11886352818173,
+    "h_rim_inner_mid_mm": 1.0,
+    "h_rim_outer_mid_mm": 1.0
+   }
+  ],
+  "Cd_curtain": 0.6268362043237783,
+  "Re_d": 3712.975797684546,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 601.2527825832367,
+  "d_mm": 24.0,
+  "pb": 300,
+  "pin": 0,
+  "pout": 0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.0568179684999999,
+    "Qin": 0.52775684408,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "smoke",
+  "cells": 121372,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 2.0777582618099997,
+  "Q_inward_Ls": 0.08496462926800001,
+  "Q_outward_Ls": 0.084046008764,
+  "Q_outlet_Ls": 1.9087517476399998,
+  "Q_drift_pct": 42.936067462576574,
+  "inward_fraction": 0.04089245165315077,
+  "Cd_hole_vs_pout": 0.2053986812544359,
+  "p_film_min_Pa": -187.71503639999997,
+  "p_floor_min_Pa": -154.4364972,
+  "p_floor_max_Pa": 300.8305572,
+  "area_film_subambient_mm2": 3303.955383774388,
+  "area_film_below_pout_minus10_mm2": 2033.6807895084503,
+  "film_force_lift_N": -0.16205240620434413,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 1.9999999999999996,
+    "h_rim_max_mm": 2.0000000000000004,
+    "h_rim_mean_mm": 2.0000000000000004,
+    "A_curtain_mm2": 152.2642692732356,
+    "A_curtain_inner_mm2": 76.02654221687216,
+    "A_curtain_outer_mm2": 76.23772705636345,
+    "h_rim_inner_mid_mm": 2.0000000000000004,
+    "h_rim_outer_mid_mm": 2.0
+   }
+  ],
+  "Cd_curtain": 0.6161960437633076,
+  "Re_d": 7299.900616271213,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 337.0580532550812,
+  "d_mm": 24.0,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 2.0777582618099997,
+    "Qin": 0.08496462926800001,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "str_d16_x+0",
+  "cells": 73068,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.358320768448,
+  "Q_inward_Ls": -0.00038171271365999995,
+  "Q_outward_Ls": 0.35870486244,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 2.615535476939586,
+  "inward_fraction": -0.0010652821362080625,
+  "Cd_hole_vs_pout": 0.046014690431433095,
+  "p_film_min_Pa": -436.9746852,
+  "p_floor_min_Pa": -365.0443284,
+  "p_floor_max_Pa": 900.075126,
+  "area_film_subambient_mm2": 6789.239413434379,
+  "area_film_below_pout_minus10_mm2": 464.561144870718,
+  "film_force_lift_N": 3.2784672154233543,
+  "p_seat_mean_Pa": 306.54816691909787,
+  "p_seat_min_Pa": -436.9746852,
+  "p_seat_inner_mean_Pa": 651.2877306103838,
+  "p_seat_inner_min_Pa": 118.66958808,
+  "p_seat_outer_mean_Pa": -38.191396772188114,
+  "p_seat_outer_min_Pa": -436.9746852,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 1.2088384494328497,
+    "h_rim_mean_mm": 0.3402571860288414,
+    "A_curtain_mm2": 17.341032873750258,
+    "A_curtain_inner_mm2": 1.2723450247038521,
+    "A_curtain_outer_mm2": 16.068687849046405,
+    "h_rim_inner_mid_mm": 0.05,
+    "h_rim_outer_mid_mm": 1.2088384494328497
+   }
+  ],
+  "Re_d": 1888.3616394366109,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 377.10248947143555,
+  "d_mm": 16.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.358320768448,
+    "Qin": -0.00038171271365999995,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "str_d24_x+0_lam",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 1.0400684932800002,
+  "Q_inward_Ls": -0.0002877482391,
+  "Q_outward_Ls": 1.0398784809399997,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 2.6474446229174613,
+  "inward_fraction": -0.00027666277842197304,
+  "Cd_hole_vs_pout": 0.059361374202420394,
+  "p_film_min_Pa": -342.493818,
+  "p_floor_min_Pa": -240.99467159999998,
+  "p_floor_max_Pa": 899.965656,
+  "area_film_subambient_mm2": 4289.6855165390925,
+  "area_film_below_pout_minus10_mm2": 1446.2835043067944,
+  "film_force_lift_N": 3.551778529881667,
+  "p_seat_mean_Pa": 351.778708955068,
+  "p_seat_min_Pa": -342.493818,
+  "p_seat_inner_mean_Pa": 711.6152610880387,
+  "p_seat_inner_min_Pa": 127.73594279999999,
+  "p_seat_outer_mean_Pa": -8.057843177902644,
+  "p_seat_outer_min_Pa": -342.493818,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.244594845829795,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.343931290407994,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 3654.1289593742104,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 516.3313241004944,
+  "d_mm": 24.0,
+  "pb": 900,
+  "pin": 700,
+  "pout": 0,
+  "T": 0.0,
+  "model": "laminar",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.0400684932800002,
+    "Qin": -0.0002877482391,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "str_d24_x+0_pb400",
+  "cells": 98076,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.713312878262,
+  "Q_inward_Ls": -0.000119438897816,
+  "Q_outward_Ls": 0.71344979006,
+  "Q_outlet_Ls": 0.0,
+  "Q_drift_pct": 1.6102623280805386,
+  "inward_fraction": -0.00016744250868849458,
+  "Cd_hole_vs_pout": 0.06106794835652727,
+  "p_film_min_Pa": -199.0571472,
+  "p_floor_min_Pa": -150.32729519999998,
+  "p_floor_max_Pa": 400.01158919999995,
+  "area_film_subambient_mm2": 6398.512930853776,
+  "area_film_below_pout_minus10_mm2": 1986.1077389406596,
+  "film_force_lift_N": 1.4845110425608208,
+  "p_seat_mean_Pa": 143.81175601599782,
+  "p_seat_min_Pa": -199.0571472,
+  "p_seat_inner_mean_Pa": 314.8493538638665,
+  "p_seat_inner_min_Pa": 51.94354188,
+  "p_seat_outer_mean_Pa": -27.225841831870884,
+  "p_seat_outer_min_Pa": -199.0571472,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.049999999999999996,
+    "h_rim_max_mm": 2.565099928316274,
+    "h_rim_mean_mm": 0.6862357806620774,
+    "A_curtain_mm2": 52.244594845829795,
+    "A_curtain_inner_mm2": 1.9006635554218039,
+    "A_curtain_outer_mm2": 50.343931290407994,
+    "h_rim_inner_mid_mm": 0.049999999999999996,
+    "h_rim_outer_mid_mm": 2.565099928316274
+   }
+  ],
+  "Re_d": 2506.120762615997,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 500.1810133457184,
+  "d_mm": 24.0,
+  "pb": 400,
+  "pin": 300,
+  "pout": 0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "peel",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.713312878262,
+    "Qin": -0.000119438897816,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "val_d16_h0.5_kOmegaSST",
+  "cells": 70812,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.34301056825400006,
+  "Q_inward_Ls": 0.0,
+  "Q_outward_Ls": 0.0,
+  "Q_outlet_Ls": 0.34301057096000004,
+  "Q_drift_pct": 1.8449933750477712,
+  "inward_fraction": 0.0,
+  "Cd_hole_vs_pout": 0.07629439827482447,
+  "p_film_min_Pa": -71.96307252,
+  "p_floor_min_Pa": -25.41969744,
+  "p_floor_max_Pa": 300.4864296,
+  "area_film_subambient_mm2": 41.00000000000002,
+  "area_film_below_pout_minus10_mm2": 37.00000000000002,
+  "film_force_lift_N": 0.07193788354199761,
+  "p_seat_mean_Pa": 33.792246291491566,
+  "p_seat_min_Pa": -71.96307252,
+  "p_seat_inner_mean_Pa": 33.889082897869876,
+  "p_seat_inner_min_Pa": -71.06605752,
+  "p_seat_outer_mean_Pa": 33.69540968511325,
+  "p_seat_outer_min_Pa": -71.96307252,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.4999999999999999,
+    "h_rim_max_mm": 0.5000000000000001,
+    "h_rim_mean_mm": 0.5000000000000001,
+    "A_curtain_mm2": 25.482243411429927,
+    "A_curtain_inner_mm2": 12.723450247038521,
+    "A_curtain_outer_mm2": 12.758793164391406,
+    "h_rim_inner_mid_mm": 0.4999999999999999,
+    "h_rim_outer_mid_mm": 0.5
+   }
+  ],
+  "Cd_curtain": 0.6103551861985957,
+  "Re_d": 1807.676406304108,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 308.43209075927734,
+  "d_mm": 16.0,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.34301056825400006,
+    "Qin": 0.0,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "val_d16_h2_kOmegaSST",
+  "cells": 70812,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 1.3194294680300003,
+  "Q_inward_Ls": 0.0,
+  "Q_outward_Ls": 0.0,
+  "Q_outlet_Ls": 1.31942947892,
+  "Q_drift_pct": 0.16052414860510514,
+  "inward_fraction": 0.0,
+  "Cd_hole_vs_pout": 0.2934751481326893,
+  "p_film_min_Pa": -148.0208088,
+  "p_floor_min_Pa": -115.90992143999999,
+  "p_floor_max_Pa": 301.44426,
+  "area_film_subambient_mm2": 2980.5000000000005,
+  "area_film_below_pout_minus10_mm2": 1536.0000000000005,
+  "film_force_lift_N": -0.09932680311451425,
+  "p_seat_mean_Pa": -115.19723740742167,
+  "p_seat_min_Pa": -148.0208088,
+  "p_seat_inner_mean_Pa": -115.2083245966265,
+  "p_seat_inner_min_Pa": -146.83351919999998,
+  "p_seat_outer_mean_Pa": -115.18615021821687,
+  "p_seat_outer_min_Pa": -148.0208088,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 1.9999999999999996,
+    "h_rim_max_mm": 2.0000000000000004,
+    "h_rim_mean_mm": 2.0000000000000004,
+    "A_curtain_mm2": 101.92897364571971,
+    "A_curtain_inner_mm2": 50.893800988154084,
+    "A_curtain_outer_mm2": 51.035172657565624,
+    "h_rim_inner_mid_mm": 1.9999999999999996,
+    "h_rim_outer_mid_mm": 2.0
+   }
+  ],
+  "Cd_curtain": 0.5869502962653786,
+  "Re_d": 6953.434499936571,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 431.45538210868835,
+  "d_mm": 16.0,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 1.3194294680300003,
+    "Qin": 0.0,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "val_d24_h0.5_kOmegaSST",
+  "cells": 99740,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.478236020649,
+  "Q_inward_Ls": 0.0,
+  "Q_outward_Ls": 0.0,
+  "Q_outlet_Ls": 0.47823602265,
+  "Q_drift_pct": 6.584867659542718,
+  "inward_fraction": 0.0,
+  "Cd_hole_vs_pout": 0.047276456445950264,
+  "p_film_min_Pa": -34.6828578,
+  "p_floor_min_Pa": 0.22599263279999998,
+  "p_floor_max_Pa": 300.2358672,
+  "area_film_subambient_mm2": 18.999999999999996,
+  "area_film_below_pout_minus10_mm2": 11.99999999999999,
+  "film_force_lift_N": 0.11705606112944147,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.4999999999999999,
+    "h_rim_max_mm": 0.5000000000000001,
+    "h_rim_mean_mm": 0.5000000000000001,
+    "A_curtain_mm2": 38.0660673183089,
+    "A_curtain_inner_mm2": 19.00663555421804,
+    "A_curtain_outer_mm2": 19.059431764090863,
+    "h_rim_inner_mid_mm": 0.5,
+    "h_rim_outer_mid_mm": 0.5
+   }
+  ],
+  "Cd_curtain": 0.567317477351403,
+  "Re_d": 1680.2125088495825,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 707.8670847415924,
+  "d_mm": 24.0,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.478236020649,
+    "Qin": 0.0,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "val_d24_h0.5_laminar",
+  "cells": 99740,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 0.484731464152,
+  "Q_inward_Ls": 0.0,
+  "Q_outward_Ls": 0.0,
+  "Q_outlet_Ls": 0.48473149507999996,
+  "Q_drift_pct": 0.0007112020273025477,
+  "inward_fraction": 0.0,
+  "Cd_hole_vs_pout": 0.04791856941654996,
+  "p_film_min_Pa": -37.165369559999995,
+  "p_floor_min_Pa": 0.22799177639999998,
+  "p_floor_max_Pa": 300.0006936,
+  "area_film_subambient_mm2": 25.0,
+  "area_film_below_pout_minus10_mm2": 17.999999999999993,
+  "film_force_lift_N": 0.10822621685571004,
+  "p_seat_mean_Pa": 47.015496145106376,
+  "p_seat_min_Pa": -37.165369559999995,
+  "p_seat_inner_mean_Pa": 47.142947938906374,
+  "p_seat_inner_min_Pa": -35.2860642,
+  "p_seat_outer_mean_Pa": 46.888044351306384,
+  "p_seat_outer_min_Pa": -37.165369559999995,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 0.4999999999999999,
+    "h_rim_max_mm": 0.5000000000000001,
+    "h_rim_mean_mm": 0.5000000000000001,
+    "A_curtain_mm2": 38.0660673183089,
+    "A_curtain_inner_mm2": 19.00663555421804,
+    "A_curtain_outer_mm2": 19.059431764090863,
+    "h_rim_inner_mid_mm": 0.5,
+    "h_rim_outer_mid_mm": 0.5
+   }
+  ],
+  "Cd_curtain": 0.5750228329985995,
+  "Re_d": 1703.0333022508314,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 285.735164642334,
+  "d_mm": 24.0,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "T": 0.0,
+  "model": "laminar",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 0.484731464152,
+    "Qin": 0.0,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "val_d24_h2_kOmegaSST",
+  "cells": 99740,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 2.1455715548199996,
+  "Q_inward_Ls": 0.0,
+  "Q_outward_Ls": 0.0,
+  "Q_outlet_Ls": 2.1455715649,
+  "Q_drift_pct": 0.4242588777592002,
+  "inward_fraction": 0.0,
+  "Cd_hole_vs_pout": 0.21210242596419865,
+  "p_film_min_Pa": -197.0368092,
+  "p_floor_min_Pa": -153.02164679999998,
+  "p_floor_max_Pa": 301.116078,
+  "area_film_subambient_mm2": 3585.000000000003,
+  "area_film_below_pout_minus10_mm2": 2092.0000000000014,
+  "film_force_lift_N": -0.16307803389542436,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 1.9999999999999996,
+    "h_rim_max_mm": 2.0000000000000004,
+    "h_rim_mean_mm": 2.0000000000000004,
+    "A_curtain_mm2": 152.2642692732356,
+    "A_curtain_inner_mm2": 76.02654221687216,
+    "A_curtain_outer_mm2": 76.23772705636345,
+    "h_rim_inner_mid_mm": 2.0,
+    "h_rim_outer_mid_mm": 2.0
+   }
+  ],
+  "Cd_curtain": 0.6363072778925958,
+  "Re_d": 7538.152730838111,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 837.4153418540955,
+  "d_mm": 24.0,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "T": 0.0,
+  "model": "kOmegaSST",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 2.1455715548199996,
+    "Qin": 0.0,
+    "blister": 0.0
+   }
+  ]
+ },
+ {
+  "case": "val_d24_h2_laminar",
+  "cells": 99740,
+  "mesh_ok": true,
+  "label": "final",
+  "Q_hole_Ls": 91.93044059319999,
+  "Q_inward_Ls": 0.0,
+  "Q_outward_Ls": 0.0,
+  "Q_outlet_Ls": 91.9503588594,
+  "Q_drift_pct": 6748.9113979194035,
+  "inward_fraction": 0.0,
+  "Cd_hole_vs_pout": 9.08786725195524,
+  "p_film_min_Pa": -36110304.239999995,
+  "p_floor_min_Pa": -38458235.4,
+  "p_floor_max_Pa": 22512297.84,
+  "area_film_subambient_mm2": 2795.500000000002,
+  "area_film_below_pout_minus10_mm2": 2795.500000000002,
+  "film_force_lift_N": -3908.7366676240954,
+  "p_seat_mean_Pa": -4416827.755471594,
+  "p_seat_min_Pa": -36110304.239999995,
+  "p_seat_inner_mean_Pa": -5999006.151531912,
+  "p_seat_inner_min_Pa": -36110304.239999995,
+  "p_seat_outer_mean_Pa": -2834649.359411276,
+  "p_seat_outer_min_Pa": -25946665.92,
+  "rim": [
+   {
+    "hole": [
+     0.0,
+     0.0
+    ],
+    "h_rim_min_mm": 1.9999999999999996,
+    "h_rim_max_mm": 2.0000000000000004,
+    "h_rim_mean_mm": 2.0000000000000004,
+    "A_curtain_mm2": 152.2642692732356,
+    "A_curtain_inner_mm2": 76.02654221687216,
+    "A_curtain_outer_mm2": 76.23772705636345,
+    "h_rim_inner_mid_mm": 2.0,
+    "h_rim_outer_mid_mm": 2.0
+   }
+  ],
+  "Cd_curtain": 27.263601755865718,
+  "Re_d": 322984.1951660841,
+  "blister_max_mm": 0.0,
+  "blister_min_mm": 0.0,
+  "wall_s": 300.8750193119049,
+  "d_mm": 24.0,
+  "pb": 300,
+  "pin": 0.0,
+  "pout": 0.0,
+  "T": 0.0,
+  "model": "laminar",
+  "profile": "flat",
+  "holes_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "history": [
+   {
+    "it": 0,
+    "Q": 91.93044059319999,
+    "Qin": 0.0,
+    "blister": 0.0
+   }
+  ]
+ }
+]

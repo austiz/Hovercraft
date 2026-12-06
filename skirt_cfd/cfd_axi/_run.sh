@@ -1,0 +1,1 @@
+cd ~/hovercfd/cfd_axi/$1 && sed -i "s/endTime [0-9]*;/endTime $2;/; s/writeInterval [0-9]*; purgeWrite/writeInterval $2; purgeWrite/; s/timeStart [0-9]*;/timeStart $3;/" system/controlDict && /usr/bin/time -f "%e s" simpleFoam > log.simpleFoam 2>&1; tail -3 log.simpleFoam; grep -c "^Time =" log.simpleFoam

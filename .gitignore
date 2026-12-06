@@ -11,3 +11,15 @@ sliced/
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# Python / numba caches
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+
+# skirt study: solver logs and binary field dumps (regenerate with the run_*.py scripts;
+# the JSON results, plots and write-ups are committed)
+skirt_cfd/**/*.log
+skirt_cfd/**/*.npz
+skirt_cfd/**/*.npy

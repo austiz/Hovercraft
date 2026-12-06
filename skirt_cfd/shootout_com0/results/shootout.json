@@ -1,0 +1,1812 @@
+{
+ "solver": "skirt3d_sc.py = donut_3d/skirt3d_a_trim.py + pillow_3d retry + time budget",
+ "thresholds_N_unverified": {
+  "calibratable float": 0.03,
+  "TT-6 tolerable": 0.2,
+  "run completes": 1.0
+ },
+ "cases": [
+  {
+   "name": "A_trim_11.0V_2730g_com0",
+   "design": "donut S4",
+   "sheet": "trim",
+   "V": 11.0,
+   "W_g": 2730.0,
+   "F_c_local_N": 1.6742284049333866,
+   "F_c_global_N": 1.811354958542469,
+   "drag_local_N": {
+    "0.05": 0.0837,
+    "0.2": 0.3348,
+    "0.3": 0.5023,
+    "0.4": 0.6697
+   },
+   "drag_global_N": {
+    "0.05": 0.0906,
+    "0.2": 0.3623,
+    "0.3": 0.5434,
+    "0.4": 0.7245
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 507.97117740026465,
+   "Q_Ls": 13.040898868627467,
+   "I_A_law_unverified": 2.1479786784182155,
+   "plan_mm": [
+    354.4425729450958,
+    345.3130868880072
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 56.00312188105751,
+   "roll_deg": 0.0527869064012463,
+   "pitch_deg": -0.010809798404208058,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009262667104242485,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.425
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.417
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.368
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.372
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.045
+    },
+    "side_F": {
+     "gap": 2.030263733885716,
+     "F": 0.0
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.046
+    },
+    "side_B": {
+     "gap": 0.41764598459072666,
+     "F": 0.0
+    }
+   },
+   "pad": {
+    "min_clearance_mm": 22.613202218963373,
+    "mean_clearance_mm": 28.09155393693568,
+    "contact_force_N": 0.0,
+    "contact_area_cm2": 0.0
+   },
+   "tie_tension_N": [
+    3.6360880163861795,
+    3.64631213730357,
+    2.836933256774171,
+    2.8403634491778322
+   ],
+   "contact_area_cm2": 55.32000000000001,
+   "footprint_cm2": 154.8,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 1.5828768981741863,
+     "area_cm2": 50.040000000000006
+    },
+    "side land r>=100": {
+     "F_N": 0.0913515067591999,
+     "area_cm2": 5.28
+    }
+   },
+   "converged": true,
+   "root_r_Pa": 1.19081983396012,
+   "root_bracket_Pa": [
+    502.3888306784172,
+    516.7008126678005
+   ],
+   "n_eval": 4,
+   "time_budget_hit": false,
+   "dr_res": 0.0019504637813121902,
+   "ptc_res": 0.09189096131718966,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.029157956800676416,
+    "droll_deg": -6.994509585485355e-07,
+    "dpitch_deg": -7.596513756891155e-05
+   },
+   "hop": {
+    "bracket_Pa": [
+     502.3888306784172,
+     516.7008126678005
+    ],
+    "final_r_Pa": 1.19081983396012,
+    "steepest_dQ_dpb_Ls_per_Pa": 0.0408,
+    "steepest_between_pb_pb_Q_Q": [
+     508.0,
+     516.7,
+     13.041,
+     13.397
+    ],
+    "Q_of_pb_evals": [
+     [
+      502.4,
+      12.875
+     ],
+     [
+      508.0,
+      13.041
+     ],
+     [
+      516.7,
+      13.397
+     ],
+     [
+      568.2,
+      15.124
+     ]
+    ],
+    "bracket_closed_unconverged": false,
+    "jump_flag": false
+   },
+   "run_s": 226.4078209400177,
+   "n_holes": 6,
+   "hole_area_mm2": 1298.5459074348053
+  },
+  {
+   "name": "A_trim_12.2V_2641g_com0",
+   "design": "donut S4",
+   "sheet": "trim",
+   "V": 12.2,
+   "W_g": 2641.0,
+   "F_c_local_N": 2.7884760797318875,
+   "F_c_global_N": 2.9306838793902132,
+   "drag_local_N": {
+    "0.05": 0.1394,
+    "0.2": 0.5577,
+    "0.3": 0.8365,
+    "0.4": 1.1154
+   },
+   "drag_global_N": {
+    "0.05": 0.1465,
+    "0.2": 0.5861,
+    "0.3": 0.8792,
+    "0.4": 1.1723
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 578.0006964658039,
+   "Q_Ls": 15.867809686793647,
+   "I_A_law_unverified": 2.7165805061276034,
+   "plan_mm": [
+    352.12684570984527,
+    343.36814737453994
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 57.59528960652383,
+   "roll_deg": 0.08063430860977805,
+   "pitch_deg": -0.009620462475864714,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009643401891621241,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.629
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.614
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.533
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.539
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.232
+    },
+    "side_F": {
+     "gap": 2.2402641407740886,
+     "F": 0.0
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.242
+    },
+    "side_B": {
+     "gap": 0.2784278518814159,
+     "F": 0.0
+    }
+   },
+   "pad": {
+    "min_clearance_mm": 23.026232298542986,
+    "mean_clearance_mm": 28.073392127427443,
+    "contact_force_N": 0.0,
+    "contact_area_cm2": 0.0
+   },
+   "tie_tension_N": [
+    4.856398691348989,
+    4.87603176380573,
+    3.8055866631699073,
+    3.8202851366097437
+   ],
+   "contact_area_cm2": 75.04,
+   "footprint_cm2": 179.4,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 2.313988738620084,
+     "area_cm2": 59.24
+    },
+    "side land r>=100": {
+     "F_N": 0.4744873411118031,
+     "area_cm2": 15.8
+    }
+   },
+   "converged": true,
+   "root_r_Pa": -0.537389844321865,
+   "root_bracket_Pa": [
+    571.013948582384,
+    579.3351292329913
+   ],
+   "n_eval": 8,
+   "time_budget_hit": false,
+   "dr_res": 0.001434042267312923,
+   "ptc_res": 0.02110870569400447,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 6.754766169305953e-05,
+    "droll_deg": 0.0002677970952204998,
+    "dpitch_deg": -0.00113820882457129
+   },
+   "hop": {
+    "bracket_Pa": [
+     571.013948582384,
+     579.3351292329913
+    ],
+    "final_r_Pa": -0.537389844321865,
+    "steepest_dQ_dpb_Ls_per_Pa": 0.328,
+    "steepest_between_pb_pb_Q_Q": [
+     579.3,
+     607.4,
+     15.901,
+     25.111
+    ],
+    "Q_of_pb_evals": [
+     [
+      431.1,
+      10.338
+     ],
+     [
+      507.4,
+      13.33
+     ],
+     [
+      549.6,
+      14.86
+     ],
+     [
+      571.0,
+      15.601
+     ],
+     [
+      578.0,
+      15.868
+     ],
+     [
+      579.3,
+      15.901
+     ],
+     [
+      607.4,
+      25.111
+     ],
+     [
+      662.3,
+      17.044
+     ]
+    ],
+    "bracket_closed_unconverged": false,
+    "jump_flag": true
+   },
+   "run_s": 418.2177257537842,
+   "n_holes": 6,
+   "hole_area_mm2": 1298.5459074348053
+  },
+  {
+   "name": "A_trim_9.9V_2730g_com0",
+   "design": "donut S4",
+   "sheet": "trim",
+   "V": 9.9,
+   "W_g": 2730.0,
+   "F_c_local_N": 0.9450891547474589,
+   "F_c_global_N": 1.090712422512352,
+   "drag_local_N": {
+    "0.05": 0.0473,
+    "0.2": 0.189,
+    "0.3": 0.2835,
+    "0.4": 0.378
+   },
+   "drag_global_N": {
+    "0.05": 0.0545,
+    "0.2": 0.2181,
+    "0.3": 0.3272,
+    "0.4": 0.4363
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 444.57503708999997,
+   "Q_Ls": 10.511083738958584,
+   "I_A_law_unverified": 1.6871726720418119,
+   "plan_mm": [
+    356.6856307815925,
+    347.14081395949955
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 54.3078717469043,
+   "roll_deg": -0.0275280283947519,
+   "pitch_deg": -0.009419045190280695,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.052482916016148934,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009509814379254815,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.253
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.251
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.219
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.223
+    },
+    "side_R": {
+     "gap": 0.052482916016148934,
+     "F": 0.0
+    },
+    "side_F": {
+     "gap": 1.5285698219418968,
+     "F": 0.0
+    },
+    "side_L": {
+     "gap": 0.0526491947244777,
+     "F": 0.0
+    },
+    "side_B": {
+     "gap": 0.6170183585416037,
+     "F": 0.0
+    }
+   },
+   "pad": {
+    "min_clearance_mm": 22.44680671982402,
+    "mean_clearance_mm": 27.844073070417714,
+    "contact_force_N": 0.0,
+    "contact_area_cm2": 0.0
+   },
+   "tie_tension_N": [
+    2.6842986286158137,
+    2.6889842948690093,
+    2.0684612816641854,
+    2.072616839847441
+   ],
+   "contact_area_cm2": 37.32,
+   "footprint_cm2": 131.44,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.9450891547474589,
+     "area_cm2": 37.32
+    },
+    "side land r>=100": {
+     "F_N": 6.231455874194567e-118,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": true,
+   "root_r_Pa": 0.9148734457127148,
+   "root_bracket_Pa": [
+    441.15231446717655,
+    450.00362172320894
+   ],
+   "n_eval": 4,
+   "time_budget_hit": false,
+   "dr_res": 0.0010441323711778234,
+   "ptc_res": 0.2727195091645971,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.028728245844475527,
+    "droll_deg": -0.0006025179032951676,
+    "dpitch_deg": 0.0006009131909651706
+   },
+   "hop": {
+    "bracket_Pa": [
+     441.15231446717655,
+     450.00362172320894
+    ],
+    "final_r_Pa": 0.9148734457127148,
+    "steepest_dQ_dpb_Ls_per_Pa": 0.0475,
+    "steepest_between_pb_pb_Q_Q": [
+     444.6,
+     450.0,
+     10.511,
+     10.769
+    ],
+    "Q_of_pb_evals": [
+     [
+      441.2,
+      10.404
+     ],
+     [
+      444.6,
+      10.511
+     ],
+     [
+      450.0,
+      10.769
+     ],
+     [
+      486.8,
+      12.278
+     ]
+    ],
+    "bracket_closed_unconverged": false,
+    "jump_flag": false
+   },
+   "run_s": 239.35220313072205,
+   "n_holes": 6,
+   "hole_area_mm2": 1298.5459074348053
+  },
+  {
+   "name": "B_rect_11.0V_2641g_com0",
+   "design": "pillow P50d32r120",
+   "sheet": "rect",
+   "V": 11.0,
+   "W_g": 2641.0,
+   "F_c_local_N": 0.4851002289213465,
+   "F_c_global_N": 0.9605338408339894,
+   "drag_local_N": {
+    "0.05": 0.0243,
+    "0.2": 0.097,
+    "0.3": 0.1455,
+    "0.4": 0.194
+   },
+   "drag_global_N": {
+    "0.05": 0.048,
+    "0.2": 0.1921,
+    "0.3": 0.2882,
+    "0.4": 0.3842
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "p_b_Pa": 697.9817643378416,
+   "Q_Ls": 6.17576602645188,
+   "I_A_law_unverified": 1.8200782545090393,
+   "plan_mm": [
+    353.1417530971029,
+    343.7994873430386
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 87.49523153993673,
+   "roll_deg": -0.011166227230673424,
+   "pitch_deg": -0.00012295055660456358,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009305527864336815,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.112
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.112
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.109
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.11
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.015
+    },
+    "side_F": {
+     "gap": 0.15947051546047103,
+     "F": 0.0
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.015
+    },
+    "side_B": {
+     "gap": 0.16824704005018107,
+     "F": 0.0
+    }
+   },
+   "pad": null,
+   "tie_tension_N": [],
+   "contact_area_cm2": 16.64,
+   "footprint_cm2": 260.64,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 3.8513751058182283e-146,
+     "area_cm2": 0.0
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.37447494519250724,
+     "area_cm2": 13.680000000000001
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.11062528372883926,
+     "area_cm2": 2.96
+    },
+    "side land r>=100": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": true,
+   "root_r_Pa": 2.944073999059583,
+   "root_bracket_Pa": [
+    695.5143986490627,
+    699.1162196455158
+   ],
+   "n_eval": 9,
+   "time_budget_hit": false,
+   "dr_res": 0.0006969665467179241,
+   "ptc_res": 0.014241537384065273,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.0,
+    "droll_deg": 0.0,
+    "dpitch_deg": 0.0
+   },
+   "hop": {
+    "bracket_Pa": [
+     695.5143986490627,
+     699.1162196455158
+    ],
+    "final_r_Pa": 2.944073999059583,
+    "steepest_dQ_dpb_Ls_per_Pa": 1.2214,
+    "steepest_between_pb_pb_Q_Q": [
+     699.1,
+     710.4,
+     6.406,
+     20.159
+    ],
+    "Q_of_pb_evals": [
+     [
+      563.7,
+      0.073
+     ],
+     [
+      621.0,
+      0.96
+     ],
+     [
+      649.4,
+      1.814
+     ],
+     [
+      674.8,
+      3.725
+     ],
+     [
+      690.4,
+      5.831
+     ],
+     [
+      695.5,
+      6.034
+     ],
+     [
+      698.0,
+      6.176
+     ],
+     [
+      699.1,
+      6.406
+     ],
+     [
+      710.4,
+      20.159
+     ]
+    ],
+    "bracket_closed_unconverged": false,
+    "jump_flag": true
+   },
+   "run_s": 328.2955992221832,
+   "n_holes": 19,
+   "hole_area_mm2": 15280.706667060753
+  },
+  {
+   "name": "B_trim_11.0V_2730g_com0",
+   "design": "pillow P50d32r120",
+   "sheet": "trim",
+   "V": 11.0,
+   "W_g": 2730.0,
+   "F_c_local_N": 0.582441067586209,
+   "F_c_global_N": 0.9150720110285444,
+   "drag_local_N": {
+    "0.05": 0.0291,
+    "0.2": 0.1165,
+    "0.3": 0.1747,
+    "0.4": 0.233
+   },
+   "drag_global_N": {
+    "0.05": 0.0458,
+    "0.2": 0.183,
+    "0.3": 0.2745,
+    "0.4": 0.366
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "p_b_Pa": 712.1866017363345,
+   "Q_Ls": 3.91233293531914,
+   "I_A_law_unverified": 1.711969542393094,
+   "plan_mm": [
+    341.0431537615083,
+    331.81607148273304
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 85.70151817914727,
+   "roll_deg": 0.0028959787344331983,
+   "pitch_deg": -0.015750576870365598,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009451676927811232,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.131
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.131
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.132
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.126
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.029
+    },
+    "side_F": {
+     "gap": 0.04662911685183846,
+     "F": 0.0
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.029
+    },
+    "side_B": {
+     "gap": 0.05298701434035417,
+     "F": 0.0
+    }
+   },
+   "pad": null,
+   "tie_tension_N": [],
+   "contact_area_cm2": 18.64,
+   "footprint_cm2": 270.71999999999997,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 2.717538180713047e-126,
+     "area_cm2": 0.0
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.4697346311357614,
+     "area_cm2": 15.760000000000002
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.11270643645044769,
+     "area_cm2": 2.880000000000001
+    },
+    "side land r>=100": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": false,
+   "root_r_Pa": 46.83246323987419,
+   "root_bracket_Pa": [
+    710.5900800710159,
+    712.6533006324222
+   ],
+   "n_eval": 7,
+   "time_budget_hit": false,
+   "dr_res": 0.000673663478125788,
+   "ptc_res": 0.06455224572885117,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.0,
+    "droll_deg": 0.0,
+    "dpitch_deg": 0.0
+   },
+   "hop": {
+    "bracket_Pa": [
+     710.5900800710159,
+     712.6533006324222
+    ],
+    "final_r_Pa": 46.83246323987419,
+    "steepest_dQ_dpb_Ls_per_Pa": 13.0155,
+    "steepest_between_pb_pb_Q_Q": [
+     712.2,
+     712.7,
+     3.912,
+     9.987
+    ],
+    "Q_of_pb_evals": [
+     [
+      568.2,
+      0.0
+     ],
+     [
+      671.7,
+      1.404
+     ],
+     [
+      695.0,
+      2.556
+     ],
+     [
+      706.2,
+      3.58
+     ],
+     [
+      710.6,
+      3.896
+     ],
+     [
+      712.2,
+      3.912
+     ],
+     [
+      712.7,
+      9.987
+     ]
+    ],
+    "bracket_closed_unconverged": true,
+    "jump_flag": true
+   },
+   "run_s": 278.68950843811035,
+   "n_holes": 19,
+   "hole_area_mm2": 15280.706667060753
+  },
+  {
+   "name": "B_trim_12.2V_2641g_com0",
+   "design": "pillow P50d32r120",
+   "sheet": "trim",
+   "V": 12.2,
+   "W_g": 2641.0,
+   "F_c_local_N": 0.6533120265447829,
+   "F_c_global_N": 1.5608815052797531,
+   "drag_local_N": {
+    "0.05": 0.0327,
+    "0.2": 0.1307,
+    "0.3": 0.196,
+    "0.4": 0.2613
+   },
+   "drag_global_N": {
+    "0.05": 0.078,
+    "0.2": 0.3122,
+    "0.3": 0.4683,
+    "0.4": 0.6244
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 697.1960565948152,
+   "Q_Ls": 11.880842512748991,
+   "I_A_law_unverified": 2.5053761660920277,
+   "plan_mm": [
+    340.93436930787533,
+    331.7322617274041
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 85.95694832708386,
+   "roll_deg": 0.0037021278146990117,
+   "pitch_deg": -0.007789498499197049,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009256325130462877,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.2599669469536581,
+     "F": 0.0
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.177
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.079
+    },
+    "corner_BR": {
+     "gap": 0.03985769305270017,
+     "F": 0.0
+    },
+    "side_R": {
+     "gap": 1.0684632960128713,
+     "F": 0.0
+    },
+    "side_F": {
+     "gap": 0.0,
+     "F": 0.017
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.026
+    },
+    "side_B": {
+     "gap": 0.044102119706490195,
+     "F": 0.0
+    }
+   },
+   "pad": null,
+   "tie_tension_N": [],
+   "contact_area_cm2": 14.840000000000002,
+   "footprint_cm2": 187.0,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 0.15072133229385437,
+     "area_cm2": 2.0
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.4597352983071784,
+     "area_cm2": 11.8
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.04285539594375023,
+     "area_cm2": 1.04
+    },
+    "side land r>=100": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": false,
+   "root_r_Pa": 13.725655158182008,
+   "root_bracket_Pa": [
+    696.8097681866592,
+    698.7859232358063
+   ],
+   "n_eval": 7,
+   "time_budget_hit": false,
+   "dr_res": 0.0013641003720286779,
+   "ptc_res": 2344.0983905979347,
+   "ptc_conv": false,
+   "last_deck_increment": {
+    "dz_mm": -0.07130750756633152,
+    "droll_deg": -0.018298527185361717,
+    "dpitch_deg": 0.047015000938288205
+   },
+   "hop": {
+    "bracket_Pa": [
+     696.8097681866592,
+     698.7859232358063
+    ],
+    "final_r_Pa": 13.725655158182008,
+    "steepest_dQ_dpb_Ls_per_Pa": 18.9782,
+    "steepest_between_pb_pb_Q_Q": [
+     696.8,
+     697.2,
+     4.55,
+     11.881
+    ],
+    "Q_of_pb_evals": [
+     [
+      662.3,
+      1.747
+     ],
+     [
+      681.8,
+      3.0
+     ],
+     [
+      696.8,
+      4.55
+     ],
+     [
+      697.2,
+      11.881
+     ],
+     [
+      698.8,
+      24.229
+     ],
+     [
+      717.7,
+      43.854
+     ],
+     [
+      858.3,
+      48.737
+     ]
+    ],
+    "bracket_closed_unconverged": true,
+    "jump_flag": true
+   },
+   "run_s": 1494.0594873428345,
+   "n_holes": 19,
+   "hole_area_mm2": 15280.706667060753
+  },
+  {
+   "name": "B_trim_9.9V_2730g_com0",
+   "design": "pillow P50d32r120",
+   "sheet": "trim",
+   "V": 9.9,
+   "W_g": 2730.0,
+   "F_c_local_N": 1.6527203783276696,
+   "F_c_global_N": 1.8357780140332318,
+   "drag_local_N": {
+    "0.05": 0.0826,
+    "0.2": 0.3305,
+    "0.3": 0.4958,
+    "0.4": 0.6611
+   },
+   "drag_global_N": {
+    "0.05": 0.0918,
+    "0.2": 0.3672,
+    "0.3": 0.5507,
+    "0.4": 0.7343
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 666.4761152994188,
+   "Q_Ls": 1.1752331869674695,
+   "I_A_law_unverified": 1.285853938445036,
+   "plan_mm": [
+    341.8599063662914,
+    332.21285186915486
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 83.88944612083569,
+   "roll_deg": -0.0010628657719452292,
+   "pitch_deg": -0.01375178297515973,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009202071685568837,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.316
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.325
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.322
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.315
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.067
+    },
+    "side_F": {
+     "gap": 0.0,
+     "F": 0.073
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.069
+    },
+    "side_B": {
+     "gap": 0.0,
+     "F": 0.066
+    }
+   },
+   "pad": null,
+   "tie_tension_N": [],
+   "contact_area_cm2": 58.64,
+   "footprint_cm2": 303.28000000000003,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 3.4323317098733707e-12,
+     "area_cm2": 0.0
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 1.247865244261353,
+     "area_cm2": 49.839999999999996
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.40485513406288426,
+     "area_cm2": 8.8
+    },
+    "side land r>=100": {
+     "F_N": 4.534426893568643e-203,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": true,
+   "root_r_Pa": 1.4255017137629693,
+   "root_bracket_Pa": [
+    664.9231754619519,
+    668.3078564081057
+   ],
+   "n_eval": 7,
+   "time_budget_hit": false,
+   "dr_res": 0.0015717777388491007,
+   "ptc_res": 0.05312248031552187,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.0,
+    "droll_deg": 0.0,
+    "dpitch_deg": 0.0
+   },
+   "hop": {
+    "bracket_Pa": [
+     664.9231754619519,
+     668.3078564081057
+    ],
+    "final_r_Pa": 1.4255017137629693,
+    "steepest_dQ_dpb_Ls_per_Pa": 0.1975,
+    "steepest_between_pb_pb_Q_Q": [
+     666.5,
+     668.3,
+     1.175,
+     1.537
+    ],
+    "Q_of_pb_evals": [
+     [
+      486.8,
+      0.0
+     ],
+     [
+      590.5,
+      0.163
+     ],
+     [
+      642.4,
+      1.189
+     ],
+     [
+      661.7,
+      1.092
+     ],
+     [
+      664.9,
+      1.147
+     ],
+     [
+      666.5,
+      1.175
+     ],
+     [
+      668.3,
+      1.537
+     ]
+    ],
+    "bracket_closed_unconverged": false,
+    "jump_flag": false
+   },
+   "run_s": 166.47017979621887,
+   "n_holes": 19,
+   "hole_area_mm2": 15280.706667060753
+  },
+  {
+   "name": "C_trim_11.0V_2730g_com0",
+   "design": "pillow R12d32r110",
+   "sheet": "trim",
+   "V": 11.0,
+   "W_g": 2730.0,
+   "F_c_local_N": 0.9469695961927677,
+   "F_c_global_N": 1.6300882718088792,
+   "drag_local_N": {
+    "0.05": 0.0473,
+    "0.2": 0.1894,
+    "0.3": 0.2841,
+    "0.4": 0.3788
+   },
+   "drag_global_N": {
+    "0.05": 0.0815,
+    "0.2": 0.326,
+    "0.3": 0.489,
+    "0.4": 0.652
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 579.301513393072,
+   "Q_Ls": 10.845337993439653,
+   "I_A_law_unverified": 2.043111757669113,
+   "plan_mm": [
+    343.76404291961774,
+    333.6797098031278
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 80.11735093778157,
+   "roll_deg": 0.0031096646651335744,
+   "pitch_deg": -0.011956492173062168,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009215200790403796,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.129
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.128
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.13
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.131
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.07
+    },
+    "side_F": {
+     "gap": 0.0,
+     "F": 0.013
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.069
+    },
+    "side_B": {
+     "gap": 0.0,
+     "F": 0.012
+    }
+   },
+   "pad": null,
+   "tie_tension_N": [],
+   "contact_area_cm2": 205.8,
+   "footprint_cm2": 408.84000000000003,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 0.1931355714440081,
+     "area_cm2": 140.4
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.6107629753540298,
+     "area_cm2": 47.24
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.018804876502509938,
+     "area_cm2": 14.6
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.1242661728922198,
+     "area_cm2": 3.5599999999999996
+    },
+    "side land r>=100": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": true,
+   "root_r_Pa": -5.15906946703501,
+   "root_bracket_Pa": [
+    578.6957284733494,
+    582.3051961198499
+   ],
+   "n_eval": 7,
+   "time_budget_hit": false,
+   "dr_res": 0.0013338412821320665,
+   "ptc_res": 0.01971345599358173,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.0,
+    "droll_deg": 0.0,
+    "dpitch_deg": 0.0
+   },
+   "hop": {
+    "bracket_Pa": [
+     578.6957284733494,
+     582.3051961198499
+    ],
+    "final_r_Pa": -5.15906946703501,
+    "steepest_dQ_dpb_Ls_per_Pa": 0.6645,
+    "steepest_between_pb_pb_Q_Q": [
+     582.3,
+     712.7,
+     11.622,
+     98.239
+    ],
+    "Q_of_pb_evals": [
+     [
+      568.2,
+      9.122
+     ],
+     [
+      575.4,
+      10.033
+     ],
+     [
+      578.3,
+      10.579
+     ],
+     [
+      578.7,
+      10.577
+     ],
+     [
+      579.3,
+      10.845
+     ],
+     [
+      582.3,
+      11.622
+     ],
+     [
+      712.7,
+      98.239
+     ]
+    ],
+    "bracket_closed_unconverged": false,
+    "jump_flag": true
+   },
+   "run_s": 270.6072950363159,
+   "n_holes": 12,
+   "hole_area_mm2": 9650.972631827844
+  },
+  {
+   "name": "C_trim_12.2V_2641g_com0",
+   "design": "pillow R12d32r110",
+   "sheet": "trim",
+   "V": 12.2,
+   "W_g": 2641.0,
+   "F_c_local_N": 0.5874068571523066,
+   "F_c_global_N": 1.2451597702767465,
+   "drag_local_N": {
+    "0.05": 0.0294,
+    "0.2": 0.1175,
+    "0.3": 0.1762,
+    "0.4": 0.235
+   },
+   "drag_global_N": {
+    "0.05": 0.0623,
+    "0.2": 0.249,
+    "0.3": 0.3735,
+    "0.4": 0.4981
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": true
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 579.8380837035741,
+   "Q_Ls": 15.203616657890963,
+   "I_A_law_unverified": 2.68139575435968,
+   "plan_mm": [
+    343.2335100327334,
+    333.15254893890835
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 81.20238193640198,
+   "roll_deg": 0.00018761375230430074,
+   "pitch_deg": -0.01272129078560689,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009218644167146395,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.054
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.05
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.05
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.05
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.038
+    },
+    "side_F": {
+     "gap": 0.014665199684943156,
+     "F": 0.0
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.035
+    },
+    "side_B": {
+     "gap": 0.014543812023453047,
+     "F": 0.0
+    }
+   },
+   "pad": null,
+   "tie_tension_N": [],
+   "contact_area_cm2": 163.4,
+   "footprint_cm2": 385.36,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 0.23407363674632264,
+     "area_cm2": 132.72
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 0.2765284876363981,
+     "area_cm2": 18.240000000000002
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.02466951128707079,
+     "area_cm2": 10.760000000000002
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.052135221482514885,
+     "area_cm2": 1.6800000000000002
+    },
+    "side land r>=100": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": false,
+   "root_r_Pa": 21.010508891067275,
+   "root_bracket_Pa": [
+    578.3750119717367,
+    580.8740901370179
+   ],
+   "n_eval": 10,
+   "time_budget_hit": false,
+   "dr_res": 0.001796615017649975,
+   "ptc_res": 0.06981310367985848,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.0,
+    "droll_deg": 0.0,
+    "dpitch_deg": 0.0
+   },
+   "hop": {
+    "bracket_Pa": [
+     578.3750119717367,
+     580.8740901370179
+    ],
+    "final_r_Pa": 21.010508891067275,
+    "steepest_dQ_dpb_Ls_per_Pa": 3.0308,
+    "steepest_between_pb_pb_Q_Q": [
+     579.8,
+     580.9,
+     15.204,
+     18.344
+    ],
+    "Q_of_pb_evals": [
+     [
+      356.6,
+      0.211
+     ],
+     [
+      417.6,
+      0.0
+     ],
+     [
+      494.6,
+      6.653
+     ],
+     [
+      553.2,
+      13.121
+     ],
+     [
+      568.5,
+      12.884
+     ],
+     [
+      575.1,
+      14.136
+     ],
+     [
+      578.4,
+      14.877
+     ],
+     [
+      579.8,
+      15.204
+     ],
+     [
+      580.9,
+      18.344
+     ],
+     [
+      662.3,
+      47.929
+     ]
+    ],
+    "bracket_closed_unconverged": true,
+    "jump_flag": true
+   },
+   "run_s": 505.7582585811615,
+   "n_holes": 12,
+   "hole_area_mm2": 9650.972631827844
+  },
+  {
+   "name": "C_trim_9.9V_2730g_com0",
+   "design": "pillow R12d32r110",
+   "sheet": "trim",
+   "V": 9.9,
+   "W_g": 2730.0,
+   "F_c_local_N": 1.5748859341846089,
+   "F_c_global_N": 1.9078826579616344,
+   "drag_local_N": {
+    "0.05": 0.0787,
+    "0.2": 0.315,
+    "0.3": 0.4725,
+    "0.4": 0.63
+   },
+   "drag_global_N": {
+    "0.05": 0.0954,
+    "0.2": 0.3816,
+    "0.3": 0.5724,
+    "0.4": 0.7632
+   },
+   "classes_local": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "classes_global": {
+    "calibratable float": false,
+    "TT-6 tolerable": false,
+    "run completes": false
+   },
+   "p_b_Pa": 548.0912892209153,
+   "Q_Ls": 6.32540158360342,
+   "I_A_law_unverified": 1.5072434141267421,
+   "plan_mm": [
+    344.68268402596937,
+    334.5934348512712
+   ],
+   "rule3a_ok": true,
+   "lip_mm": 78.33895188088992,
+   "roll_deg": 0.002333523601241296,
+   "pitch_deg": -0.010331970375550193,
+   "worst_corner_gap_mm": 0.0,
+   "worst_side_gap_mm": 0.0,
+   "land_min_gap_mm": 0.0,
+   "min_gap_film_mm": 0.0009210226242685001,
+   "sectors": {
+    "corner_FR": {
+     "gap": 0.0,
+     "F": 0.267
+    },
+    "corner_FL": {
+     "gap": 0.0,
+     "F": 0.272
+    },
+    "corner_BL": {
+     "gap": 0.0,
+     "F": 0.273
+    },
+    "corner_BR": {
+     "gap": 0.0,
+     "F": 0.269
+    },
+    "side_R": {
+     "gap": 0.0,
+     "F": 0.081
+    },
+    "side_F": {
+     "gap": 0.0,
+     "F": 0.056
+    },
+    "side_L": {
+     "gap": 0.0,
+     "F": 0.08
+    },
+    "side_B": {
+     "gap": 0.0,
+     "F": 0.057
+    }
+   },
+   "pad": null,
+   "tie_tension_N": [],
+   "contact_area_cm2": 280.36,
+   "footprint_cm2": 441.0,
+   "regions": {
+    "centre_r<70 (pad zone)": {
+     "F_N": 0.13883766452092572,
+     "area_cm2": 136.88
+    },
+    "hole crescents (within 1 radius of a rim)": {
+     "F_N": 1.0697391550803614,
+     "area_cm2": 104.28000000000002
+    },
+    "inner annulus 70-100 (not at holes)": {
+     "F_N": 0.02834092838304564,
+     "area_cm2": 30.400000000000002
+    },
+    "corner land r>=100 (diagonal +-22.5 deg)": {
+     "F_N": 0.3379681862002768,
+     "area_cm2": 8.8
+    },
+    "side land r>=100": {
+     "F_N": 0.0,
+     "area_cm2": 0.0
+    }
+   },
+   "converged": true,
+   "root_r_Pa": 1.586413841132753,
+   "root_bracket_Pa": [
+    538.2846539008834,
+    590.5189256324225
+   ],
+   "n_eval": 7,
+   "time_budget_hit": false,
+   "dr_res": 0.0018823467949991006,
+   "ptc_res": 0.09481647722975808,
+   "ptc_conv": true,
+   "last_deck_increment": {
+    "dz_mm": 0.0,
+    "droll_deg": 0.0,
+    "dpitch_deg": 0.0
+   },
+   "hop": {
+    "bracket_Pa": [
+     538.2846539008834,
+     590.5189256324225
+    ],
+    "final_r_Pa": 1.586413841132753,
+    "steepest_dQ_dpb_Ls_per_Pa": 0.4206,
+    "steepest_between_pb_pb_Q_Q": [
+     548.1,
+     590.5,
+     6.448,
+     24.291
+    ],
+    "Q_of_pb_evals": [
+     [
+      486.8,
+      0.858
+     ],
+     [
+      509.7,
+      2.137
+     ],
+     [
+      523.5,
+      3.402
+     ],
+     [
+      538.3,
+      5.177
+     ],
+     [
+      548.1,
+      6.325
+     ],
+     [
+      548.1,
+      6.448
+     ],
+     [
+      590.5,
+      24.291
+     ]
+    ],
+    "bracket_closed_unconverged": false,
+    "jump_flag": true
+   },
+   "run_s": 363.99884057044983,
+   "n_holes": 12,
+   "hole_area_mm2": 9650.972631827844
+  }
+ ],
+ "errors": [],
+ "validation": {
+  "ours": {
+   "F_loc": 0.4851002289213465,
+   "F_glob": 0.9605338408339894,
+   "p_b": 697.9817643378416,
+   "Q": 6.17576602645188
+  },
+  "pillow_3d": {
+   "F_loc": 0.4851002289213465,
+   "F_glob": 0.9605338408339894,
+   "p_b": 697.9817643378416,
+   "Q": 6.17576602645188
+  },
+  "dev_F_loc": 0.0,
+  "dev_F_glob": 0.0,
+  "within_30pct": true
+ },
+ "decision": {
+  "rule": "donut justified only if at BOTH 9.9 V and 11 V (2730 g, trim, COM 0): F_c(donut) <= 0.5 x min(F_c pillows) AND F_c(donut) <= min(F_c pillows) - 0.3 N; else keep the pillow: P50d32r120 if its F_c is lowest and its 12.2 V current <= 2.0 A (law), else R12d32r110.  Applied on local F_c (global shown alongside).",
+  "per_voltage": {
+   "9.9_F_c_local_N": {
+    "donut": 0.9450891547474589,
+    "P50": 1.6527203783276696,
+    "R12": 1.5748859341846089,
+    "best_pillow": 1.5748859341846089,
+    "ratio": 0.6001000670799534,
+    "diff": 0.62979677943715,
+    "donut_passes": false
+   },
+   "9.9_F_c_global_N": {
+    "donut": 1.090712422512352,
+    "P50": 1.8357780140332318,
+    "R12": 1.9078826579616344,
+    "best_pillow": 1.8357780140332318,
+    "ratio": 0.5941417830340174,
+    "diff": 0.7450655915208799,
+    "donut_passes": false
+   },
+   "11.0_F_c_local_N": {
+    "donut": 1.6742284049333866,
+    "P50": 0.582441067586209,
+    "R12": 0.9469695961927677,
+    "best_pillow": 0.582441067586209,
+    "ratio": 2.874502671784178,
+    "diff": -1.0917873373471778,
+    "donut_passes": false
+   },
+   "11.0_F_c_global_N": {
+    "donut": 1.811354958542469,
+    "P50": 0.9150720110285444,
+    "R12": 1.6300882718088792,
+    "best_pillow": 0.9150720110285444,
+    "ratio": 1.9794671203050995,
+    "diff": -0.8962829475139247,
+    "donut_passes": false
+   }
+  },
+  "P50_lowest_both": false,
+  "P50_12.2V_I_A": 2.5053761660920277,
+  "verdict": "keep the pillow: R12d32r110"
+ }
+}

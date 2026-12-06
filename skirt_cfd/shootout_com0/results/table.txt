@@ -1,0 +1,89 @@
+case                       Fc_loc Fc_glb  drag(loc) mu .05/.2/.3/.4        p_b      Q     I      plan   lip cornGap   pad conv  r_Pa   bracket     hop
+A_trim_11.0V_2730g_com0     1.674  1.811  0.084/0.335/0.502/0.670        508  13.04  2.15  354x 345  56.0   0.000  0.00 T    +1.2   502-  517 False
+A_trim_12.2V_2641g_com0     2.788  2.931  0.139/0.558/0.837/1.115        578  15.87  2.72  352x 343  57.6   0.000  0.00 T    -0.5   571-  579 True
+A_trim_9.9V_2730g_com0      0.945  1.091  0.047/0.189/0.283/0.378        445  10.51  1.69  357x 347  54.3   0.000  0.00 T    +0.9   441-  450 False
+B_rect_11.0V_2641g_com0     0.485  0.961  0.024/0.097/0.145/0.194        698   6.18  1.82  353x 344  87.5   0.000  0.00 T    +2.9   696-  699 True
+B_trim_11.0V_2730g_com0     0.582  0.915  0.029/0.117/0.175/0.233        712   3.91  1.71  341x 332  85.7   0.000  0.00 F   +46.8   711-  713 True
+B_trim_12.2V_2641g_com0     0.653  1.561  0.033/0.131/0.196/0.261        697  11.88  2.51  341x 332  86.0   0.000  0.00 F   +13.7   697-  699 True
+B_trim_9.9V_2730g_com0      1.653  1.836  0.083/0.331/0.496/0.661        666   1.18  1.29  342x 332  83.9   0.000  0.00 T    +1.4   665-  668 False
+C_trim_11.0V_2730g_com0     0.947  1.630  0.047/0.189/0.284/0.379        579  10.85  2.04  344x 334  80.1   0.000  0.00 T    -5.2   579-  582 True
+C_trim_12.2V_2641g_com0     0.587  1.245  0.029/0.117/0.176/0.235        580  15.20  2.68  343x 333  81.2   0.000  0.00 F   +21.0   578-  581 True
+C_trim_9.9V_2730g_com0      1.575  1.908  0.079/0.315/0.472/0.630        548   6.33  1.51  345x 335  78.3   0.000  0.00 T    +1.6   538-  591 True
+
+A_trim_11.0V_2730g_com0 regions: corner land r>=100 (diagonal +-22.5 deg) 1.583 N, side land r>=100 0.091 N
+    sectors: corner_FR gap 0.0 F 0.425, corner_FL gap 0.0 F 0.417, corner_BL gap 0.0 F 0.368, corner_BR gap 0.0 F 0.372, side_R gap 0.0 F 0.045, side_F gap 2.03 F 0.0, side_L gap 0.0 F 0.046, side_B gap 0.418 F 0.0
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=False   time budget hit False, n_eval 4, dr_res 0.0019504637813121902, ptc_res 0.09189096131718966
+A_trim_12.2V_2641g_com0 regions: corner land r>=100 (diagonal +-22.5 deg) 2.314 N, side land r>=100 0.474 N
+    sectors: corner_FR gap 0.0 F 0.629, corner_FL gap 0.0 F 0.614, corner_BL gap 0.0 F 0.533, corner_BR gap 0.0 F 0.539, side_R gap 0.0 F 0.232, side_F gap 2.24 F 0.0, side_L gap 0.0 F 0.242, side_B gap 0.278 F 0.0
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=False   time budget hit False, n_eval 8, dr_res 0.001434042267312923, ptc_res 0.02110870569400447
+A_trim_9.9V_2730g_com0 regions: corner land r>=100 (diagonal +-22.5 deg) 0.945 N
+    sectors: corner_FR gap 0.0 F 0.253, corner_FL gap 0.0 F 0.251, corner_BL gap 0.0 F 0.219, corner_BR gap 0.0 F 0.223, side_R gap 0.052 F 0.0, side_F gap 1.529 F 0.0, side_L gap 0.053 F 0.0, side_B gap 0.617 F 0.0
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=True   time budget hit False, n_eval 4, dr_res 0.0010441323711778234, ptc_res 0.2727195091645971
+B_rect_11.0V_2641g_com0 regions: hole crescents (within 1 radius of a rim) 0.374 N, corner land r>=100 (diagonal +-22.5 deg) 0.111 N
+    sectors: corner_FR gap 0.0 F 0.112, corner_FL gap 0.0 F 0.112, corner_BL gap 0.0 F 0.109, corner_BR gap 0.0 F 0.11, side_R gap 0.0 F 0.015, side_F gap 0.159 F 0.0, side_L gap 0.0 F 0.015, side_B gap 0.168 F 0.0
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=True   time budget hit False, n_eval 9, dr_res 0.0006969665467179241, ptc_res 0.014241537384065273
+B_trim_11.0V_2730g_com0 regions: hole crescents (within 1 radius of a rim) 0.470 N, corner land r>=100 (diagonal +-22.5 deg) 0.113 N
+    sectors: corner_FR gap 0.0 F 0.131, corner_FL gap 0.0 F 0.131, corner_BL gap 0.0 F 0.132, corner_BR gap 0.0 F 0.126, side_R gap 0.0 F 0.029, side_F gap 0.047 F 0.0, side_L gap 0.0 F 0.029, side_B gap 0.053 F 0.0
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=True   time budget hit False, n_eval 7, dr_res 0.000673663478125788, ptc_res 0.06455224572885117
+B_trim_12.2V_2641g_com0 regions: centre_r<70 (pad zone) 0.151 N, hole crescents (within 1 radius of a rim) 0.460 N, corner land r>=100 (diagonal +-22.5 deg) 0.043 N
+    sectors: corner_FR gap 0.26 F 0.0, corner_FL gap 0.0 F 0.177, corner_BL gap 0.0 F 0.079, corner_BR gap 0.04 F 0.0, side_R gap 1.068 F 0.0, side_F gap 0.0 F 0.017, side_L gap 0.0 F 0.026, side_B gap 0.044 F 0.0
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=True   time budget hit False, n_eval 7, dr_res 0.0013641003720286779, ptc_res 2344.0983905979347
+B_trim_9.9V_2730g_com0 regions: hole crescents (within 1 radius of a rim) 1.248 N, corner land r>=100 (diagonal +-22.5 deg) 0.405 N
+    sectors: corner_FR gap 0.0 F 0.316, corner_FL gap 0.0 F 0.325, corner_BL gap 0.0 F 0.322, corner_BR gap 0.0 F 0.315, side_R gap 0.0 F 0.067, side_F gap 0.0 F 0.073, side_L gap 0.0 F 0.069, side_B gap 0.0 F 0.066
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=False   time budget hit False, n_eval 7, dr_res 0.0015717777388491007, ptc_res 0.05312248031552187
+C_trim_11.0V_2730g_com0 regions: centre_r<70 (pad zone) 0.193 N, hole crescents (within 1 radius of a rim) 0.611 N, inner annulus 70-100 (not at holes) 0.019 N, corner land r>=100 (diagonal +-22.5 deg) 0.124 N
+    sectors: corner_FR gap 0.0 F 0.129, corner_FL gap 0.0 F 0.128, corner_BL gap 0.0 F 0.13, corner_BR gap 0.0 F 0.131, side_R gap 0.0 F 0.07, side_F gap 0.0 F 0.013, side_L gap 0.0 F 0.069, side_B gap 0.0 F 0.012
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=True   time budget hit False, n_eval 7, dr_res 0.0013338412821320665, ptc_res 0.01971345599358173
+C_trim_12.2V_2641g_com0 regions: centre_r<70 (pad zone) 0.234 N, hole crescents (within 1 radius of a rim) 0.277 N, inner annulus 70-100 (not at holes) 0.025 N, corner land r>=100 (diagonal +-22.5 deg) 0.052 N
+    sectors: corner_FR gap 0.0 F 0.054, corner_FL gap 0.0 F 0.05, corner_BL gap 0.0 F 0.05, corner_BR gap 0.0 F 0.05, side_R gap 0.0 F 0.038, side_F gap 0.015 F 0.0, side_L gap 0.0 F 0.035, side_B gap 0.015 F 0.0
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=True   time budget hit False, n_eval 10, dr_res 0.001796615017649975, ptc_res 0.06981310367985848
+C_trim_9.9V_2730g_com0 regions: centre_r<70 (pad zone) 0.139 N, hole crescents (within 1 radius of a rim) 1.070 N, inner annulus 70-100 (not at holes) 0.028 N, corner land r>=100 (diagonal +-22.5 deg) 0.338 N
+    sectors: corner_FR gap 0.0 F 0.267, corner_FL gap 0.0 F 0.272, corner_BL gap 0.0 F 0.273, corner_BR gap 0.0 F 0.269, side_R gap 0.0 F 0.081, side_F gap 0.0 F 0.056, side_L gap 0.0 F 0.08, side_B gap 0.0 F 0.057
+    classes(local): calibratable float=False, TT-6 tolerable=False, run completes=False   time budget hit False, n_eval 7, dr_res 0.0018823467949991006, ptc_res 0.09481647722975808
+
+VALIDATION D: ours F_loc 0.485 / glob 0.961, p_b 698, Q 6.18  vs pillow_3d F_loc 0.485 / glob 0.961, p_b 698, Q 6.18  -> dev +0 % local, within 30 %: True
+
+DECISION: {
+ "rule": "donut justified only if at BOTH 9.9 V and 11 V (2730 g, trim, COM 0): F_c(donut) <= 0.5 x min(F_c pillows) AND F_c(donut) <= min(F_c pillows) - 0.3 N; else keep the pillow: P50d32r120 if its F_c is lowest and its 12.2 V current <= 2.0 A (law), else R12d32r110.  Applied on local F_c (global shown alongside).",
+ "per_voltage": {
+  "9.9_F_c_local_N": {
+   "donut": 0.9450891547474589,
+   "P50": 1.6527203783276696,
+   "R12": 1.5748859341846089,
+   "best_pillow": 1.5748859341846089,
+   "ratio": 0.6001000670799534,
+   "diff": 0.62979677943715,
+   "donut_passes": false
+  },
+  "9.9_F_c_global_N": {
+   "donut": 1.090712422512352,
+   "P50": 1.8357780140332318,
+   "R12": 1.9078826579616344,
+   "best_pillow": 1.8357780140332318,
+   "ratio": 0.5941417830340174,
+   "diff": 0.7450655915208799,
+   "donut_passes": false
+  },
+  "11.0_F_c_local_N": {
+   "donut": 1.6742284049333866,
+   "P50": 0.582441067586209,
+   "R12": 0.9469695961927677,
+   "best_pillow": 0.582441067586209,
+   "ratio": 2.874502671784178,
+   "diff": -1.0917873373471778,
+   "donut_passes": false
+  },
+  "11.0_F_c_global_N": {
+   "donut": 1.811354958542469,
+   "P50": 0.9150720110285444,
+   "R12": 1.6300882718088792,
+   "best_pillow": 0.9150720110285444,
+   "ratio": 1.9794671203050995,
+   "diff": -0.8962829475139247,
+   "donut_passes": false
+  }
+ },
+ "P50_lowest_both": false,
+ "P50_12.2V_I_A": 2.5053761660920277,
+ "verdict": "keep the pillow: R12d32r110"
+}

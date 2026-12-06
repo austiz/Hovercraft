@@ -1,0 +1,10 @@
+{
+ "name": "blw_tieN4_6d28r95_9.9V_2730g",
+ "build": "blower",
+ "fan": {
+  "model": "Delta BFB1212GH (solver 'real')",
+  "shutoff_Pa": 694.2375000000002
+ },
+ "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+ "run_s": 1078.8144772052765
+}
