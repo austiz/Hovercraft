@@ -34,7 +34,7 @@ its nature, not only a fault.  The 22 000 rpm motor ("A") pulls ~5 A and
   the electrical gates below differ by motor.
 - Switch off, **spin the prop by hand**.  It must turn a full turn
   freely, nothing touching the cage above (4 mm clearance) or the tube
-  wall (4.5 mm).  Check the collet grub screw is tight and the prop nut
+  wall (4.5 mm; 2.5 mm in the 2026-12-05 `fan_duct`).  Check the collet grub screw is tight and the prop nut
   snug.  A rubbing or loose prop explains "no lift" all by itself.
 
 ### Step 1 — which way is it blowing (10 seconds)
@@ -91,10 +91,12 @@ step is the RS-550 backup with its AA holders.
 
 Flip the craft and check, in this order:
 
-- **Skirt holes in the bag?**  Two ~Ø24 mm for the blower deck (open
-  them toward Ø28 if it floats but drags), six ~Ø25 mm for the propeller
+- **Skirt holes in the bag?**  Six Ø28 mm on r 95 round the screwed-on
+  `skirt_pad` for the blower deck (the tied centre, marked on
+  `skirt_cut_template.pdf`, no patches; open them to Ø30 only if it
+  floats but drags), six ~Ø25 mm for the propeller
   deck: ring just outside the wear pad, centres ~10 cm from the bag's
-  centre, evenly spaced (`skirt_hole_template.pdf` marks them, each cut
+  centre, evenly spaced (`skirt_hole_template.pdf` page 2 marks them, each cut
   through a tape patch).  The first-build instructions never said to cut
   them (now fixed, ENGINEERING_CHECK §9.3 step 7).  **No holes = no lift**, full stop: the bag inflates hard
   and sits there.
@@ -195,5 +197,5 @@ margin on tired ones.
 ## If race day arrives and it still won't float
 
 Rule 3c: failure to levitate is a ×0.8 construction-score penalty, **not
-a disqualification** — run anyway.  And the cheapest 190 g of margin is
-always the 20 loose nickels (2 points of 20).
+a disqualification** — run anyway.  And the cheapest 100 g of margin is
+always 20 nickels out of the bin, 10 from each slot (2 points of 20).

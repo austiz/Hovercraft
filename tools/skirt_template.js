@@ -3,8 +3,10 @@
 //
 //   node tools/skirt_template.js
 //
-// Page 1 is the blower deck (the race build): two holes.  Page 2 is the
-// propeller deck (the backup): six holes.  The centre of each page is cut
+// Page 1 is the blower deck's OLD two-hole skirt, superseded on 2026-12-05 by
+// the tied centre (six Ø28 holes round the screwed-on skirt_pad: skirt_cut_template.pdf,
+// tools/skirt_cut_template.js).  Page 2 is the
+// propeller deck (the backup): six holes, still current.  The centre of each page is cut
 // out to the wear pad's size, so the template drops round the pad and
 // centres itself on the bag.  US Letter, printed at actual size; a 100 mm
 // bar and the 200 mm between the top and bottom holes check the scale both ways.
@@ -38,10 +40,12 @@ const LEAD      = 1.45;  // line spacing, as a multiple of the font size
 
 const PAGES = [
   {
-    title: "Blower deck (race build)",
-    holes: 2, d: 24, later: [26, 28], start: 90,   // ENGINEERING_CHECK 8.7: two holes, open toward 28 in steps
-    extra: ["Dashed circles (Ø26, Ø28): open a hole to the next one",
-            "only if the craft drags, then float-test again."],
+    // Superseded 2026-12-05: the race skirt is the tied centre (6 x Ø28 on r 95 round the screwed-on
+    // skirt_pad, skirt_cfd/SKIRT_SPEC.md), cut from skirt_cut_template.pdf.  Kept so page 2 stays page 2 and the old skirt can be redone.
+    title: "Blower: OLD 2-hole skirt (superseded)",
+    holes: 2, d: 24, later: [26, 28], start: 90,   // the old layout: two holes, open toward 28 in steps
+    extra: ["SUPERSEDED: the race skirt is the tied centre:",
+            "6 x Ø28 round skirt_pad, skirt_cut_template.pdf."],
   },
   {
     title: "Propeller deck (backup)",
@@ -105,7 +109,7 @@ function blocks(p) {
     { x: -HALF_W, y: -108, size: 6.5, bold: false, lines: [
       "Made by tools/skirt_template.js from WEAR_PAD_D = " + WEAR_PAD_D,
       "in hovercraft_parts.scad and ENGINEERING_CHECK.md 9.3",
-      "step 7. Page 1: blower deck. Page 2: propeller deck." ] },
+      "step 7. Page 1: old blower skirt. Page 2: propeller deck." ] },
   ];
 }
 // Helvetica averages about half an em a character (bold capitals ~0.7): a safe-side width.

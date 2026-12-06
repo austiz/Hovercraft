@@ -18,8 +18,8 @@ Final Score = **best of two runs**; Run Score = DS + TS + MS, max **40 + 40 + 20
 | Mass Score | **4R + 0.1N**, max 20 | carry nickels; they only have to *stay on* |
 
 - **A complete run with every nickel aboard is ≥ 60 points before the time
-  even matters.**  All the nickels = 4 rolls (16) + half roll (2) + 20 loose
-  (2) = exactly 20.  That is ~1 kg of payload and zero precision required.
+  even matters.**  All the nickels = 4 rolls (16) + the fifth roll loose in
+  the bin, 2 × 20 (4) = exactly 20.  That is ~1 kg of payload and zero precision required.
 - Time error costs **40/TT points per second**: 6.7 pts/s at TT 6, 3.3 at
   TT 12, 2.2 at TT 18.  Short target times punish spread hardest.
 - **The ramp caps the score at 60** (DS × 0.5, MS = 0).  It is salvage for a
@@ -79,8 +79,8 @@ Final Score = **best of two runs**; Run Score = DS + TS + MS, max **40 + 40 + 20
 3. **Carry every nickel — 20 pts.**  Pure lift margin, zero precision.  The
    cheapest 20 points in the event, and many teams can't take them.
 4. **Time — up to 40.**  Within 10 % of TT ≈ 36 pts.  After that it is a
-   repeatability game: 0.3 s of spread at TT 12 ≈ 1 pt (see §3.1 of the
-   engineering check).
+   repeatability game: 0.3 s of spread at TT 12 ≈ 1 pt (see `archive/NOZZLE.md`
+   §3.1).
 5. **Tactics — run 2 recalibration.**  Run 1 doubles as a calibration run
    on the real track.  With the thrust fan there is no magic number
    (thrust does not scale with weight): if run 1 on the chart's card for
@@ -93,18 +93,20 @@ Final Score = **best of two runs**; Run Score = DS + TS + MS, max **40 + 40 + 20
 Rule gates — verify with calipers and a mock inspection (cross-ref
 `ENGINEERING_CHECK.md` §4):
 
-- [ ] No 3/8" (9.525 mm) opening reaches any propeller, **including from
-  underneath** (this craft: 6.5 mm ring slots everywhere).
+- [ ] No 3/8" (9.525 mm) opening reaches any blade, **including from
+  underneath** (the RS-550 backup: 6.5 mm ring slots everywhere; the race
+  build's low cradles leave the blower inlet and the thrust fan's faces
+  open, an open item until guarded).
 - [ ] Battery labels original and visible; 10 × 1.2 V NiMH = 12.0 V exactly;
   never mix in a 1.5 V cell.
 - [ ] Dowel ≥ 1/4", within 3.0 cm of the **inflated skirt's** front edge, top
-  ≥ 20 cm above the track — and the *only* thing on the craft taller than
-  ~15 cm, because photogate beams sit at 17 ± 2 cm and the dowel must break
-  them first.
+  ≥ 20 cm above the track.  Photogate beams sit at 17 ± 2 cm and the dowel
+  must break them first: on the race build the blower's top is ~22 cm up,
+  inside the beam band, but the dowel leads it (check with the gates).
 - [ ] 40.0 cm cube measured **levitated, skirt inflated**.
-- [ ] Dowel crosses the start line within 3 s of launch (this design's
-  dowel is 19.6 mm behind the skirt front; with the skirt front 5 mm
-  behind the line, as rule 4l requires, it crosses in ~2.1 s at TT 18;
+- [ ] Dowel crosses the start line within 3 s of launch (start it 2.5 cm
+  behind the line, measured with a ruler; the craft is then fully behind
+  the line, as rule 4l requires, and it crosses in ~2.1 s at TT 18;
   the craft may start further back, and that run-in is free speed up to
   the 3 s: §5.5 of the engineering check).
 - [ ] Same start position every run, calibration and race: a ruler from
@@ -127,15 +129,15 @@ Race-day robustness, learned from past failures:
 - [ ] One full charge on race morning, ending just before impound;
   open-circuit ≥ 13.3 V races, < 13.0 V takes the spare pack.  ~2 % of
   battery sag ≈ 0.2 s at TT 12.  Log drift
-  across a session (§8.2 test 7).
+  across a session (`rs550/ENGINEERING_CHECK.md` §8.2 test 7).
 - [ ] Drift test with the "0" card before runs — no creep means level and no
   leaks.
 - [ ] Spares in impound (spare parts are allowed) — the impound box packs,
   in one zip bag: propeller + adapter, the card set and zero card under a
   rubber band, the laminated chart, second charged
   battery set (cells stored separately per rule 2a), a complete spare
-  skirt (wear pad and skirt holes done, ready to tape on), a roll of
-  the skirt tape, 3 spare `wear_pad`s, spare `tray_bar` and `bin_lid`,
+  skirt (holes cut and screw points punched, ready to screw and tape on), a roll of
+  the skirt tape, a spare `skirt_pad` and four M4 × 10 (backup craft: 3 spare `wear_pad`s), spare `tray_bar` and `bin_lid`,
   M3 × 8 screws + nuts, glue, tape.
 - [ ] Category B eye protection, plus spares — no glasses, no run.
 
@@ -152,19 +154,20 @@ Race-day robustness, learned from past failures:
 5. **Run 2 — the timed one.**  Still full nickels, still seriously timed
    (tie-breaker #1 is best TS over all runs).
 
-- If lift is marginal on the day: shed the 20 loose nickels first (−2 pts),
-  then the half roll (−2).  Never risk the complete run for mass.
+- If lift is marginal on the day: shed 20 nickels from the bin (−2 pts), 10 from
+  each slot, then the other 20 (−2).  Never risk the complete run for mass.
 - Never choose the ramp (score cap 60) unless the craft cannot start on flat
   at all.
 
 ## 6. What this means for this build
 
-- **Full-load lift margin is the gating number** (§5.3, §8.1): it alone
-  decides the 20 Mass points and whether the run completes.  Motor B (40k)
-  if its pack passes the heat test, else A; run the §8.2 test-day protocol
-  before committing.
+- **Full-load lift margin is the gating number** (§5.2 and §8.7 for the
+  blower; `rs550/ENGINEERING_CHECK.md` §5.3, §8.1 for the backup): it alone
+  decides the 20 Mass points and whether the run completes.  For the RS-550
+  backup: motor B (40k) if its pack passes the heat test, else A; run the
+  backup's §8.2 test-day protocol before committing.
 - **Repeatability (spread, not average) is the Time Score budget** — the
-  v1-vs-v2 nozzle spread test (§3.1) decides the orifice system; the average
+  v1-vs-v2 nozzle spread test (`archive/NOZZLE.md` §3.1) decided the orifice system; the average
   is whatever calibration makes it.
 - Add a **rough-surface calibration session** (plywood/OSB) to the §6 tune
   list; the MI/PA story is the strongest field evidence found.

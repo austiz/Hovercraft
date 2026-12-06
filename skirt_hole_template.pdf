@@ -13,7 +13,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Length 4105 >>
+<< /Length 4114 >>
 stream
 2.835 0 0 2.835 306 396 cm
 1 J 1 j
@@ -106,7 +106,7 @@ BT /F2 3.175 Tf 73 2.2 Td (FRONT) Tj ET
 50 -126.35 m 50 -122.35 l S
 BT /F1 2.469 Tf -17 -130.55 Td (100 mm: check with a ruler) Tj ET
 BT /F2 4.233 Tf -101.6 128.85 Td (AEOLUS SKIRT HOLES) Tj ET
-BT /F2 3.175 Tf -101.6 123.35 Td (Blower deck \(race build\)) Tj ET
+BT /F2 3.175 Tf -101.6 123.35 Td (Blower: OLD 2-hole skirt \(superseded\)) Tj ET
 BT /F1 2.822 Tf -101.6 118.35 Td (2 holes, Ø24 mm, centres 100 mm from the centre) Tj ET
 BT /F1 2.822 Tf -101.6 114.258 Td (PRINT AT ACTUAL SIZE \(100 %\), NOT "FIT TO PAGE") Tj ET
 BT /F1 2.646 Tf 22 130.35 Td (1. Check the bar at the bottom is 100 mm and the) Tj ET
@@ -123,18 +123,18 @@ BT /F1 2.646 Tf 22 -87.509 Td (    centred on each dot. Lay the template back an
 BT /F1 2.646 Tf 22 -91.346 Td (    trace the solid circles onto the tape.) Tj ET
 BT /F1 2.646 Tf 22 -95.182 Td (6. Cut on the line, through tape and bag together.) Tj ET
 BT /F1 2.646 Tf 22 -99.019 Td (    The tape stops a hole tearing into a rip.) Tj ET
-BT /F1 2.646 Tf 22 -102.855 Td (Dashed circles \(Ø26, Ø28\): open a hole to the next one) Tj ET
-BT /F1 2.646 Tf 22 -106.692 Td (only if the craft drags, then float-test again.) Tj ET
+BT /F1 2.646 Tf 22 -102.855 Td (SUPERSEDED: the race skirt is the tied centre:) Tj ET
+BT /F1 2.646 Tf 22 -106.692 Td (6 x Ø28 round skirt_pad, skirt_cut_template.pdf.) Tj ET
 BT /F1 2.293 Tf -101.6 -108 Td (Made by tools/skirt_template.js from WEAR_PAD_D = 140) Tj ET
 BT /F1 2.293 Tf -101.6 -111.325 Td (in hovercraft_parts.scad and ENGINEERING_CHECK.md 9.3) Tj ET
-BT /F1 2.293 Tf -101.6 -114.65 Td (step 7. Page 1: blower deck. Page 2: propeller deck.) Tj ET
+BT /F1 2.293 Tf -101.6 -114.65 Td (step 7. Page 1: old blower skirt. Page 2: propeller deck.) Tj ET
 endstream
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
 endobj
 7 0 obj
-<< /Length 5132 >>
+<< /Length 5137 >>
 stream
 2.835 0 0 2.835 306 396 cm
 1 J 1 j
@@ -276,7 +276,7 @@ BT /F1 2.646 Tf 22 -102.855 Td (Start at Ø25 and go bigger only if the float) Tj
 BT /F1 2.646 Tf 22 -106.692 Td (test says so.) Tj ET
 BT /F1 2.293 Tf -101.6 -108 Td (Made by tools/skirt_template.js from WEAR_PAD_D = 140) Tj ET
 BT /F1 2.293 Tf -101.6 -111.325 Td (in hovercraft_parts.scad and ENGINEERING_CHECK.md 9.3) Tj ET
-BT /F1 2.293 Tf -101.6 -114.65 Td (step 7. Page 1: blower deck. Page 2: propeller deck.) Tj ET
+BT /F1 2.293 Tf -101.6 -114.65 Td (step 7. Page 1: old blower skirt. Page 2: propeller deck.) Tj ET
 endstream
 endobj
 8 0 obj
@@ -290,11 +290,11 @@ xref
 0000000172 00000 n 
 0000000269 00000 n 
 0000000371 00000 n 
-0000004528 00000 n 
-0000004664 00000 n 
-0000009848 00000 n 
+0000004537 00000 n 
+0000004673 00000 n 
+0000009862 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-9984
+9998
 %%EOF

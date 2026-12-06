@@ -1,5 +1,6 @@
 # Exports every printable part in hovercraft_parts.scad to the stl\ folder,
-# and the RS-550 backup build's parts to rs550\stl\ (archived there).
+# the RS-550 backup build's parts to rs550\stl\, and the retired parts to
+# archive\stl\ ($archived below).
 # Run from this folder:   powershell -ExecutionPolicy Bypass -File export_stl.ps1
 
 $out = Join-Path $PSScriptRoot "stl"
@@ -19,28 +20,40 @@ if (-not $exe) { Write-Error "OpenSCAD not found. Install it from https://opensc
 
 New-Item -ItemType Directory -Force $out | Out-Null
 
-# fan_tube / fan_guard are foam-board-deck-only now: the printed deck
-# quarters have the duct and bottom guard built in.
+# fan_tube / fan_guard are foam-board-deck-only now: the printed prop deck's
+# quarters have the bottom guard built in and its duct is fan_duct.
 $parts = "nozzle",
          "plates", "plate_zero", "plate_test",
          "nickel_tray", "tray_bar", "coin_bin", "bin_lid",
-         "stick_stand", "templates", "wear_pad", "deck_fit_test",
+         "stick_stand", "templates", "wear_pad", "skirt_posts", "skirt_pad", "skirt_gauge",
+         "deck_fit_test", "bdeck_fit_test",
          "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_cradle", "blower_cradle_low",
          "tfan_cradle", "tfan_cradle_low", "tfan120_cradle", "tfan120_cradle_low", "tfan120_adapter", "tfan_cards", "tfan_zero",
-         "fan_cage", "fan_cage_hs390",
+         "fan_cage", "fan_cage_hs390", "fan_duct",
          "deck_fl", "deck_fr", "deck_bl", "deck_br"
 
 # the RS-550 + propeller backup build: these go to rs550\stl\, not stl\
-$rs550 = "fan_cage", "fan_cage_hs390",
+$rs550 = "fan_cage", "fan_cage_hs390", "fan_duct",
          "deck_fl", "deck_fr", "deck_bl", "deck_br"
 $out550 = Join-Path $PSScriptRoot "rs550\stl"
 New-Item -ItemType Directory -Force $out550 | Out-Null
+
+# archived 2026-12-05, when the low-profile cradles became the race build:
+# the tall guarded cradles, the nozzle and its speed cards (the thrust fan
+# replaced them), the 120 adapter (only for decks printed before then), the
+# foam-board templates and the prop deck's fit test.  Still exported, into
+# archive\stl\ (and the v1 nozzle set into archive\stl\v1\), not stl\
+$archived = "blower_cradle", "tfan_cradle", "tfan120_cradle",
+            "nozzle", "plates", "plate_zero", "plate_test",
+            "tfan120_adapter", "templates", "deck_fit_test"
+$outArc = Join-Path $PSScriptRoot "archive\stl"
+New-Item -ItemType Directory -Force $outArc | Out-Null
 
 # Windows PowerShell mangles quotes inside native arguments, so instead of
 # -D PART="..." each part gets a one-line wrapper (the last assignment wins).
 $failed = @()
 foreach ($part in $parts) {
-    $dir = if ($rs550 -contains $part) { $out550 } else { $out }
+    $dir = if ($rs550 -contains $part) { $out550 } elseif ($archived -contains $part) { $outArc } else { $out }
     $file = Join-Path $dir "$part.stl"
     $wrap = Join-Path $PSScriptRoot "_export_$part.scad"
     Write-Host "Rendering $part ..."
@@ -53,8 +66,8 @@ foreach ($part in $parts) {
 }
 if ($failed) { Write-Warning ("Problems with: " + ($failed -join ", ")) }
 
-# the press-fit (v1) nozzle set, for comparison, into stl\v1\
-$v1 = Join-Path $out "v1"
+# the press-fit (v1) nozzle set, for comparison, into archive\stl\v1\
+$v1 = Join-Path $outArc "v1"
 New-Item -ItemType Directory -Force $v1 | Out-Null
 foreach ($part in "nozzle", "plates", "plate_zero", "plate_test") {
     $file = Join-Path $v1 "$part.stl"
@@ -77,4 +90,4 @@ foreach ($m in @(@($out, 'FAN_TYPE = "blower";'), @($out550, 'FAN_TYPE = "prop";
     Remove-Item $wrap -ErrorAction SilentlyContinue
 }
 
-Write-Host "Done. STLs are in $out and $out550  (print nickel_tray twice; mockup_assembly is view-only)"
+Write-Host "Done. STLs are in $out, $out550 and $outArc  (print nickel_tray twice; mockup_assembly is view-only)"

@@ -6,8 +6,10 @@
 #
 # Fast pass:
 #   1. node tools\check_parts.js: the seven hand-kept part lists agree.
-#   2. PART = "assembly" evaluated to an .echo file: prints the RULE / FIT /
-#      DUCT / BLOWER / BAL lines and fails on any assert, ERROR or WARNING.
+#   2. PART = "assembly" evaluated to an .echo file, once for each build (the
+#      race build, the RS-550 backup with FAN_TYPE = "prop", and that backup's
+#      legacy built-in duct): prints the RULE / FIT / DUCT / BLOWER / TAPE / MARKS /
+#      BAL lines and fails on any assert, ERROR or WARNING.
 #   3. every dispatched part evaluated the same way (asserts inside the part
 #      modules fire at evaluation, no geometry needed, so this is quick).
 # -Stl renders the named parts to throwaway STLs (nothing in stl\ changes)
@@ -28,9 +30,10 @@ New-Item -ItemType Directory -Force $tmp | Out-Null
 $failed = @()
 
 # Runs one PART through OpenSCAD.  Returns the console log, or $null on failure.
-function Invoke-Part([string] $part, [string] $outFile, [string[]] $extra = @()) {
+# $set: extra assignments for the wrapper, e.g. 'FAN_TYPE = "prop";' (the last assignment wins).
+function Invoke-Part([string] $part, [string] $outFile, [string[]] $extra = @(), [string] $set = "") {
     $wrap = Join-Path $root "_verify_$part.scad"     # MCP and include paths want it in the repo; _*.scad is gitignored
-    "include <hovercraft_parts.scad>`nPART = `"$part`";" | Set-Content -Encoding ascii $wrap
+    "include <hovercraft_parts.scad>`nPART = `"$part`";`n$set" | Set-Content -Encoding ascii $wrap
     Remove-Item $outFile -ErrorAction SilentlyContinue     # no stale echo file read back
     $log = & $exe -o $outFile @extra $wrap 2>&1 | Out-String
     $code = $LASTEXITCODE
@@ -52,13 +55,20 @@ node tools\check_parts.js
 if ($LASTEXITCODE -ne 0) { $failed += "part lists" }
 Pop-Location
 
-# ---- 2. assembly rule checks
-Write-Host "== assembly (rule checks)" -ForegroundColor Cyan
-$log = Invoke-Part "assembly" (Join-Path $tmp "assembly.echo")
-if ($null -eq $log) { $failed += "assembly" }
-else {
-    Get-Content (Join-Path $tmp "assembly.echo") | Where-Object { $_ -match "RULE|FIT|DUCT|BLOWER|BAL " } |
-        ForEach-Object { $_ -replace '^ECHO: "?', '' -replace '"$', '' }
+# ---- 2. assembly rule checks, for each build that has to stay buildable
+$builds = @(
+    @{ name = "race build (blower)";            set = "";                                                       show = "RULE|FIT|DUCT|BLOWER|TAPE|MARKS|BAL " },
+    @{ name = "RS-550 backup (fan_duct)";       set = 'FAN_TYPE = "prop";';                                     show = "FIT|DUCT|TAPE|MARKS|BAL " },
+    @{ name = "RS-550 backup, legacy built-in duct"; set = 'FAN_TYPE = "prop"; DUCT_SPLIT = false; TIP_CLR = 4.5;'; show = "DUCT|TAPE" }
+)
+foreach ($b in $builds) {
+    Write-Host "== assembly (rule checks): $($b.name)" -ForegroundColor Cyan
+    $log = Invoke-Part "assembly" (Join-Path $tmp "assembly.echo") @() $b.set
+    if ($null -eq $log) { $failed += "assembly: $($b.name)" }
+    else {
+        Get-Content (Join-Path $tmp "assembly.echo") | Where-Object { $_ -match $b.show } |
+            ForEach-Object { $_ -replace '^ECHO: "?', '' -replace '"$', '' }
+    }
 }
 
 # ---- 3. every dispatched part, evaluation only

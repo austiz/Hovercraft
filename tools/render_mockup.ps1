@@ -32,16 +32,19 @@ $views = @(
     @($race, "03_top",                "assembly", "0,0,900,0,0,0",                   "1920,1440", "o", $B),
     @($race, "04_side",               "assembly", "900,0,80,0,0,80",                 "1920,1080", "o", $B),
     @($race, "05_blower_closeup",     "assembly", "230,300,360,0,0,70",              "1600,1200", "p", $B),
-    @($race, "06_thrust_fan_closeup", "assembly", "300,-330,230,0,-118,50",          "1600,1200", "p", $B),
+    @($race, "06_thrust_fan_closeup", "assembly", "300,-315,230,0,-103,50",         "1600,1200", "p", $B),
     @($race, "07_underside",          "mockup",   "260,420,-650,0,0,0",              "1600,1200", "p", $B),
     @($race, "08_pack_switch",        "assembly", "340,10,210,110,-100,20",          "1600,1200", "p", $B),
+    # the bare deck from above with its engraved marks and labels painted black (DECK_MARK_SHOW)
+    @($race, "09_deck_marks",         "bdeck",    "0,0,900,0,0,0",                   "1800,1700", "o", $B + "`nDECK_MARK_SHOW = true;"),
     # the RS-550 + propeller backup build (archived)
     @($r550, "01_iso_front",          "assembly", "500,640,500,0,-10,20",            "1920,1440", "p", $P),
     @($r550, "02_iso_rear",           "assembly", "-500,-640,500,0,10,20",           "1920,1440", "p", $P),
     @($r550, "03_top",                "assembly", "0,0,900,0,0,0",                   "1920,1440", "o", $P),
     @($r550, "04_side",               "assembly", "900,0,60,0,0,60",                 "1920,1080", "o", $P),
     @($r550, "05_fan_closeup",        "assembly", "170,220,340,0,0,60",              "1600,1200", "p", $P),
-    @($r550, "06_underside",          "mockup",   "260,420,-650,0,0,0",              "1600,1200", "p", $P)
+    @($r550, "06_underside",          "mockup",   "260,420,-650,0,0,0",              "1600,1200", "p", $P),
+    @($r550, "07_deck_marks",         "deck",     "0,0,900,0,0,0",                   "1800,1700", "o", $P + "`nDECK_MARK_SHOW = true;")
 )
 
 $wrap = Join-Path $root "_render_mockup.scad"
