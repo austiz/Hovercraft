@@ -23,8 +23,9 @@ Floor drag is μ × F_c, where μ is the friction coefficient between the sheet 
 **unverified**: 0.2 is used below as an example.
 
 **Mass.** The runs used 2730 g (26.8 N), the conservative figure, and the second 3-D batch also
-2600 g. Since the 2026-12-05 rebalance the loaded craft is about 2463 g by the `assembly` BAL line,
-with its centre of mass at (0, 0.1) mm, so the real craft should need about 10 % less pressure than
+2600 g. Since the 2026-12-05 rebalance the loaded craft is about 2506 g by the `assembly` BAL line (2463 g
+before the finger guards went on), with its centre of mass at (0, 0.1) mm, so the real craft should
+need about 8 % less pressure than
 the 2730 g tables say. A third batch of 3-D runs used 2466 g (section 3.1): one of its eight runs
 balanced, and the lower mass did not make Ø25 float.
 

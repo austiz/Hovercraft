@@ -45,7 +45,8 @@ race build's lift fan stands in its cradle on the deck (§8.7).
 | Part | Mounts by | Load on the joint |
 |---|---|---|
 | `blower_cradle_low`, `tfan_cradle_low` / `tfan120_cradle_low` | each base sits flat on the smooth skin and takes 4 × M4 × 10 into Ø10 deck columns (7 mm of thread for the blower's, 6.6 mm for the thrust fan's) | the fans slide into the cradles with no screws through them (§8.7, §8.8); the blower sits on foam strips that seal its outlet |
-| shutter card | stands on the thrust cradle's base in its corner guides, in front of the inlet (§8.8) | the fan's suction holds it to the guides; nothing else |
+| swiss-cheese card | stands on the thrust cradle's base in its corner guides, flat against `tfan_guard`'s front plate (§8.8) | the fan's suction holds it to the guard; nothing else |
+| `blower_guard`, `tfan_guard` | each drops into its cradle's scallop and hangs from a strap over its fan's top (§8.7, §8.8) | its own weight, as the fans; no screws |
 | nickel trays, coin bin | hot glue or foam tape; walls 14 mm hold the rolls (rule 4g: no tape or glue on the nickels themselves) | 400 g per tray; the air cushion carries it from below |
 | stick stand | glue the 46 × 36 base (32 wide neck at the edge); the arm hangs 20 mm past the deck edge | 10 g dowel. Cantilever moment ≈ 0 |
 | dowel | 6.85 mm bore (prints ~6.6), 36 mm deep + M3 × 8 set screw from the back | any 1/4" dowel (6.0–6.35) drops in; the set screw pins it. A snug bore was a mistake: printed holes shrink and a true 6.35 dowel would not have fitted |
@@ -68,7 +69,7 @@ Moved: the propeller stack's numbers are in `rs550/ENGINEERING_CHECK.md` §2.
 ## 3. Speed card (nozzle v2)
 
 Moved with the nozzle: `archive/NOZZLE.md` §3 and §3.1.  The race build's
-throttle is the thrust fan's shutter card (§8.8).
+throttle is the thrust fan's swiss-cheese card (§8.8).
 
 ---
 
@@ -76,7 +77,7 @@ throttle is the thrust fan's shutter card (§8.8).
 
 | Rule | Design | Margin |
 |---|---|---|
-| 3f-i: 3/8" (9.525 mm) dowel must not touch a moving blade | the deck's blower port: 1.2 mm plates 7 mm apart (6.2 at the chamfered edge), so the outlet side passes.  The low cradles leave the blower's inlet (open Ø80 scallop) and both thrust-fan faces (open Ø88 scallops, Ø116 on the 120) **unguarded**, and a stock wire grille does not fit (§8.7) | **open item: fails until guarded.**  Every guard must keep openings ≤ `GRID_OPEN` 7 mm |
+| 3f-i: 3/8" (9.525 mm) dowel must not touch a moving blade | the deck's blower port: 1.2 mm plates 7 mm apart (6.2 at the chamfered edge), so the outlet side passes.  The low cradles leave the blower's inlet (Ø80 scallop) and both thrust-fan faces (Ø88 scallops, Ø116 on the 120) open, and a stock wire grille does not fit (§8.7), so since 2026-12-05 each fan has a printed saddle guard: `blower_guard` (6.5 mm slots over the inlet) and `tfan_guard` / `tfan120_guard` (6.5 mm slots at the outlet, a honeycomb 6.5 mm across the flats at the inlet).  They are held by their own weight, like the fans | passes **in the model** (every opening `GRID_OPEN` 6.5, asserted ≤ 7); **not printed yet: try the 3/8" dowel on every face before the first power-up**, and check the guards cannot be lifted by the airflow or a bump |
 | underneath | the port's plates; the skirt's six holes lead to the bag, not to a fan | – |
 | 3a: 40 cm box, levitated | deck 330 × 320; the tied skirt's sheet (deck edge + 75) leaves 60.4 mm free below the ridge, and the simulations put the floating craft at **~358–363 × 349–353** (`skirt_cfd/SKIRT_SPEC.md` §4; nothing bench-tested); `SKIRT_OVER` = 30 is the safe-side bound the file checks, with the lip ridge's 1.6 mm a side → **393 × 383** | ~37 mm expected (simulated), 7 / 17 mm at the bound.  **Measure** the floating craft (§6 step 4) |
 | 3a: height | dowel top 240 mm above the deck, deck top ~61–65 mm above the floor while floating (simulated: the lip 49–54 mm up, plus the deck's 10.8) → **~305 mm**; the blower's top is 125 mm above the deck | ~95 mm |
@@ -103,16 +104,16 @@ correct the `G_*` knobs.
 | Printed deck: four bdeck quarters + dovetail keys | 224 | `G_DECK`: sliced in PLA+ with the keys, the four skirt pillars and the layer under the engraved marks (top face down, §9); the backup prop deck is 210, plus its 55 g `fan_duct`; a 5 mm foam-board deck is 80 |
 | Skirt (3 mil sheet, taped on) | 21 | `G_SKIRT`, estimate: 70 g/m² film, ~16 g for the cut sheet, + ~5 g of lip tape; its pad is the next row (the backup's taped pad is 9 g) |
 | Tied skirt centre: `skirt_pad` + its screws | 19 | `G_SKPAD`: pad 13 sliced, 4 × M4 × 10 ~6 (2026-12-05; the pillars are in the deck's figure) |
-| Lift fan: blower + cradle + base screws + foam | 346 | blower 295.0 (Delta's sheet, §8.7), `blower_cradle_low` 44 sliced (the archived tall one was 98), 4 × M4 × 10 ~6, foam strips ~1.  No screws through the blower |
-| Thrust fan, cradle, card, base screws | 206 | 92 fan 140 (Wathai's listings: 136 g US, 140 g UK; it was guessed at 190), `tfan_cradle_low` 41 sliced (the archived tall one 72), card 19, 4 × M4 × 10 ~6 (§8.8).  The 120 fan instead: 390 + 54, so +263 |
+| Lift fan: blower + cradle + guard + base screws + foam | 366 | blower 295.0 (Delta's sheet, §8.7), `blower_cradle_low` 44 and `blower_guard` 20 sliced (the archived tall cradle, guard built in, was 98), 4 × M4 × 10 ~6, foam strips ~1.  No screws through the blower |
+| Thrust fan, cradle, guard, card, base screws | 229 | 92 fan 140 (Wathai's listings: 136 g US, 140 g UK; it was guessed at 190), `tfan_cradle_low` 41 and `tfan_guard` 20 sliced (the archived tall cradle 72), a swiss-cheese card ~22 (20–22 sliced), 4 × M4 × 10 ~6 (§8.8).  The 120 fan instead: 390 + 54 + 33, so +276 |
 | Two 12 V 2000 mAh NiMH packs | 510 | Tenergy 11606, "approx. 255 g" each on Tenergy's page (§8.5) |
 | Two switches, wire, connectors | 40 | `G_SWITCH` 20 a side: switch with its leads ~12 (4.2 oz per 10), Nilight connector pair 4.5 (45.3 g per 10), ~3.5 of wire and tape |
 | Other printed parts on the craft | 83 | sliced: two trays 47 + bars 5, bin + lid 19, stand 12 (no switch brackets) |
 | Tape on the packs | 5 | four straps of duct or gaffer tape |
 | Dowel | 10 | estimate |
-| **Craft, empty** | **~1 464** | |
+| **Craft, empty** | **~1 507** | |
 | Nickels, all of them | 1 004 | rule 5d: 200 × 5.000 g, + ~1 g for each of the four roll wrappers |
-| **Craft, loaded** | **~2 468 g = 24.2 N** | `assembly`'s BAL line adds the `G_*` knobs to ~2 463 (no pack tape) |
+| **Craft, loaded** | **~2 511 g = 24.6 N** | `assembly`'s BAL line adds the `G_*` knobs to ~2 506 (no pack tape) |
 
 The thrust fan's base screws, the filled-in nozzle slot and the cradle's
 solid base added 13 g on 2026-11-07; taking the screws out of both fans
@@ -125,14 +126,16 @@ PLA+ re-slice put the deck at 216 g, and the untied P50 skirt dropped the
 25 g back (four pillars on the
 quarters, 6 g, and `skirt_pad` with its screws, 19 g).  The same day the
 makers' weights replaced the estimates: the thrust fan 50 g lighter, the
-packs 54 g, the skirt 14 g, the switches 10 g.  The 2.73 kg used
-below is now ~10 % heavy with the 92 mm
+packs 54 g, the skirt 14 g, the switches 10 g.  The finger guards put
+40 g back (also 2026-12-05) and a swiss-cheese card is ~3 g more than a
+shutter card.  The 2.73 kg used
+below is now ~9 % heavy with the 92 mm
 thrust fan: every lift margin it feeds is better than stated (the cushion
-needs ~10 % less pressure), so the figures that use it stand as the safe
+needs ~8 % less pressure), so the figures that use it stand as the safe
 side.  The one place it runs the other way is the thrust fan's time
-table (§8.8, t ∝ √m): the craft is ~5 % quicker than the table says, which
-the calibration runs absorb.  With the 120 mm fan the craft is ~2.73 kg,
-the figure used.
+table (§8.8, t ∝ √m): the craft is ~4 % quicker than the table says, which
+the calibration runs absorb.  With the 120 mm fan the craft is ~2.79 kg,
+2 % over the figure used.
 
 The first build (foam deck, nozzle, 10 loose AA cells in spring holders)
 was 1 050 / 2 050 g.  The printed deck added ~135 g, the blower and its
@@ -161,8 +164,8 @@ For the 2.73 kg loaded craft (§5.1):
   against the 243 column and take ~4 % off.
 
 Call the threshold **~240–255 Pa** for a cushion spread over the deck.
-At the ~2.46 kg the makers' weights give (§5.1) the three figures are
-229 / ~215 / 163 Pa, so **~215–230 Pa**.
+At the ~2.51 kg the makers' weights give (§5.1) the three figures are
+234 / ~219 / 166 Pa, so **~220–235 Pa**.
 With the tied skirt centre (`skirt_cfd/SKIRT_SPEC.md`, §8.7) the sheet's
 centre is screwed up to four pillars, 25 mm below the ribs, so the bag is
 a ring round the Ø140 `skirt_pad`, and its six Ø28 holes on r 95 feed the
@@ -248,21 +251,36 @@ does not depend on the weights being right:
   as the two packs weigh the same and each tray holds two rolls.
 - **Front-back by the nickels.**  The lift fan is on centre and the packs
   sit on a diagonal, one at y −107.5 and one at +109.5, so they nearly
-  cancel.  That leaves the thrust fan (206 g at the back) against the
+  cancel.  That leaves the thrust fan (229 g at the back) against the
   coin bin, which moved from 62 mm right of centre to the centreline at
   the front (`BIN_POS` (0, 98), between the stand and the lift fan) and
-  now holds 2 × 20 loose nickels: 219 g that is known to the gram.
+  now holds 2 × 20 loose nickels: 219 g that is known to the gram.  What
+  is left over is taken up by the trays: the pair sits `TRAY_Y` 3 mm
+  forward of the deck's centre (856 g, so 1 mm of tray is 0.34 mm of
+  centre of mass).
 - **Nothing taped sits on the skirt tape's lap**: the packs clear it by
-  1.1–1.2 mm, the trays by 1.5, the bin by 20 (the `TAPE` line), so the
+  1.1–1.2 mm, the trays by 1.4, the bin by 20 (the `TAPE` line), so the
   skirt comes off without moving a trim weight.
 
 `assembly` prints the result as the BAL line from the `G_*` mass knobs:
-**(0, 0.1) mm at ~2 463 g** for the race build and (0, 0) at ~2 438 g for
+**(0, 0.1) mm at ~2 506 g** for the race build and (0, 0) at ~2 461 g for
 the backup, and it now asserts both within `BAL_TARGET` (1 mm); every
 other configuration is held to `BAL_MAX` (15 mm).  The tall archived
-cradles read (0, −1.2) and the nozzle (0, 6.1); `TFAN = 120` needs its
-own layout (the heavier fan wants the rear pack moved, and it does not
-fit where it must go).
+cradles read (0, −0.3) and the nozzle (0, 7.2).
+
+**`TFAN = 120` has its own layout** (2026-12-05).  The big fan with its
+cradle and guard is 505 g at the back, 276 g more than the 92, and its
+156 mm base takes the room the rear pack stood in.  So the rear pack is
+turned a quarter (`PACK_TURN`: 53.5 across, 73.5 fore-aft) and sits at
+(107, −100), 1.5 mm clear of the tape's lap; the thrust switch moves
+forward to y −62; and the trays go forward to `TRAY_Y` 34.5 to carry the
+fan's extra moment (0.7 mm clear of the lap at their front corners).
+BAL: **(0.2, 0) mm at ~2 782 g** on the blower deck, (0.2, −0.2) at
+~2 737 g on the backup, both asserted to 1 mm (`tools/verify.ps1` runs
+them).  The 0.2 mm to the right is the turned pack standing 2 mm further
+out than the front one.  The tray and pack outlines on the deck move
+with it, so the quarters are exported for one fan or the other; the wire
+runs are not drawn for the 120.
 
 Trim it on the bench: balance the loaded craft on a pencil (SKIRT_SPEC
 §4), first along the centreline, then across it.
@@ -338,7 +356,7 @@ The motor and cage rows are the backup's: `rs550/ENGINEERING_CHECK.md` §5.6.
    axis to the skirt's front face: rule 3e allows 30 mm behind it; with
    the tied skirt the dowel should be ~3–4 mm behind it (simulated),
    which `assembly` prints as its RULE 3e figure.
-5. **Calibrate the shutter cards** (§8.8): time every card and plot it.
+5. **Calibrate the swiss-cheese cards** (§8.8): time every card and plot it.
    There is no magic number for a fan; the nozzle's calibration is in
    `archive/NOZZLE.md`.
 
@@ -352,7 +370,7 @@ The motor and cage rows are the backup's: `rs550/ENGINEERING_CHECK.md` §5.6.
 | six 1-inch skirt holes round a wear pad | six Ø28 holes on r 95 round the Ø140 `skirt_pad`, which four M4 × 10 screw to pillars under the deck (the tied centre) | the same layout with the centre held up, simulated for the blower's curve (`skirt_cfd/SKIRT_SPEC.md`): ~0.1–0.5 N on the floor instead of the two-hole skirt's ~20.  Not bench-tested |
 | stick "right at the front edge" (of the deck) | 12 mm past the deck edge | the skirt is the front edge |
 | ~150 g of PLA | ~424 g on the craft, ~591 g with the spares and fit test | sliced |
-| nozzle with speed plates | thrust fan with shutter cards (§8.8) | the nozzle could not push the loaded craft hard enough |
+| nozzle with speed plates | thrust fan with swiss-cheese cards (§8.8; shutter cards until 2026-12-05) | the nozzle could not push the loaded craft hard enough; a shutter card fed the fan from one side only |
 | loose AA cells in holders | two welded 12 V packs, one per motor (§8.5) | 1–2.4 Ω of spring contacts was the first test's "no lift" |
 | switch "through the deck" (implied) | taped on its side to the deck (a printed bracket until 2026-11-07) | foam cannot take an M12 panel nut, and a taped switch lets the wires route short |
 
@@ -457,10 +475,11 @@ the first bench test, or the first test measures a flat pack.
   16–18 AWG, lift run under 0.5 m, joins soldered and heat-shrunk.  Never let the two packs' leads
   meet: one black wire from each pack to its own motor, no shared ground
   bus.
-- **Fan safety.**  The low cradles have no finger guards yet (§4, open
-  item): unplug the pack's Nilight connector before reaching near either
-  fan, wear glasses on first power-up and keep fingers off the blower's
-  inlet and the thrust fan's faces.  The propeller's spin test is the
+- **Fan safety.**  The low cradles' finger guards are separate parts
+  that lift off (`blower_guard`, `tfan_guard`; §4): never run a fan
+  without its guard on.  Unplug the pack's Nilight connector before
+  reaching near either fan or changing a card, and wear glasses on first
+  power-up.  The propeller's spin test is the
   backup's (`rs550/ENGINEERING_CHECK.md` §8.5).
 
 ### 8.6 HS390
@@ -518,8 +537,8 @@ blower's bottom third (`BLW_LOW_H` 40, so its centre of mass sits ~20 mm
 above the walls): a 3 mm base with cheeks and end walls round it, inside
 120.6 × 32.6 (0.3 mm clear of the blower on every face, `BLW_CLR`),
 outside 123.8 × 42.  The front cheek is cut away in an **open Ø80
-scallop** over the Ø76 inlet (`BLW_GUARD_ZONE`), so nothing guards it
-(§4, open item).  The cradle's top is 45.25 mm above the deck, the
+scallop** over the Ø76 inlet (`BLW_GUARD_ZONE`), and `blower_guard`
+drops into it (below).  The cradle's top is 45.25 mm above the deck, the
 blower's top 125.25.  The base sits flat on the smooth skin and is held
 by **four M4 × 10** through ears on its front and back edges into Ø10
 columns in the deck (7 mm of thread).  **Nothing goes through the
@@ -765,7 +784,18 @@ slides into the same 0.3 mm box and sits on foam strips (the seal, above).
 **Fourth change (2026-12-05):** the low-profile cradle.  Same base, ears,
 screws, port and foam; the walls stop at `BLW_LOW_H` 40 and the front
 cheek is an open scallop, so it is 44 g against 98 and the inlet guard
-window is gone (§4, open item).  The tall cradle is archived.
+window is gone.  The tall cradle is archived.
+**Fifth change (2026-12-05):** `blower_guard`, the inlet's finger guard
+for the low cradle (rule 3f-i).  A 4 mm plate (`BG_T`) with the tall
+cradle's window in it, 6.5 mm slots between 1.6 mm bars; its round lower
+end is Ø79.4 and drops into the Ø80 scallop (`BG_FIT` 0.3 a side).  A
+40 × 2.4 mm strap runs from the plate's top over the blower, 1 mm clear
+(`BG_TOP_CLR`), and ends in a 4 mm barb with a 45° underside down the
+blower's back, so the plate cannot tip forward off the inlet.  It prints
+plate down with the strap standing, 20 g, no supports, and there are no
+screws: it goes on after the blower and lifts off.  Not printed yet: try
+the 3/8" dowel through it, and see that the blower's suction pulls the
+plate onto the cheek, not off it.
 
 Sources: Delta's specification sheets
 (delta-fan.com/Download/Spec/BFB1212GH-A.pdf and BFB1212GH-AF00.pdf:
@@ -788,9 +818,9 @@ the hub label; the 1.2 A here is the conservative bound),
 so rule 3b allows it as it allows the blower's (§8.7); it is the second
 of the two motors rule 3b permits, runs at 12 V (3f-ii), and has its own
 switch and pack (§8.5; 3f-iii, one manual switch per motor).  Rule 3f-i:
-the low cradle's faces are open Ø88 scallops (Ø116 on the 120), so
-nothing guards the impeller yet: **open item** (§4).  The archived tall
-cradle had 6.5 mm slots on both faces.
+the low cradle's faces are open Ø88 scallops (Ø116 on the 120), and
+`tfan_guard` (`tfan120_guard`) fills both: see **The guard** below.  The
+archived tall cradle had 6.5 mm slots on both faces.
 
 **Layout** (knobs under `// --- thrust fan`): the fan stands on its edge,
 axis along Y, **inlet to the front**, blowing straight back.  The cradle
@@ -811,22 +841,36 @@ that bag pressure pushed up through; a knock lifted it and the slot then
 leaked.)  The tall cradle it replaced on 2026-12-05 (`tfan_cradle`,
 archived) held the whole fan behind slotted guard plates.
 
-**How much thrust** (worked out for the archived tall cradle, with its
-slotted guard windows on both faces; the low cradle's faces are open, so
-it runs faster than this and the cards must be timed in it):  the fan has
+**The guard** (`tfan_guard`, `tfan120_guard`; 2026-12-05, not printed
+yet).  Two 3 mm plates joined by a strap: a U that drops over the fan's
+top, each plate's round lower end (Ø87.4) in the cradle's Ø88 scallop,
+the strap 0.5 mm clear of the fan (`TG_TOP_CLR`) so the plates rest in
+the scallops, 0.3 mm low.  No screws; 20 g (33 g for the 120).  The
+**back plate** has the tall cradle's window, 6.5 mm slots between 1.6 mm
+bars.  The **front plate** is a honeycomb: hexagonal cells 6.5 mm across
+the flats with 1.2 mm walls (71 % open), on the same lattice as the
+cards' holes and drawn 0.3 mm high so that, resting, the cells are on
+the fan's axis.  A card lies flat against this plate (before, there was
+nothing behind a card and air went round it), and each of its holes
+looks into one cell: no wall of the guard ever covers part of a hole.
+Slots would have put a bar across some holes and not others.  It prints
+upside down, strap on the bed, plates standing: the cell tops are
+3.75 mm bridges, no supports.  Check both faces with the 3/8" dowel.
+
+**How much thrust:**  the fan has
 its own pack (§8.5) and draws 1.2 A
 through ~0.3 Ω, so it sees a full **12 V**: the listing's free air is
-**56 L/s**.  But the cradle's slotted guard window (80 % open) is an
-orifice in front of the inlet even with no card, so the open-window
-operating point is ~32 L/s.  The jet leaves the 86 mm opening round a
+**56 L/s**.  But the guard's honeycomb (32 cm² open over the blades) is
+an orifice in front of the inlet even with no card, so the no-card
+operating point is ~29 L/s.  The jet leaves the 86 mm opening round a
 38 mm hub (the blade annulus is ≈ 47 cm²; the jet taken as 80 % of it,
-≈ 37 cm², for the slotted outlet guard): v ≈ 9 m/s,
-**F = ρ·Q²/A ≈ 0.34 N** at a 250 Pa shut-off (0.24 at 150, 0.44 at 400),
+≈ 37 cm², for the slotted outlet guard): v ≈ 8 m/s,
+**F = ρ·Q²/A ≈ 0.26 N** at a 250 Pa shut-off (0.18 at 150, 0.35 at 400),
 against the ~0.02–0.21 N the 6–18 s targets need (`archive/NOZZLE.md` §5.4).  (The model
-also prints the fan's free-air figure, 1.0 N and 3.1 s: that is the fan
-with no window at all, not reachable on the craft.)  Open, it runs the
-track in **~5.5 s** from a standing start, ~4.9 s with the run-in of
-§5.5, so TT 6 is inside its range and **every target needs a card**.
+also prints the fan's free-air figure, 1.0 N: that is the fan
+with no guard at all, not reachable on the craft.)  With no card it runs the
+track in **~6.2 s** from a standing start, ~5.5 s with the run-in of
+§5.5, so TT 6 is just inside its range and **every target needs a card**.
 Sharing the lift motor's sagging pack instead, ~10.4 V, would make every
 run ~15 % slower: flow ∝ V, pressure ∝ V².
 
@@ -837,47 +881,67 @@ flow through a smaller hole, the jet speeds up, and F = ρ·Q²/A_hole
 still leaves through the full outlet, so F ∝ Q² falls fast.  (Voltage
 would do it too, but a BLDC fan cannot run slow enough and this one's
 PWM input wants a 25 kHz logic signal; the rules do not allow a driver
-anyway.)  So the shutter card stands on the base in the corner guides on the inlet
-face, shutting the inlet from the bottom up, and leaves a window **h** mm
-high (about its number less 1 mm) open at the **top** of the inlet.  (The
-tall cradle hung it from a guide and left the window at the bottom; a top
-segment of the same height has the same area.)
+anyway.)
+
+**Swiss-cheese cards** (the user's design, 2026-12-05; they replace the
+shutter cards).  A shutter card shut the inlet from one side and left a
+window at the other, so each blade went from starved to fed once a turn.
+A swiss-cheese card covers the whole inlet and lets the air in through
+**90 round holes spread evenly over the blade annulus**, on a honeycomb
+lattice centred on the fan's axis (pitch 7.7 mm, hole centres r 20.4 to
+40.7; `tf_ch_pts()`).  Every card has the same holes in the same places;
+**only their diameter changes**, 2 mm (`TF_CH_MIN`, below that a 0.4
+nozzle's holes close up) to 6.5 mm (`TF_CH_MAX` = the guard's cell).
+Bigger holes, more air, more thrust, faster.  The edge rows run up to
+2 mm over the hub's edge and the opening's rim (`TF_CH_OVER`): holes kept
+wholly inside the annulus, 60 of them, topped out at ~7.8 s and nothing
+reached a 6 s target.  The card stands on the cradle's base in the corner
+guides, against the guard's front plate.
+
+**The number on a card is its hole size in tenths of a millimetre**
+(47 = 4.7 mm): big on the face, over the solid middle in front of the
+hub, where it faces the front of the craft, and small on top of the
+head.  Both read the right way round on the print (the head's did not on
+the shutter cards: it was drawn un-mirrored on a face seen from behind.
+The assembly preview had hidden that by mirroring the whole card).  From
+the front of the craft the head's number is upside down, not mirrored:
+read it from behind the fan.
 
 **The model** (`node tools/tfan_model.js`): the fan as a straight line
-from its shut-off pressure to free air, the window as a circular-segment
-orifice (Cd 0.62), the operating point where the two meet, F = ρ·Q²/A,
-t = √(2·s·m/F) with m = 2.73 kg (the loaded craft of §5.1, fan aboard),
-from a standing start; the race start of §5.5 makes every row ~0.89× of
-this, which calibration absorbs.  The listing
+from its shut-off pressure to free air, the card's holes as one orifice
+(Cd 0.62; for the edge rows only the part of a hole between the hub and
+the guard's window counts), the operating point where the two meet,
+F = ρ·Q²/A, t = √(2·s·m/F) with m = 2.73 kg (the loaded craft of §5.1
+is ~8 % lighter, so ~4 % quicker), and the race start of §5.5, which
+makes the timed run 0.89× the standing one.  The listing
 gives no shut-off pressure; a 92 × 38 at 5800 rpm is typically 200–400 Pa
-at 12 V, 150–300 at 10.4:
+at 12 V, 150–300 at 10.4.  Timed runs, 12 V:
 
-| Card h (mm) | window cm² | t at 150 Pa | **t at 250 Pa** | t at 400 Pa |
-|---|---|---|---|---|
-| 15 | 5.5 | 34 s | **27 s** | 22 s |
-| 20 | 8.3 | 23 | **18.5** | 15 |
-| 25 | 11.4 | 17.5 | **14** | 11.5 |
-| 30 | 13.9 | 14.7 | **11.8** | 9.7 |
-| 40 | 18.2 | 11.7 | **9.5** | 7.9 |
-| 50 | 22.2 | 9.9 | **8.1** | 6.8 |
-| 60 | 26.6 | 8.6 | **7.1** | 6.1 |
-| none (88) | 39.6 | 6.4 | **5.5** | 4.8 |
+| Card | holes (mm) | open cm² | t at 150 Pa | **t at 250 Pa** | t at 400 Pa | plate |
+|---|---|---|---|---|---|---|
+| 32 | 3.2 | 7.2 | 23.8 s | **18.8 s** | 15.2 s | `tfan_cards_b` |
+| 34 | 3.4 | 8.1 | 21.3 | **16.9** | 13.7 | `tfan_cards` |
+| 36 | 3.6 | 9.1 | 19.2 | **15.2** | 12.4 | `tfan_cards_b` |
+| 39 | 3.9 | 10.6 | 16.7 | **13.3** | 10.8 | `tfan_cards` |
+| 42 | 4.2 | 12.2 | 14.7 | **11.7** | 9.6 | `tfan_cards_b` |
+| 47 | 4.7 | 15.2 | 12.1 | **9.8** | 8.1 | `tfan_cards` |
+| 54 | 5.4 | 19.8 | 9.7 | **7.9** | 6.6 | `tfan_cards_b` |
+| 65 | 6.5 | 28.1 | 7.3 | **6.1** | 5.2 | `tfan_cards` |
+| no card (the guard alone) | | 32.4 | 6.6 | **5.5** | 4.8 | |
 
-The model still draws the tall cradle: an 80 %-open slotted window
-(`BARS_OPEN` 0.8) in front of the inlet, the jet at 80 % of the annulus
-and the window at the bottom.  The low cradle has neither guard, so every
-row runs faster than this table: read it for the shape of the curve, and
-let the calibration set the cards.
-
-Two things fall out of it.  First, the 6–18 s band is covered by windows
-of roughly **20–65 mm** whatever the real curve is, so the default set
-`TF_CARD_SET = [15, 20, 25, 30, 40, 50]` brackets all of it but the
-fastest target: TT 6 wants a ~60–70 mm card or the open window (decide
-after the first track calibration, §10).  Second, the
-sensitivity is about **t ∝ 1/h^1.3** in the useful range, so a 1 mm
-change in h moves a 12 s run by ~0.5 s: the cards need to be made to the
-same accuracy as the nozzle's hole cards, and the calibration below is
-not optional.  **There is no magic number for a fan**: the nozzle's
+Three things fall out of it.  First, the eight sizes are **even steps of
+~1.8 s** at 250 Pa (`--pick 8` chose them), ~19 s down to ~6 s, so the
+6–18 s band is covered whatever the real curve is: a weak fan (150 Pa)
+loses the fast end below ~7 s to the guard, a strong one (400 Pa) wants
+a card smaller than 32 for the slowest targets (`TF_CH_MIN` allows down
+to 20).  `tfan_cards` is every second size and is printed first;
+`tfan_cards_b` fills the gaps once the first four have been timed.
+Second, the
+sensitivity is about **t ∝ 1/d^1.6**, so 0.1 mm of hole moves a 12 s run
+by ~0.45 s, and printed holes come out 0.1–0.3 mm small: the times will
+be slower than the table, every card must be printed with the same
+settings, and the calibration below is
+not optional.  Third, **there is no magic number for a fan**: the nozzle's
 d × t = constant came from thrust ∝ bag pressure ∝ weight (`archive/NOZZLE.md` §5.4, point 2),
 and a fan's thrust does not care what the craft weighs.  Loaded or empty,
 a card gives a *different* time (t ∝ √m), and a tired pack gives a
@@ -885,7 +949,13 @@ slower one (Q ∝ V, so t ∝ 1/V: a 10 % sag is 10 % slower).  Calibrate
 with the competition load and fresh cells, from the race start position
 (§5.5), and keep the pack topped up.
 
-**Calibration** (a chart made in the tall cradle does not carry over):
+What the model leaves out: the guard's cell walls behind a card (a hole
+of 6.5 mm exactly fills its cell, and the card has ±0.25 mm of side play
+in its guides, so the 65 card can lose a sliver of each hole), the loss
+where the edge rows' air turns in behind the hub and the rim, and any
+leak round the card.  All of it is in the track times.
+
+**Calibration** (a chart made with shutter cards or in the tall cradle does not carry over):
 
 1. Bench: power the fan with blue (PWM) **open** and listen for full
    speed (some 4-wire fans idle with it open; this one is sold as
@@ -893,15 +963,17 @@ with the competition load and fresh cells, from the race start position
    Check the airflow arrow: it must point at the outlet plate.
 2. Drift test with `tfan_zero` in the guide, full load: the craft must
    not creep.  If it does, check the centre of mass first (§5.5), then that the
-   cradle's base sits flat on the skin with its four screws snug.
-3. Each card in `TF_CARD_SET`, twice, full load, fresh cells, from the
+   cradle's base sits flat on the skin with its four screws snug and the
+   card lies flat on the guard.
+3. Each card in `TF_CARD_SET`, and no card, twice, full load, fresh
+   cells, from the
    race start position (§5.5: ruler from the start line to the dowel,
-   2.5 cm): record t.  Plot t against h (log-log is a
-   straight line).  Fresh and tired cells differ, so note the pack
+   2.5 cm): record t.  Plot t against the hole size (log-log is close to
+   a straight line).  Fresh and tired cells differ, so note the pack
    voltage too.
-4. Read the h for each target time you want off the plot, set
-   `TF_CARD_SET` to those heights (0.5 mm steps are meaningful), reprint
-   `tfan_cards`, and run them again.  Write the result on a card,
+4. Read the hole size for each target time you want off the plot, set
+   `TF_CARD_SET` and `TF_CARD_SET_B` to those sizes (0.1 mm steps are
+   meaningful; the card's number follows), reprint, and run them again.  Write the result on a card,
    laminate it and put it in the impound box: rule 2a, the chart must be
    impounded to be used.  The nozzle's magic-number chart is retired.
 
@@ -911,10 +983,11 @@ took t₁; for run 2 take the card whose *chart* time is **TT × (TT ÷ t₁)**:
 ran 10 % slow, pick the card the chart says is 10 % faster.  Same start
 position both runs.
 
-**Mass and lift:** the fan is ~190 g (weigh it), `tfan_cradle_low` 41 g,
-a card 19 g and ~6 g of base screws: 256 g against the 70 g nozzle and
-card, so about **+185 g on the craft** (the 120: ~+390).  With the two
-12 V packs (§8.5) the loaded craft is ~2.57 kg (~2.77 with the 120,
+**Mass and lift:** the fan is 140 g by the listing (weigh it),
+`tfan_cradle_low` 41 g, `tfan_guard` 20 g,
+a card ~22 g and ~6 g of base screws: 229 g against the 75 g nozzle and
+card, so about **+155 g on the craft** (the 120: 505 g, ~+430).  With the two
+12 V packs (§8.5) the loaded craft is ~2.51 kg (~2.79 with the 120,
 §5.1), and the fan costs the lift nothing because it has its own pack.
 On the two-hole skirt the blower made ~510 / 430 / 355 Pa on a fresh /
 nominal / tired welded pack against ~255 Pa needed: **+100 % margin
@@ -928,7 +1001,7 @@ pack**, its own supply (§8.5): the fan runs at a full 12 V whatever the
 lift motor does to the other pack, and `tools/tfan_model.js` defaults to
 `--v 12` (use `--v 10.4` only if the two are ever put on one pack).  At
 12 V every card runs ~14 % faster than it would at the lift pack's
-~10.4 V (time ∝ 1/V): the 25 mm card models 14.0 s, not 16.2.
+~10.4 V (time ∝ 1/V): the 42 card models 11.7 s, not 13.5.
 `TF_CARD_SET` stays a bracket until timed.  Yellow (tach) and blue
 (PWM) stay open: tape their ends.  Check
 the pinout on your fan's label; Wathai's 4-pin header is the PC
@@ -945,9 +1018,11 @@ corner holes, so their spacing does not matter.
 **The 120 mm option (`tfan120_cradle_low`, size not decided).**  A Wathai
 12038 in the same kind of cradle: a 156 × 64 base on the back quarters'
 outer columns (x = ±70.15), walls `TF_LOW_H` 40, an open Ø116 scallop on
-each face, +203 g on the craft.  `TFAN = 120` sizes `tfan_card` (118 mm
-wide cards) and `assembly`, where the rear pack then has to move to keep
-the centre of mass; its thrust and card heights are not modelled.  Back
+each face with `tfan120_guard` in them, +276 g on the craft against the
+92.  `TFAN = 120` sizes `tfan_card` (118 mm wide cards, 162 holes on the
+same lattice), the guard and `assembly`, which has its own layout for it
+(§5.5: rear pack turned, trays forward).  Its thrust and hole sizes are
+not modelled: `tfan_model.js` is the 92's.  Back
 quarters printed before 2026-12-05 have only the 92's columns:
 `tfan120_adapter` (archived) bridges them.
 
@@ -1246,7 +1321,7 @@ deep (`FIRST_LAYER_H`) with a layer added under them.
 | Startup inflation | craft on the track, fan on: the bag must inflate and the craft lift within ~2 s | check the six holes are cut and the tape lap is sealed |
 | Flat | the assembled deck lies flat on a table with no rocking | check during the dry fit; glue with the deck pressed flat on the table |
 | Size | 330 × 320 mm assembled; ~358–363 × 349–353 floating expected (simulated; 393.2 × 383.2 at `SKIRT_OVER` = 30) | rule 3a margin is there, ±1 mm is irrelevant |
-| Finger guard | the 3/8" dowel at the blower inlet and both thrust-fan faces | **open item** (§4): not passed yet |
+| Finger guard | the 3/8" dowel at the blower inlet and both thrust-fan faces, with `blower_guard` and `tfan_guard` on | 6.5 mm openings in the model (§4); **try it on the printed guards**, and that neither guard lifts off in a run |
 
 
 ## 10. Buffer and efficiency review (2026-11-07)
@@ -1286,8 +1361,9 @@ the rejected ones.
 day: six holes on r 95 (Ø25 at first, Ø28 since) round `skirt_pad`, screwed to the deck's four
 pillars (§5.2, §8.7; simulated only).  Item 5's ~370 × 360 is now
 ~358–363 × 349–353, simulated (§9.1b).  The low cradles took 85 g off the craft and removed
-the fans' guards (§4, open item).  The thrust-fan model's times are the
-tall cradle's (§8.8).  The manometer rejected below is back: the float
+the fans' guards; `blower_guard` and `tfan_guard` put them back the same day
+for 40 g (§4).  The shutter cards gave way to the swiss-cheese cards, and
+the thrust-fan model is theirs now (§8.8).  The manometer rejected below is back: the float
 test reads the bag pressure with one (SKIRT_SPEC §4, §6 step 3).
 
 **Corrections made in this pass:** the blower is rated 3.30 A / 39.6 W
@@ -1337,6 +1413,7 @@ alone, and 16 g is 0.6 % of the craft: keep 3.
 - *Shedding nickels for lift*: only on the day, 20 at a time from the
   bin, 10 from each slot (§6 step 3); never tape them (rule 4g).
 
-**Open item:** `TF_CARD_SET` tops out at 50 mm, ~8 s standing (~7.3 s
-with the run-in); a TT of 6 s wants a ~60–70 mm card or the open window.
-Decide after the first track calibration.
+**Closed 2026-12-05:** the shutter set topped out at 50 mm, ~7.3 s
+timed, and TT 6 had no card.  The swiss-cheese sets run from ~19 s to
+~6.1 s in the model and no card gives ~5.5 s (§8.8).  **Still open:** all
+of that is the model; nothing is printed or timed.

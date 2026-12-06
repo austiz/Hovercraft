@@ -95,8 +95,9 @@ Rule gates — verify with calipers and a mock inspection (cross-ref
 
 - [ ] No 3/8" (9.525 mm) opening reaches any blade, **including from
   underneath** (the RS-550 backup: 6.5 mm ring slots everywhere; the race
-  build's low cradles leave the blower inlet and the thrust fan's faces
-  open, an open item until guarded).
+  build's low cradles need `blower_guard` and `tfan_guard` on: 6.5 mm
+  slots and honeycomb cells, printed parts that lift off, so check they
+  are there).
 - [ ] Battery labels original and visible; 10 × 1.2 V NiMH = 12.0 V exactly;
   never mix in a 1.5 V cell.
 - [ ] Dowel ≥ 1/4", within 3.0 cm of the **inflated skirt's** front edge, top

@@ -117,7 +117,11 @@ $parts = [ordered]@{
     tfan120_cradle = @{ stl = "archive\stl\tfan120_cradle.stl"; copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; brim_type = "no_brim"; enable_support = "0" } }
     tfan120_cradle_low = @{ stl = "tfan120_cradle_low.stl"; copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; brim_type = "no_brim"; enable_support = "0" } }
     tfan120_adapter = @{ stl = "archive\stl\tfan120_adapter.stl"; copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "15%"; brim_type = "no_brim"; enable_support = "0" } }
+    blower_guard   = @{ stl = "blower_guard.stl"; copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag"; brim_type = "no_brim"; enable_support = "0" } }
+    tfan_guard     = @{ stl = "tfan_guard.stl";   copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag"; brim_type = "no_brim"; enable_support = "0" } }
+    tfan120_guard  = @{ stl = "tfan120_guard.stl"; copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag"; brim_type = "no_brim"; enable_support = "0" } }
     tfan_cards     = @{ stl = "tfan_cards.stl";   copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
+    tfan_cards_b   = @{ stl = "tfan_cards_b.stl"; copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     tfan_zero      = @{ stl = "tfan_zero.stl";    copies = 1; o = @{ wall_loops = "3"; sparse_infill_density = "100%"; sparse_infill_pattern = "zig-zag" } }
     # the press-fit v1 nozzle set, for the comparison (needs supports
     # everywhere, but not under bridges: its bridges span clean on their own)

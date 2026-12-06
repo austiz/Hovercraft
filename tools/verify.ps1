@@ -8,7 +8,8 @@
 #   1. node tools\check_parts.js: the seven hand-kept part lists agree.
 #   2. PART = "assembly" evaluated to an .echo file, once for each build (the
 #      race build, the RS-550 backup with FAN_TYPE = "prop", and that backup's
-#      legacy built-in duct): prints the RULE / FIT / DUCT / BLOWER / TAPE / MARKS /
+#      legacy built-in duct, then both decks with the 120 mm thrust fan's
+#      layout, TFAN = 120): prints the RULE / FIT / DUCT / BLOWER / TAPE / MARKS /
 #      BAL lines and fails on any assert, ERROR or WARNING.
 #   3. every dispatched part evaluated the same way (asserts inside the part
 #      modules fire at evaluation, no geometry needed, so this is quick).
@@ -59,7 +60,9 @@ Pop-Location
 $builds = @(
     @{ name = "race build (blower)";            set = "";                                                       show = "RULE|FIT|DUCT|BLOWER|TAPE|MARKS|BAL " },
     @{ name = "RS-550 backup (fan_duct)";       set = 'FAN_TYPE = "prop";';                                     show = "FIT|DUCT|TAPE|MARKS|BAL " },
-    @{ name = "RS-550 backup, legacy built-in duct"; set = 'FAN_TYPE = "prop"; DUCT_SPLIT = false; TIP_CLR = 4.5;'; show = "DUCT|TAPE" }
+    @{ name = "RS-550 backup, legacy built-in duct"; set = 'FAN_TYPE = "prop"; DUCT_SPLIT = false; TIP_CLR = 4.5;'; show = "DUCT|TAPE" },
+    @{ name = "race build, 120 mm thrust fan";  set = 'TFAN = 120;';                                            show = "TAPE|BAL " },
+    @{ name = "RS-550 backup, 120 mm thrust fan"; set = 'FAN_TYPE = "prop"; TFAN = 120;';                         show = "BAL " }
 )
 foreach ($b in $builds) {
     Write-Host "== assembly (rule checks): $($b.name)" -ForegroundColor Cyan

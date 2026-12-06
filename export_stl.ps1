@@ -27,8 +27,8 @@ $parts = "nozzle",
          "nickel_tray", "tray_bar", "coin_bin", "bin_lid",
          "stick_stand", "templates", "wear_pad", "skirt_posts", "skirt_pad", "skirt_gauge",
          "deck_fit_test", "bdeck_fit_test",
-         "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_cradle", "blower_cradle_low",
-         "tfan_cradle", "tfan_cradle_low", "tfan120_cradle", "tfan120_cradle_low", "tfan120_adapter", "tfan_cards", "tfan_zero",
+         "bdeck_fl", "bdeck_fr", "bdeck_bl", "bdeck_br", "blower_cradle", "blower_cradle_low", "blower_guard",
+         "tfan_cradle", "tfan_cradle_low", "tfan120_cradle", "tfan120_cradle_low", "tfan_guard", "tfan120_guard", "tfan120_adapter", "tfan_cards", "tfan_cards_b", "tfan_zero",
          "fan_cage", "fan_cage_hs390", "fan_duct",
          "deck_fl", "deck_fr", "deck_bl", "deck_br"
 

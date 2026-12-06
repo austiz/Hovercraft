@@ -194,17 +194,19 @@ seam 6.7 ≤ 7 mm (§9.4).  The cage top is ~113 mm above the deck.
 
 ### 5.1 Mass
 
-The loaded backup build is **~2.45 kg**, against ~2.47 kg for the race
+The loaded backup build is **~2.47 kg**, against ~2.51 kg for the race
 build with the 92 mm thrust fan and its tied skirt centre (root §5.1;
 both dropped ~130 g on 2026-12-05, when the makers' weights replaced the
-estimates for the thrust fan, the packs, the switches and the skirt):
-since the duct was split off, the two craft weigh the same to within a
-wear pad.  Where it differs: the prop deck is 210 g sliced in PLA+ 2.0
+estimates for the thrust fan, the packs, the switches and the skirt, and
+both gained the thrust fan's 20 g guard the same day):
+since the duct was split off, the two craft weigh the same to within
+45 g.  Where it differs: the prop deck is 210 g sliced in PLA+ 2.0
 with its keys (the bdeck 224 g with its four skirt pillars, plus 19 g
 for `skirt_pad` and its screws), `fan_duct` 55 g and its four screws 6, the RS-550 stack
 ~293 g (motor ~220, prop and adapter ~15, `fan_cage` 58) against the
-blower and its low cradle's ~346 g, and the skirt keeps its 9 g wear
-pad.  The rest is the same: skirt 21, thrust fan 206, packs 510, switches
+blower, its low cradle and its guard's ~366 g, and the skirt keeps its 9 g wear
+pad.  The rest is the same: skirt 21, thrust fan 229 (`tfan_guard` and a
+swiss-cheese card included), packs 510, switches
 and wire 40, other printed parts 83, tape 5, dowel 10, nickels 1 004.
 (With the duct built into the quarters it is ~60 g more: quarters 326,
 cage 61.)  `tools/motor_model.js` still uses `RACE_KG = 2.63`, so its
@@ -213,7 +215,7 @@ margins (§8.1) are now about 7 % on the safe side for this build.
 The layout and the balance are the race build's (root §5.5): the same
 `PACK_POS`, the coin bin on the centreline at `BIN_POS` (0, 98) with
 3.5 mm to `fan_duct`'s foot and 3.1 mm to the stand, and `assembly`'s BAL
-line reads (0, 0) at ~2 438 g (it leaves out the wear pad and the pack
+line reads (0, 0) at ~2 461 g (it leaves out the wear pad and the pack
 tape), asserted within 1 mm.  Only the legacy deck with the duct built
 in keeps the bin at (62, 94): its seam key runs down the centreline where
 the bin would sit.
@@ -311,7 +313,7 @@ The stand arm and the thrust cradle's screws are the race build's (root §5.6).
 4. **Float test** with full nickels.  If it will not lift the full load
    with fresh cells, take nickels out of the bin 20 at a time, 10 from each
    slot (root §5.5: the centre of mass moves ~4 mm back each time).
-5. **Measure the floating craft** and **calibrate the shutter cards** as
+5. **Measure the floating craft** and **calibrate the swiss-cheese cards** as
    for the race build (root §6 steps 4–5, §8.8).  A propeller pushes
    more flow at less pressure than the blower, so the ride height and
    the puff differ: measure them on this build, do not reuse the blower's.
@@ -398,7 +400,7 @@ What that means:
 With the nozzle the run time scaled with propeller speed, so each motor
 needed its own hole set.  With the thrust fan on its own pack the lift
 motor no longer drives the craft along: it sets the ride height, and the
-shutter-card chart is the thrust fan's.  Ride height still changes how
+card chart is the thrust fan's.  Ride height still changes how
 often the skirt touches, so **calibrate the cards on the lift motor you
 race**.  B drains its pack about 2.5× faster than A and sags with it, so
 its ride height falls more across a session.
@@ -435,7 +437,7 @@ and ~1 kg of extra weight in 100 g bags (coins or rice in zip bags).
    5 seconds is being pushed well past its 2 A rating: measure its
    resistance (RECOVERY_PLAN step 2) and let it cool before the next run.
    A motor too hot to touch after a minute is overloaded.
-6. **Repeatability.**  Five runs on one shutter card (`tfan_cards`),
+6. **Repeatability.**  Five runs on one swiss-cheese card (`tfan_cards`),
    reseating it between runs.  Record each time; the **spread** (max − min) is what
    costs Time Score.
 7. **Drift over a session.**  Keep going with the same cells: 10 more runs
